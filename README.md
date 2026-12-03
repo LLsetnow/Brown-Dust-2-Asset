@@ -1,4 +1,3 @@
-Warning: fs was declared with const; use let for reassignable variables.
 # Brown Dust 2 Assets
 ![Brown Dust 2 Header](header/header.png)
 
@@ -34,3 +33,5 @@ The repository-level [index.json](index.json) maps each character to its costume
 The index combines current costume IDs with legacy asset aliases so older resource names can still be resolved. Some hashed files in <code>audio/dating</code> have no scene-event mapping and are therefore not assigned to a character.
 
 Spine 4.2.43 assets from game build 2.39.10 are under [spine-4.2](spine-4.2/). The [asset refresh record](docs/asset-refresh-2026-11-22.json) contains the source catalog and validation results.
+
+Game build 2.40.15 adds four costume entries and the twenty-third dating scene. See the [asset refresh record](docs/asset-refresh-2026-12-03.json) for bundle hashes, audio coverage, and preview verification.

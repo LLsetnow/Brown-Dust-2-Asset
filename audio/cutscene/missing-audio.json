@@ -1,15 +1,15 @@
 {
   "counts": {
-    "performances": 174,
-    "timelineClips": 538,
-    "soundEffects": 175,
-    "streamingSoundEffects": 30,
-    "audioBytes": 384236436,
-    "japaneseVoices": 362,
-    "koreanVoices": 310,
+    "performances": 178,
+    "timelineClips": 552,
+    "soundEffects": 179,
+    "streamingSoundEffects": 31,
+    "audioBytes": 396105828,
+    "japaneseVoices": 372,
+    "koreanVoices": 324,
     "missingJapaneseEvents": 1,
-    "missingKoreanEvents": 53,
-    "officialTimelines": 5
+    "missingKoreanEvents": 49,
+    "officialTimelines": 6
   },
   "missing": [
     {
@@ -229,22 +229,6 @@
       "reason": "Programmer sample absent from installed language banks"
     },
     {
-      "cutsceneId": "004302",
-      "event": "event:/Voices/Common/Char004302/Char004302_Cutscene1",
-      "sample": "Char004302_Cutscene5_1",
-      "language": "ko-KR",
-      "start": 1.7166666666666666,
-      "reason": "Programmer sample absent from installed language banks"
-    },
-    {
-      "cutsceneId": "004302",
-      "event": "event:/Voices/Common/Char004302/Char004302_Cutscene2",
-      "sample": "Char004302_Cutscene1_2",
-      "language": "ko-KR",
-      "start": 6,
-      "reason": "Programmer sample absent from installed language banks"
-    },
-    {
       "cutsceneId": "021001",
       "event": "event:/Voices/Common/Char021001/Char021001_Cutscene1",
       "sample": "Char021001_BattleSkill_1",
@@ -298,22 +282,6 @@
       "sample": "Char021201_BattleSkill_3",
       "language": "ko-KR",
       "start": 5.55,
-      "reason": "Programmer sample absent from installed language banks"
-    },
-    {
-      "cutsceneId": "021291",
-      "event": "event:/Voices/Common/Char021291/Char021291_Cutscene1",
-      "sample": "Char021291_BattleSkill_1",
-      "language": "ko-KR",
-      "start": 2.966666666666667,
-      "reason": "Programmer sample absent from installed language banks"
-    },
-    {
-      "cutsceneId": "021291",
-      "event": "event:/Voices/Common/Char021291/Char021291_Cutscene2",
-      "sample": "Char021291_BattleSkill_2",
-      "language": "ko-KR",
-      "start": 5,
       "reason": "Programmer sample absent from installed language banks"
     },
     {

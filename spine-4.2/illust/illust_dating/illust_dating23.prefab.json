@@ -1,0 +1,2099 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "illust_dating23",
+  "gameVersion": "2.40.15",
+  "officialLobby": [
+    {
+      "costumeId": 67592,
+      "iconSpriteName": [
+        "thumb_specialIllust_398"
+      ],
+      "id": 398,
+      "interactionId": 1067592,
+      "interactionResourceName": "Illust_dating23",
+      "itemNameTextId": 6000398,
+      "itemPath": [
+        "SpecialIllust398"
+      ],
+      "packId": 0,
+      "prestigeSkinId": 67592,
+      "provideType": 0,
+      "type": 2,
+      "wallPaperBGLoadType": [],
+      "wallpaperBGFullPath": [],
+      "wallpaperPath": []
+    },
+    {
+      "costumeId": 67592,
+      "iconSpriteName": [
+        "thumb_specialIllust_399"
+      ],
+      "id": 399,
+      "interactionId": 0,
+      "interactionResourceName": "Illust_dating23",
+      "itemNameTextId": 6000399,
+      "itemPath": [
+        "SpecialIllust399"
+      ],
+      "packId": 0,
+      "prestigeSkinId": 67592,
+      "provideType": 0,
+      "type": 2,
+      "wallPaperBGLoadType": [],
+      "wallpaperBGFullPath": [],
+      "wallpaperPath": []
+    }
+  ],
+  "interaction": {
+    "hasSoundVoiceJP": 1,
+    "hasSoundVoiceKR": 1,
+    "id": 1067592,
+    "soundAmbName": "event:/Ambiences/Visual_Novel/AMB_P1007_Night_01",
+    "soundBGMName": "event:/BGM/Visual_Interaction/BGM_Interaction_067592",
+    "soundVoiceBankName": "Interaction_Char067592",
+    "unlockDatingId": 0,
+    "unlockDatinggroupId": 0
+  },
+  "bundleId": "common-char-datingillust_assets_char/datingillust/illust_dating23.prefab.bundle",
+  "bundleHash": "1b1abd20d031b715dfe80200180f5dc0",
+  "groups": [
+    {
+      "InteractionPointGroupId": 1,
+      "GroupDefaultSpineMotionName": "idle1",
+      "GroupSwitchSpineMotionName": "",
+      "InteractionToolGroupDatas": [
+        {
+          "ToolId": 0,
+          "SpineSkinName": "default"
+        }
+      ],
+      "IsForceInactiveGyroUI": 1,
+      "NeedToolKeep": 0,
+      "_GaugeSettingData": {
+        "IsOn": 0,
+        "MinMaxScore": {
+          "x": 0,
+          "y": 0
+        },
+        "StartScore": 0,
+        "AutoDecreaseScorePerSecond": 0,
+        "AutoDecreaseScoreMinMaxLimit": {
+          "x": 0,
+          "y": 0
+        },
+        "MotionNameByScoreList": []
+      },
+      "Spine": {
+        "m_FileID": 0,
+        "m_PathID": "1966909203491080729"
+      },
+      "_VersionCheck": 1
+    },
+    {
+      "InteractionPointGroupId": 2,
+      "GroupDefaultSpineMotionName": "idle2",
+      "GroupSwitchSpineMotionName": "",
+      "InteractionToolGroupDatas": [
+        {
+          "ToolId": 0,
+          "SpineSkinName": "default"
+        }
+      ],
+      "IsForceInactiveGyroUI": 1,
+      "NeedToolKeep": 0,
+      "_GaugeSettingData": {
+        "IsOn": 0,
+        "MinMaxScore": {
+          "x": 0,
+          "y": 0
+        },
+        "StartScore": 0,
+        "AutoDecreaseScorePerSecond": 0,
+        "AutoDecreaseScoreMinMaxLimit": {
+          "x": 0,
+          "y": 0
+        },
+        "MotionNameByScoreList": []
+      },
+      "Spine": {
+        "m_FileID": 0,
+        "m_PathID": "1966909203491080729"
+      },
+      "_VersionCheck": 1
+    },
+    {
+      "InteractionPointGroupId": 3,
+      "GroupDefaultSpineMotionName": "idle3",
+      "GroupSwitchSpineMotionName": "motion2_0",
+      "InteractionToolGroupDatas": [
+        {
+          "ToolId": 14,
+          "SpineSkinName": "default"
+        },
+        {
+          "ToolId": 0,
+          "SpineSkinName": "default"
+        }
+      ],
+      "IsForceInactiveGyroUI": 0,
+      "NeedToolKeep": 0,
+      "_GaugeSettingData": {
+        "IsOn": 0,
+        "MinMaxScore": {
+          "x": 0,
+          "y": 100
+        },
+        "StartScore": 0,
+        "AutoDecreaseScorePerSecond": 0,
+        "AutoDecreaseScoreMinMaxLimit": {
+          "x": 0,
+          "y": 100
+        },
+        "MotionNameByScoreList": []
+      },
+      "Spine": {
+        "m_FileID": 0,
+        "m_PathID": "-7565847548280419815"
+      },
+      "_VersionCheck": 0
+    },
+    {
+      "InteractionPointGroupId": 4,
+      "GroupDefaultSpineMotionName": "idle4",
+      "GroupSwitchSpineMotionName": "",
+      "InteractionToolGroupDatas": [
+        {
+          "ToolId": 14,
+          "SpineSkinName": "default"
+        },
+        {
+          "ToolId": 0,
+          "SpineSkinName": "default"
+        }
+      ],
+      "IsForceInactiveGyroUI": 0,
+      "NeedToolKeep": 0,
+      "_GaugeSettingData": {
+        "IsOn": 0,
+        "MinMaxScore": {
+          "x": 0,
+          "y": 0
+        },
+        "StartScore": 0,
+        "AutoDecreaseScorePerSecond": 0,
+        "AutoDecreaseScoreMinMaxLimit": {
+          "x": 0,
+          "y": 0
+        },
+        "MotionNameByScoreList": []
+      },
+      "Spine": {
+        "m_FileID": 0,
+        "m_PathID": "-7565847548280419815"
+      },
+      "_VersionCheck": 0
+    }
+  ],
+  "points": [
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 0,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 2,
+      "PlayMixAnimNames": [
+        "mix4_0_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-6025025620876637671"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_0_gyro [Override]",
+      "pathId": "-715867159630034407",
+      "bone": "point4_0_gyro"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 0,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 2,
+      "PlayMixAnimNames": [
+        "mix3_0_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "3616167594023406105"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_0_gyro [Override]",
+      "pathId": "4869813107417172505",
+      "bone": "point3_0_gyro"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 26,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_26_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-8158259491484644839"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_26_touch [Override]",
+      "pathId": "-8639966581028009447",
+      "bone": "point3_26_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 24,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_24_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-5169091891319191015"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_24_touch [Override]",
+      "pathId": "618822310247221785",
+      "bone": "point4_24_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 11,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_11_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "1435261119173839385"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_11_touch [Override]",
+      "pathId": "4079288737532037657",
+      "bone": "point4_11_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 9,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_9_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-9085576744348726759"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_9_touch [Override]",
+      "pathId": "-2708840496505664999",
+      "bone": "point4_9_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 2,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_2_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-6920095476365506023"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_2_touch [Override]",
+      "pathId": "9084503366531107353",
+      "bone": "point4_2_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 25,
+      "spineInteractionToolId": 14,
+      "_interactionActionType": 2,
+      "PlayMixAnimNames": [
+        "mix4_25_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [
+        "motion4_25",
+        "motion4_25"
+      ],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-8747970541948548583"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-5135129203928380903"
+      },
+      "_destinations": [
+        {
+          "m_FileID": 0,
+          "m_PathID": "-1831682660436653543"
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": "3945066718492903961"
+        }
+      ],
+      "object": "point4_25_gyro_tool14 [Override]",
+      "pathId": "3687540439679584793",
+      "bone": "point4_25_gyro_tool14"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 27,
+      "spineInteractionToolId": 14,
+      "_interactionActionType": 2,
+      "PlayMixAnimNames": [
+        "mix3_27_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [
+        "motion3_27",
+        "motion3_27"
+      ],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-818209254796539367"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-8402520334605792743"
+      },
+      "_destinations": [
+        {
+          "m_FileID": 0,
+          "m_PathID": "5735882538954934809"
+        },
+        {
+          "m_FileID": 0,
+          "m_PathID": "8313551596779948569"
+        }
+      ],
+      "object": "point3_27_gyro_tool14 [Override]",
+      "pathId": "1918110050921433625",
+      "bone": "point3_27_gyro_tool14"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 17,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_17_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "6259103331884550681"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_17_touch [Override]",
+      "pathId": "1169109749509212697",
+      "bone": "point4_17_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 18,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_18_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-5639212851645101543"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_18_touch [Override]",
+      "pathId": "8350704999559744025",
+      "bone": "point4_18_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 19,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_19_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-1998639355496019431"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_19_touch [Override]",
+      "pathId": "-7193656933077202407",
+      "bone": "point3_19_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 19,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_19_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-4976406059447399911"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_19_touch [Override]",
+      "pathId": "4917896928231180825",
+      "bone": "point4_19_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 16,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_16_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "5633766459573815833"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_16_touch [Override]",
+      "pathId": "202844553964571161",
+      "bone": "point4_16_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 17,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_17_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "2141962628442442265"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_17_touch [Override]",
+      "pathId": "3187462589089204761",
+      "bone": "point3_17_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 10,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_10_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-7454209824900822503"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_10_touch2 [Override]",
+      "pathId": "-8507585240269108711",
+      "bone": "point4_10_touch2"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 23,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_23_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-3129808816522835431"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_23_touch [Override]",
+      "pathId": "3157420206568262169",
+      "bone": "point4_23_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 22,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_22_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "7214612049628711449"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_22_touch [Override]",
+      "pathId": "-2793785581867480551",
+      "bone": "point4_22_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 15,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_15_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-4672424732878484967"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_15_touch [Override]",
+      "pathId": "1309751615813208601",
+      "bone": "point4_15_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 10,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_10_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "3112318928458893849"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_10_touch [Override]",
+      "pathId": "-3924287904508130791",
+      "bone": "point4_10_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 14,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_14_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-307184458908743143"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_14_touch [Override]",
+      "pathId": "4979498392956914201",
+      "bone": "point3_14_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 13,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_13_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-197843435708593639"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_13_touch [Override]",
+      "pathId": "7567792861823912473",
+      "bone": "point3_13_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 21,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_21_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "2048336883443190297"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_21_touch [Override]",
+      "pathId": "5118193686991948313",
+      "bone": "point4_21_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 20,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_20_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-5376170211496539623"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_20_touch [Override]",
+      "pathId": "-3038504780877313511",
+      "bone": "point4_20_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 13,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_13_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "2405336829073967641"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_13_touch [Override]",
+      "pathId": "-8098196005085427175",
+      "bone": "point4_13_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 8,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_8_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-4427709885408392679"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_8_touch [Override]",
+      "pathId": "-6805697991110014439",
+      "bone": "point4_8_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 24,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_24_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "3888894854037260825"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_24_touch [Override]",
+      "pathId": "-3421515022120629735",
+      "bone": "point3_24_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 23,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_23_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-898945733762528743"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_23_touch [Override]",
+      "pathId": "-4721434121597203943",
+      "bone": "point3_23_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 20,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_20_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "1398595435173988889"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_20_touch1 [Override]",
+      "pathId": "-692956257066726887",
+      "bone": "point3_20_touch1"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 7,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_7_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "282154834545101337"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_7_touch [Override]",
+      "pathId": "-1286332770684024295",
+      "bone": "point4_7_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 22,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_22_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-718290391178720743"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_22_touch [Override]",
+      "pathId": "4171544713655831065",
+      "bone": "point3_22_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 11,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_11_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-1767607340393739751"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_11_touch [Override]",
+      "pathId": "-1736024940694058471",
+      "bone": "point3_11_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 10,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_10_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-1113376097643050471"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_10_touch [Override]",
+      "pathId": "4164529669827611161",
+      "bone": "point3_10_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 21,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_21_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-4923200995463771623"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_21_touch [Override]",
+      "pathId": "2799048498776132121",
+      "bone": "point3_21_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 12,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_12_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-6930819715371480551"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_12_touch [Override]",
+      "pathId": "7462507833374951961",
+      "bone": "point3_12_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 9,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_9_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "1282045051822361113"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_9_touch [Override]",
+      "pathId": "-7210192234544149991",
+      "bone": "point3_9_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 1,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_1_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "5485132611137260057"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_1_touch [Override]",
+      "pathId": "5847611274665282073",
+      "bone": "point4_1_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 25,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_25_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "79815544395483673"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_25_touch [Override]",
+      "pathId": "-7189582626537780711",
+      "bone": "point3_25_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 18,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_18_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "1035085138391616025"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_18_touch [Override]",
+      "pathId": "-6647124453780927975",
+      "bone": "point3_18_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 16,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_16_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-6352542673651414503"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_16_touch [Override]",
+      "pathId": "4977744301718129177",
+      "bone": "point3_16_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 1,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_1_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-841805643981895143"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_1_touch_shake [Override]",
+      "pathId": "2486553336880319001",
+      "bone": "point3_1_touch_shake"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 1,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_1_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-159097923856938471"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_1_touch2 [Override]",
+      "pathId": "1142072925491055129",
+      "bone": "point4_1_touch2"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 5,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_5_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "8127223619032861209"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_5_touch [Override]",
+      "pathId": "-9119832811632178663",
+      "bone": "point4_5_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 4,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_4_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "2346959401823128089"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_4_touch [Override]",
+      "pathId": "-1239728435350648295",
+      "bone": "point4_4_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 3,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_3_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-6589016105118447079"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_3_touch [Override]",
+      "pathId": "-832886253206812135",
+      "bone": "point4_3_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 4,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_4_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-7127550650230158823"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_4_touch [Override]",
+      "pathId": "7222213283166636569",
+      "bone": "point3_4_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 3,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_3_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-6122431664435213799"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_3_touch [Override]",
+      "pathId": "4550464600335600153",
+      "bone": "point3_3_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 2,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_2_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-1108527358197216743"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_2_touch [Override]",
+      "pathId": "-8051175908313511399",
+      "bone": "point3_2_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 6,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_6_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "5750945528818780697"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_6_touch [Override]",
+      "pathId": "-8843569441310160359",
+      "bone": "point4_6_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 15,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_15_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "1564691219378752025"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_15_touch [Override]",
+      "pathId": "-761261279317505511",
+      "bone": "point3_15_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 14,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_14_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-8240627389580948967"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_14_touch [Override]",
+      "pathId": "8133477349755144729",
+      "bone": "point4_14_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 8,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_8_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "4689951319100049945"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_8_touch [Override]",
+      "pathId": "-1583108574046828007",
+      "bone": "point3_8_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 5,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_5_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "5930937012160776729"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_5_touch [Override]",
+      "pathId": "-4110650790465484263",
+      "bone": "point3_5_touch"
+    },
+    {
+      "_spineInteractionGroupId": 4,
+      "_spineInteractionId": 12,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix4_12_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-2463524740386764263"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point4_12_touch [Override]",
+      "pathId": "5899029341394782745",
+      "bone": "point4_12_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 7,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_7_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "3496707786358540825"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_7_touch [Override]",
+      "pathId": "7777288460842256921",
+      "bone": "point3_7_touch"
+    },
+    {
+      "_spineInteractionGroupId": 3,
+      "_spineInteractionId": 6,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix3_6_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-7010642560711243239"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point3_6_touch [Override]",
+      "pathId": "5523775209838234137",
+      "bone": "point3_6_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 20,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_20_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [
+        "motion2_20"
+      ],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "1618271274130623001"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_20_touch [Override]",
+      "pathId": "-3029453781271754215",
+      "bone": "point2_20_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 19,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_19_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "6480251279169833497"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_19_touch [Override]",
+      "pathId": "-8004582848992622055",
+      "bone": "point2_19_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 18,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_18_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-7422344897502426599"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_18_touch [Override]",
+      "pathId": "411120573980232217",
+      "bone": "point2_18_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 17,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_17_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-2722737325062731239"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_17_touch [Override]",
+      "pathId": "2902899122936891929",
+      "bone": "point2_17_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 16,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_16_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "485436865400228377"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_16_touch [Override]",
+      "pathId": "-650045984275281383",
+      "bone": "point2_16_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 15,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_15_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-749386911952844263"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_15_touch [Override]",
+      "pathId": "-7335713767547319783",
+      "bone": "point2_15_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 14,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_14_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "8629985933771295257"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_14_touch [Override]",
+      "pathId": "7286176786076682777",
+      "bone": "point2_14_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 13,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_13_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "1380984084218202649"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_13_touch [Override]",
+      "pathId": "1632613354876258841",
+      "bone": "point2_13_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 12,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_12_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-3916266589790713319"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_12_touch [Override]",
+      "pathId": "274901956218735129",
+      "bone": "point2_12_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 11,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_11_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "5299781568023448089"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_11_touch [Override]",
+      "pathId": "8434545124509698585",
+      "bone": "point2_11_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 10,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_10_1",
+        "mix2_10_2",
+        "mix2_10_3"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-3481296349484922343"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_10_touch [Override]",
+      "pathId": "7589836838631852569",
+      "bone": "point2_10_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 9,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_9_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-2008093022009210343"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_9_touch [Override]",
+      "pathId": "7599924152911940121",
+      "bone": "point2_9_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 8,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_8_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-7709985528377685479"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_8_touch [Override]",
+      "pathId": "237283743829674521",
+      "bone": "point2_8_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 7,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_7_1",
+        "mix2_7_2",
+        "mix2_7_3"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "1402884892585970201"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_7_touch [Override]",
+      "pathId": "-5281365444542576103",
+      "bone": "point2_7_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 6,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_6_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-3998152853010429415"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_6_touch [Override]",
+      "pathId": "-878681927137670631",
+      "bone": "point2_6_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 5,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_5_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "5972618282891037209"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_5_touch [Override]",
+      "pathId": "-4049164906491000295",
+      "bone": "point2_5_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 4,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_4_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-2282649893798720999"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_4_touch [Override]",
+      "pathId": "8011098823132858905",
+      "bone": "point2_4_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 3,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_3_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "8712643539992791577"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_3_touch_shake [Override]",
+      "pathId": "8241190517373291033",
+      "bone": "point2_3_touch_shake"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 2,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_2_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-5944307180924548583"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_2_touch [Override]",
+      "pathId": "1441613294928874009",
+      "bone": "point2_2_touch"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 1,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix2_1_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-7307030062169961959"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_1_touch [Override]",
+      "pathId": "-4038904092755801575",
+      "bone": "point2_1_touch"
+    },
+    {
+      "_spineInteractionGroupId": 1,
+      "_spineInteractionId": 1,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 0,
+      "PlayMixAnimNames": [
+        "mix1_1_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "8881360192416795161"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point1_1_touch [Override]",
+      "pathId": "-3211027075416700391",
+      "bone": "point1_1_touch"
+    },
+    {
+      "_spineInteractionGroupId": 1,
+      "_spineInteractionId": 0,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 2,
+      "PlayMixAnimNames": [
+        "mix1_0_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "5543623846182603289"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point1_0_gyro [Override]",
+      "pathId": "-641615225755710951",
+      "bone": "point1_0_gyro"
+    },
+    {
+      "_spineInteractionGroupId": 2,
+      "_spineInteractionId": 0,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 2,
+      "PlayMixAnimNames": [
+        "mix2_0_1"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "4781812937701739033"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [],
+      "object": "point2_0_gyro [Override]",
+      "pathId": "3262759600441018905",
+      "bone": "point2_0_gyro"
+    },
+    {
+      "_spineInteractionGroupId": 1,
+      "_spineInteractionId": 2,
+      "spineInteractionToolId": 0,
+      "_interactionActionType": 1,
+      "PlayMixAnimNames": [
+        "mix1_2_1",
+        "mix1_2_2"
+      ],
+      "PlayMotionName": "",
+      "_playMotionNames": [
+        "motion1_3"
+      ],
+      "_rectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "-8589990054180140519"
+      },
+      "_interactionBoxZoneRectTransform": {
+        "m_FileID": 0,
+        "m_PathID": "0"
+      },
+      "_destinations": [
+        {
+          "m_FileID": 0,
+          "m_PathID": "-9071061456177903079"
+        }
+      ],
+      "object": "point1_2_drag [Override]",
+      "pathId": "3093508964852189721",
+      "bone": "point1_2_drag"
+    }
+  ],
+  "skeletonReferences": [
+    [
+      "SkeletonGraphic (illust_dating23_2)",
+      {
+        "m_FileID": 2,
+        "m_PathID": "-5965535965657984335"
+      }
+    ],
+    [
+      "SkeletonGraphic (illust_dating23_1)",
+      {
+        "m_FileID": 4,
+        "m_PathID": "1583379959878981406"
+      }
+    ]
+  ],
+  "spineGroups": {
+    "1": "illust_dating23_1",
+    "2": "illust_dating23_1",
+    "3": "illust_dating23_2",
+    "4": "illust_dating23_2"
+  }
+}

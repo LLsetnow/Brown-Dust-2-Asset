@@ -1,0 +1,617 @@
+{
+  "gameVersion": "2.40.15",
+  "cutsceneId": "067804",
+  "bundleId": "common-cutscenes-character_assets_cutscenes/character/char067804_0d8df63f48f468718389db2d810088fe.bundle",
+  "bundleHash": "0d8df63f48f468718389db2d810088fe",
+  "timelines": [
+    {
+      "name": "Char067804_v2",
+      "clips": [
+        {
+          "start": 0,
+          "duration": 5,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Skill_CutScene_01",
+          "assetName": "FMODEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": -1658248512,
+            "Data2": 1164320665,
+            "Data3": 1846540174,
+            "Data4": -1668153231
+          },
+          "kind": "sfx",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 10.026000022888184,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "sfx",
+            "result": 0,
+            "display": "Char067804_Skill_CutScene_01",
+            "guid": {
+              "Data1": 2636718784,
+              "Data2": 1164320665,
+              "Data3": 1846540174,
+              "Data4": 2626814065
+            },
+            "event": "event:/Characters/PC/BattleCutScene/Char067804_Skill_CutScene_01",
+            "lengthMs": 10026
+          }
+        },
+        {
+          "start": 2.7333333333333334,
+          "duration": 5,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Cutscene1",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": 611984051,
+            "Data2": 1137055487,
+            "Data3": 1360636290,
+            "Data4": -1594477363
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char067804_Cutscene1",
+            "guid": {
+              "Data1": 611984051,
+              "Data2": 1137055487,
+              "Data3": 1360636290,
+              "Data4": 2700489933
+            },
+            "event": "event:/Voices/Common/Char067804/Char067804_Cutscene1",
+            "lengthMs": 2000,
+            "samples": [
+              "Char067804/Char067804_Cutscene1_1"
+            ]
+          }
+        },
+        {
+          "start": 5.783333333333333,
+          "duration": 2.4833333333333334,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Cutscene2",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": -139732619,
+            "Data2": 1203487822,
+            "Data3": -1324055408,
+            "Data4": 1190411447
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char067804_Cutscene2",
+            "guid": {
+              "Data1": 4155234677,
+              "Data2": 1203487822,
+              "Data3": 2970911888,
+              "Data4": 1190411447
+            },
+            "event": "event:/Voices/Common/Char067804/Char067804_Cutscene2",
+            "lengthMs": 2000,
+            "samples": [
+              "Char067804/Char067804_Cutscene1_2"
+            ]
+          }
+        }
+      ],
+      "duration": 9.216666666666667,
+      "animations": [
+        {
+          "start": 0,
+          "duration": 4.883333206176758,
+          "clipIn": 0.016666666666666666,
+          "speed": 1,
+          "display": "cut_A",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_A"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_bang",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_bang"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_back",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_back"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_body",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_body"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_back2",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_back2"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_head",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_head"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_ponytail",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_ponytail"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_front",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_front"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_middle",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_middle"
+        }
+      ]
+    },
+    {
+      "name": "Char067804",
+      "clips": [
+        {
+          "start": 0,
+          "duration": 5,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Skill_CutScene_01",
+          "assetName": "FMODEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": -1658248512,
+            "Data2": 1164320665,
+            "Data3": 1846540174,
+            "Data4": -1668153231
+          },
+          "kind": "sfx",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 10.026000022888184,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "sfx",
+            "result": 0,
+            "display": "Char067804_Skill_CutScene_01",
+            "guid": {
+              "Data1": 2636718784,
+              "Data2": 1164320665,
+              "Data3": 1846540174,
+              "Data4": 2626814065
+            },
+            "event": "event:/Characters/PC/BattleCutScene/Char067804_Skill_CutScene_01",
+            "lengthMs": 10026
+          }
+        },
+        {
+          "start": 2.7333333333333334,
+          "duration": 5,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Cutscene1",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": 611984051,
+            "Data2": 1137055487,
+            "Data3": 1360636290,
+            "Data4": -1594477363
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char067804_Cutscene1",
+            "guid": {
+              "Data1": 611984051,
+              "Data2": 1137055487,
+              "Data3": 1360636290,
+              "Data4": 2700489933
+            },
+            "event": "event:/Voices/Common/Char067804/Char067804_Cutscene1",
+            "lengthMs": 2000,
+            "samples": [
+              "Char067804/Char067804_Cutscene1_1"
+            ]
+          }
+        },
+        {
+          "start": 5.783333333333333,
+          "duration": 2.4833333333333334,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Cutscene2",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": -139732619,
+            "Data2": 1203487822,
+            "Data3": -1324055408,
+            "Data4": 1190411447
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char067804_Cutscene2",
+            "guid": {
+              "Data1": 4155234677,
+              "Data2": 1203487822,
+              "Data3": 2970911888,
+              "Data4": 1190411447
+            },
+            "event": "event:/Voices/Common/Char067804/Char067804_Cutscene2",
+            "lengthMs": 2000,
+            "samples": [
+              "Char067804/Char067804_Cutscene1_2"
+            ]
+          }
+        }
+      ],
+      "duration": 9.216666666666667,
+      "animations": [
+        {
+          "start": 0,
+          "duration": 4.883333206176758,
+          "clipIn": 0.016666666666666666,
+          "speed": 1,
+          "display": "cut_A",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_A"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_bang",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_bang"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_back",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_back"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_body",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_body"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_back2",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_back2"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_head",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_head"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_ponytail",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_ponytail"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_front",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_front"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_middle",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_middle"
+        }
+      ]
+    },
+    {
+      "name": "Char067804_v3",
+      "clips": [
+        {
+          "start": 0,
+          "duration": 5,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Skill_CutScene_01",
+          "assetName": "FMODEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": -1658248512,
+            "Data2": 1164320665,
+            "Data3": 1846540174,
+            "Data4": -1668153231
+          },
+          "kind": "sfx",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 10.026000022888184,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "sfx",
+            "result": 0,
+            "display": "Char067804_Skill_CutScene_01",
+            "guid": {
+              "Data1": 2636718784,
+              "Data2": 1164320665,
+              "Data3": 1846540174,
+              "Data4": 2626814065
+            },
+            "event": "event:/Characters/PC/BattleCutScene/Char067804_Skill_CutScene_01",
+            "lengthMs": 10026
+          }
+        },
+        {
+          "start": 2.7333333333333334,
+          "duration": 5,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Cutscene1",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": 611984051,
+            "Data2": 1137055487,
+            "Data3": 1360636290,
+            "Data4": -1594477363
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char067804_Cutscene1",
+            "guid": {
+              "Data1": 611984051,
+              "Data2": 1137055487,
+              "Data3": 1360636290,
+              "Data4": 2700489933
+            },
+            "event": "event:/Voices/Common/Char067804/Char067804_Cutscene1",
+            "lengthMs": 2000,
+            "samples": [
+              "Char067804/Char067804_Cutscene1_1"
+            ]
+          }
+        },
+        {
+          "start": 5.783333333333333,
+          "duration": 2.4833333333333334,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char067804_Cutscene2",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": -139732619,
+            "Data2": 1203487822,
+            "Data3": -1324055408,
+            "Data4": 1190411447
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char067804_Cutscene2",
+            "guid": {
+              "Data1": 4155234677,
+              "Data2": 1203487822,
+              "Data3": 2970911888,
+              "Data4": 1190411447
+            },
+            "event": "event:/Voices/Common/Char067804/Char067804_Cutscene2",
+            "lengthMs": 2000,
+            "samples": [
+              "Char067804/Char067804_Cutscene1_2"
+            ]
+          }
+        }
+      ],
+      "duration": 9.216666666666667,
+      "animations": [
+        {
+          "start": 0,
+          "duration": 4.883333206176758,
+          "clipIn": 0.016666666666666666,
+          "speed": 1,
+          "display": "cut_A",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_A"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_bang",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_bang"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_back",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_back"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_body",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_body"
+        },
+        {
+          "start": 4.9,
+          "duration": 4.316666221618652,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_back2",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_back2"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_head",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_head"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_ponytail",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_ponytail"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_front",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_front"
+        },
+        {
+          "start": 4.899999999999999,
+          "duration": 4.316666221618654,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B_FX_middle",
+          "assetName": "SpineAnimationStateClip",
+          "name": "cut_B_FX_middle"
+        }
+      ]
+    }
+  ]
+}

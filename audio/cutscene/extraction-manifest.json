@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T21:46:20.674Z",
+  "generatedAt": "2026-12-03T04:14:35.465Z",
   "sfx": {
     "renderer": "FMOD 2.03.12 WAVWRITER_NRT, Studio SYNCHRONOUS_UPDATE, Core STREAM_FROM_UPDATE, paused pre-roll at timeline 0, 48kHz stereo PCM16, 512-frame DSP blocks",
     "banks": [
@@ -4333,26 +4333,36 @@
         ]
       },
       {
-        "guid": {
-          "Data1": 1870560838,
-          "Data2": 1200974911,
-          "Data3": -1733632082,
-          "Data4": -226198029
-        },
-        "key": "6f7e7e46-47956c3f-98aadfae-f2847df3",
         "kind": "sfx",
         "result": 0,
         "display": "Char004302_Skill_CutScene_01",
-        "pathResult": 0,
+        "guid": {
+          "Data1": 1870560838,
+          "Data2": 1200974911,
+          "Data3": 2561335214,
+          "Data4": 4068769267
+        },
         "event": "event:/Characters/PC/BattleCutScene/Char004302_Skill_CutScene_01",
         "lengthMs": 9105,
-        "startFrame": 37579264,
-        "endFrame": 38018048,
+        "startFrame": 1122304,
+        "endFrame": 1561088,
         "updates": 857,
         "finalState": 2,
         "file": "sfx/Char004302_Skill_CutScene_01.wav",
         "preRollFrames": 49152,
         "preRollTimelineMs": 0,
+        "preRollSounds": [
+          {
+            "name": "Char004302_Skill_CutScene_01",
+            "streaming": false,
+            "mode": 33554954,
+            "openResult": 0,
+            "openState": 6,
+            "bufferPercent": 0,
+            "starving": false,
+            "diskBusy": true
+          }
+        ],
         "sounds": [
           {
             "name": "Char004302_Skill_CutScene_01",
@@ -4367,19 +4377,7 @@
         ],
         "frames": 438784,
         "duration": 9.141333333333334,
-        "sha256": "a42d0020a44ca17233c3a15562b15256e41099a02ae626cd0106df275f8ba372",
-        "preRollSounds": [
-          {
-            "name": "Char004302_Skill_CutScene_01",
-            "streaming": false,
-            "mode": 33554954,
-            "openResult": 0,
-            "openState": 6,
-            "bufferPercent": 0,
-            "starving": false,
-            "diskBusy": true
-          }
-        ]
+        "sha256": "a42d0020a44ca17233c3a15562b15256e41099a02ae626cd0106df275f8ba372"
       },
       {
         "guid": {
@@ -5106,26 +5104,25 @@
         ]
       },
       {
-        "guid": {
-          "Data1": -778594124,
-          "Data2": 1084979102,
-          "Data3": -2122903633,
-          "Data4": 83697554
-        },
-        "key": "d19798b4-40ab779e-81770faf-04fd1f92",
         "kind": "sfx",
         "result": 0,
         "display": "Char021291_Skill_CutScene_01",
-        "pathResult": 0,
+        "guid": {
+          "Data1": 3516373172,
+          "Data2": 1084979102,
+          "Data3": 2172063663,
+          "Data4": 83697554
+        },
         "event": "event:/Characters/PC/BattleCutScene/Char021291_Skill_CutScene_01",
         "lengthMs": 11300,
-        "startFrame": 44440576,
-        "endFrame": 44984832,
+        "startFrame": 1635328,
+        "endFrame": 2179584,
         "updates": 1063,
         "finalState": 2,
         "file": "sfx/Char021291_Skill_CutScene_01.wav",
         "preRollFrames": 49152,
         "preRollTimelineMs": 0,
+        "preRollSounds": [],
         "sounds": [
           {
             "name": "Char021291_Skill_CutScene_01",
@@ -5140,8 +5137,7 @@
         ],
         "frames": 544256,
         "duration": 11.338666666666667,
-        "sha256": "347ff03581a5ac3c128e83d9f820e29e74cdf95dfbf81cd5b7786ab9184a0b88",
-        "preRollSounds": []
+        "sha256": "347ff03581a5ac3c128e83d9f820e29e74cdf95dfbf81cd5b7786ab9184a0b88"
       },
       {
         "guid": {
@@ -6461,26 +6457,25 @@
         ]
       },
       {
-        "guid": {
-          "Data1": -1101865952,
-          "Data2": 1076582170,
-          "Data3": -389461609,
-          "Data4": 522385905
-        },
-        "key": "be52dc20-402b571a-e8c94997-1f22f9f1",
         "kind": "sfx",
         "result": 0,
         "display": "Char061492_Skill_CutScene_01",
-        "pathResult": 0,
+        "guid": {
+          "Data1": 3193101344,
+          "Data2": 1076582170,
+          "Data3": 3905505687,
+          "Data4": 522385905
+        },
         "event": "event:/Characters/PC/BattleCutScene/Char061492_Skill_CutScene_01",
         "lengthMs": 10672,
-        "startFrame": 57349120,
-        "endFrame": 57863168,
+        "startFrame": 2253824,
+        "endFrame": 2767872,
         "updates": 1004,
         "finalState": 2,
         "file": "sfx/Char061492_Skill_CutScene_01.wav",
         "preRollFrames": 49152,
         "preRollTimelineMs": 0,
+        "preRollSounds": [],
         "sounds": [
           {
             "name": "Char061492_Skill_CutScene_01",
@@ -6495,8 +6490,7 @@
         ],
         "frames": 514048,
         "duration": 10.709333333333333,
-        "sha256": "598a6318f93b26269d4be92de368d45364cddd09e22b73dc0abab6d2b5d61524",
-        "preRollSounds": []
+        "sha256": "598a6318f93b26269d4be92de368d45364cddd09e22b73dc0abab6d2b5d61524"
       },
       {
         "guid": {
@@ -6597,26 +6591,25 @@
         ]
       },
       {
-        "guid": {
-          "Data1": -846558970,
-          "Data2": 1270273194,
-          "Data3": -1500994898,
-          "Data4": 1150105964
-        },
-        "key": "cd8a8906-4bb6d4aa-a688a2ae-448d396c",
         "kind": "sfx",
         "result": 0,
         "display": "Char065193_Skill_CutScene_01",
-        "pathResult": 0,
+        "guid": {
+          "Data1": 3448408326,
+          "Data2": 1270273194,
+          "Data3": 2793972398,
+          "Data4": 1150105964
+        },
         "event": "event:/Characters/PC/BattleCutScene/Char065193_Skill_CutScene_01",
         "lengthMs": 10628,
-        "startFrame": 58745344,
-        "endFrame": 59257344,
+        "startFrame": 2842112,
+        "endFrame": 3354112,
         "updates": 1000,
         "finalState": 2,
         "file": "sfx/Char065193_Skill_CutScene_01.wav",
         "preRollFrames": 49152,
         "preRollTimelineMs": 0,
+        "preRollSounds": [],
         "sounds": [
           {
             "name": "Char065193_Skill_CutScene_01",
@@ -6631,8 +6624,7 @@
         ],
         "frames": 512000,
         "duration": 10.666666666666666,
-        "sha256": "b2351f77b690b43fabfac9a9b2110d977aa73fef31a0c3373186152881e53395",
-        "preRollSounds": []
+        "sha256": "b2351f77b690b43fabfac9a9b2110d977aa73fef31a0c3373186152881e53395"
       },
       {
         "guid": {
@@ -8550,6 +8542,183 @@
         "duration": 8.682666666666666,
         "sha256": "0cb00d8f45ea82fd4ec9fbe1061e19566d3ff848f308fdc784cbcc310e500e6b",
         "gameVersion": "2.39.10"
+      },
+      {
+        "kind": "sfx",
+        "result": 0,
+        "display": "Char003502_Skill_CutScene_01",
+        "guid": {
+          "Data1": 4186247502,
+          "Data2": 1201498764,
+          "Data3": 3009489026,
+          "Data4": 3423968403
+        },
+        "event": "event:/Characters/PC/BattleCutScene/Char003502_Skill_CutScene_01",
+        "lengthMs": 8493,
+        "startFrame": 104960,
+        "endFrame": 514560,
+        "updates": 800,
+        "finalState": 2,
+        "file": "sfx/Char003502_Skill_CutScene_01.wav",
+        "preRollFrames": 49152,
+        "preRollTimelineMs": 0,
+        "preRollSounds": [
+          {
+            "name": "Char003502_Skill_CutScene_01",
+            "streaming": false,
+            "mode": 33554954,
+            "openResult": 0,
+            "openState": 6,
+            "bufferPercent": 0,
+            "starving": false,
+            "diskBusy": true
+          }
+        ],
+        "sounds": [
+          {
+            "name": "Char003502_Skill_CutScene_01",
+            "streaming": false,
+            "mode": 33554954,
+            "openResult": 0,
+            "openState": 6,
+            "bufferPercent": 0,
+            "starving": false,
+            "diskBusy": true
+          }
+        ],
+        "frames": 409600,
+        "duration": 8.533333333333333,
+        "sha256": "011f2ec1d10e3bfa9c9208c5d19bd3426ccbe28eb0332bf67a3eb1380d26f632"
+      },
+      {
+        "kind": "sfx",
+        "result": 0,
+        "display": "Char003694_Skill_CutScene_01",
+        "guid": {
+          "Data1": 2135051907,
+          "Data2": 1187701207,
+          "Data3": 4237298360,
+          "Data4": 1757777945
+        },
+        "event": "event:/Characters/PC/BattleCutScene/Char003694_Skill_CutScene_01",
+        "lengthMs": 9514,
+        "startFrame": 589312,
+        "endFrame": 1047552,
+        "updates": 895,
+        "finalState": 2,
+        "file": "sfx/Char003694_Skill_CutScene_01.wav",
+        "preRollFrames": 49152,
+        "preRollTimelineMs": 0,
+        "preRollSounds": [
+          {
+            "name": "Char003694_Skill_CutScene_01",
+            "streaming": false,
+            "mode": 33554954,
+            "openResult": 0,
+            "openState": 6,
+            "bufferPercent": 0,
+            "starving": false,
+            "diskBusy": true
+          }
+        ],
+        "sounds": [
+          {
+            "name": "Char003694_Skill_CutScene_01",
+            "streaming": false,
+            "mode": 33554954,
+            "openResult": 0,
+            "openState": 6,
+            "bufferPercent": 0,
+            "starving": false,
+            "diskBusy": true
+          }
+        ],
+        "frames": 458240,
+        "duration": 9.546666666666667,
+        "sha256": "8af55d380c19cc62ca70b26f7de44642028c005b0c782871a9e5d474556bc35c"
+      },
+      {
+        "kind": "sfx",
+        "result": 0,
+        "display": "Char067592_Skill_CutScene_01",
+        "guid": {
+          "Data1": 1250975717,
+          "Data2": 1334000317,
+          "Data3": 3025543340,
+          "Data4": 2768422495
+        },
+        "event": "event:/Characters/PC/BattleCutScene/Char067592_Skill_CutScene_01",
+        "lengthMs": 7879,
+        "startFrame": 3428864,
+        "endFrame": 3808768,
+        "updates": 742,
+        "finalState": 2,
+        "file": "sfx/Char067592_Skill_CutScene_01.wav",
+        "preRollFrames": 49152,
+        "preRollTimelineMs": 0,
+        "preRollSounds": [
+          {
+            "name": "Char067592_Skill_CutScene_01",
+            "streaming": false,
+            "mode": 33554954,
+            "openResult": 0,
+            "openState": 6,
+            "bufferPercent": 0,
+            "starving": false,
+            "diskBusy": true
+          }
+        ],
+        "sounds": [
+          {
+            "name": "Char067592_Skill_CutScene_01",
+            "streaming": false,
+            "mode": 33554954,
+            "openResult": 0,
+            "openState": 6,
+            "bufferPercent": 0,
+            "starving": false,
+            "diskBusy": true
+          }
+        ],
+        "frames": 379904,
+        "duration": 7.914666666666666,
+        "sha256": "4c7120235d591c7166e9fe457dec06595ccee14c304d57df4412f9963191b7f6"
+      },
+      {
+        "kind": "sfx",
+        "result": 0,
+        "display": "Char067804_Skill_CutScene_01",
+        "guid": {
+          "Data1": 2636718784,
+          "Data2": 1164320665,
+          "Data3": 1846540174,
+          "Data4": 2626814065
+        },
+        "event": "event:/Characters/PC/BattleCutScene/Char067804_Skill_CutScene_01",
+        "lengthMs": 10026,
+        "startFrame": 3883008,
+        "endFrame": 4365824,
+        "updates": 943,
+        "finalState": 2,
+        "file": "sfx/Char067804_Skill_CutScene_01.wav",
+        "preRollFrames": 49152,
+        "preRollTimelineMs": 0,
+        "preRollSounds": [],
+        "sounds": [
+          {
+            "name": "Char067804_Skill_CutScene_01",
+            "streaming": true,
+            "mode": 33751178,
+            "openResult": 0,
+            "openState": 6,
+            "bufferPercent": 0,
+            "starving": false,
+            "diskBusy": false
+          }
+        ],
+        "frames": 482816,
+        "duration": 10.058666666666667,
+        "sha256": "2269bf5ca2640b8376b4a24f1fd29d616a3b0b586d3f8ab8d56f50bac42b5aa9"
       }
     ]
   },
@@ -9273,9 +9442,10 @@
         "language": "ja-JP",
         "name": "Char061492_Cutscene2",
         "file": "ja-JP/061492/Char061492_Cutscene2.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/2E61B4D109CF590586C3953435CFA97BEE345330",
-        "sourceSha256": "eac01761b5b90a7fe168cd716ea6d82a90a5203d7e0acf3806f25b1f3936dd1d",
-        "sampleIndex": 81,
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_061401_jp.bytes.bundle",
+        "sourceHash": "66545f0964b0a9526f77caffc2e846ad",
+        "sourceSha256": "4af652b3ea3f81fe9a81821d96bad0a9d45e9e66bb047ac4acf42e07ff7486b0",
+        "sampleIndex": 82,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -9290,9 +9460,10 @@
         "language": "ja-JP",
         "name": "Char061492_Pain_1",
         "file": "ja-JP/061492/Char061492_Pain_1.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/2E61B4D109CF590586C3953435CFA97BEE345330",
-        "sourceSha256": "eac01761b5b90a7fe168cd716ea6d82a90a5203d7e0acf3806f25b1f3936dd1d",
-        "sampleIndex": 88,
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_061401_jp.bytes.bundle",
+        "sourceHash": "66545f0964b0a9526f77caffc2e846ad",
+        "sourceSha256": "4af652b3ea3f81fe9a81821d96bad0a9d45e9e66bb047ac4acf42e07ff7486b0",
+        "sampleIndex": 89,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -10089,9 +10260,10 @@
         "language": "ja-JP",
         "name": "Char065193_Cutscene1_1",
         "file": "ja-JP/065193/Char065193_Cutscene1_1.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/53FC6AE2D95C750852EDA580D3D59442912A068B",
-        "sourceSha256": "c7b0990a32a58c2357790ba81ffaaa886a2fb3dce8636576ba36ee7beeed5fb1",
-        "sampleIndex": 66,
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_065101_jp.bytes.bundle",
+        "sourceHash": "90937967c0a0fc978a0397620f4e0ae3",
+        "sourceSha256": "4dd5952b532f86721aa64ea86d8afbc3d62510c0c10ad2c6fc91e1bdfecddb90",
+        "sampleIndex": 67,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -10106,9 +10278,10 @@
         "language": "ja-JP",
         "name": "Char065193_Cutscene1_2",
         "file": "ja-JP/065193/Char065193_Cutscene1_2.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/53FC6AE2D95C750852EDA580D3D59442912A068B",
-        "sourceSha256": "c7b0990a32a58c2357790ba81ffaaa886a2fb3dce8636576ba36ee7beeed5fb1",
-        "sampleIndex": 67,
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_065101_jp.bytes.bundle",
+        "sourceHash": "90937967c0a0fc978a0397620f4e0ae3",
+        "sourceSha256": "4dd5952b532f86721aa64ea86d8afbc3d62510c0c10ad2c6fc91e1bdfecddb90",
+        "sampleIndex": 68,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -10123,9 +10296,10 @@
         "language": "ja-JP",
         "name": "Char065193_Cutscene8",
         "file": "ja-JP/065193/Char065193_Cutscene8.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/53FC6AE2D95C750852EDA580D3D59442912A068B",
-        "sourceSha256": "c7b0990a32a58c2357790ba81ffaaa886a2fb3dce8636576ba36ee7beeed5fb1",
-        "sampleIndex": 68,
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_065101_jp.bytes.bundle",
+        "sourceHash": "90937967c0a0fc978a0397620f4e0ae3",
+        "sourceSha256": "4dd5952b532f86721aa64ea86d8afbc3d62510c0c10ad2c6fc91e1bdfecddb90",
+        "sampleIndex": 69,
         "sampleRate": 44484,
         "channels": 1,
         "bitsPerSample": 16,
@@ -11840,7 +12014,8 @@
         "language": "ja-JP",
         "name": "Char021291_BattleSkill_1",
         "file": "ja-JP/021291/Char021291_BattleSkill_1.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/925395EFDFD4DB96D6896D0436458FD140EB07E1",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_021201_jp.bytes.bundle",
+        "sourceHash": "8387195baaaa229eda9d720380458a7c",
         "sourceSha256": "5e32277ccaf785489f6b2e33cf038a908947ce53fc9f4d178f7951d77b3aeddd",
         "sampleIndex": 18,
         "sampleRate": 48000,
@@ -11857,7 +12032,8 @@
         "language": "ja-JP",
         "name": "Char021291_BattleSkill_2",
         "file": "ja-JP/021291/Char021291_BattleSkill_2.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/925395EFDFD4DB96D6896D0436458FD140EB07E1",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_021201_jp.bytes.bundle",
+        "sourceHash": "8387195baaaa229eda9d720380458a7c",
         "sourceSha256": "5e32277ccaf785489f6b2e33cf038a908947ce53fc9f4d178f7951d77b3aeddd",
         "sampleIndex": 19,
         "sampleRate": 48000,
@@ -12962,7 +13138,8 @@
         "language": "ja-JP",
         "name": "Char004302_Cutscene1_2",
         "file": "ja-JP/004302/Char004302_Cutscene1_2.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/BE44A4B73444F1D4F381675B8F4E7B98E6A37D0D",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_004301_jp.bytes.bundle",
+        "sourceHash": "ef7ced191b0c92839bd19300f48d7723",
         "sourceSha256": "cec293b72e004c7602e62a5e81ffabdd493096183fe3eab4e93a3af908509e59",
         "sampleIndex": 57,
         "sampleRate": 45187,
@@ -12979,7 +13156,8 @@
         "language": "ja-JP",
         "name": "Char004302_Cutscene5_1",
         "file": "ja-JP/004302/Char004302_Cutscene5_1.wav",
-        "source": "C:/Users/admin/AppData/LocalLow/Gamfs/BrownDust II/SoundData/Patched/LocalVoice_JP/BE44A4B73444F1D4F381675B8F4E7B98E6A37D0D",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_004301_jp.bytes.bundle",
+        "sourceHash": "ef7ced191b0c92839bd19300f48d7723",
         "sourceSha256": "cec293b72e004c7602e62a5e81ffabdd493096183fe3eab4e93a3af908509e59",
         "sampleIndex": 58,
         "sampleRate": 44484,
@@ -18585,10 +18763,10 @@
         "language": "ko-KR",
         "name": "Char061492_Cutscene2",
         "file": "ko-KR/061492/Char061492_Cutscene2.wav",
-        "source": "F:\\Neowiz\\Browndust2\\Browndust2_10000001\\BrownDust II_Data\\Addressable\\548d241513cb6a110cb795e6080bf187\\202854bc525581eff2b060ffe9d512c5\\__data",
-        "bundle": "{BDNetwork.CdnInfo.Info}\\StandaloneWindows64\\{BDNetwork.CdnInfo.Resolution}\\{BDNetwork.CdnInfo.Version}\\localize-localizesound-localvoice_assets_localvoice/local_common_061401.bytes.bundle",
-        "sourceSha256": "f35f5c86b2fb085d4c72ae7c8dcd7bba306893549a3948d52659a1e2f469b8b1",
-        "sampleIndex": 81,
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_061401.bytes.bundle",
+        "sourceHash": "a030b3e8460b42714f69993bd1a0dfcb",
+        "sourceSha256": "4f71414822cc65ff309d5a0ea20f9099d9e565325622d5ad60f0e29a51a17420",
+        "sampleIndex": 82,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -18603,10 +18781,10 @@
         "language": "ko-KR",
         "name": "Char061492_Pain_1",
         "file": "ko-KR/061492/Char061492_Pain_1.wav",
-        "source": "F:\\Neowiz\\Browndust2\\Browndust2_10000001\\BrownDust II_Data\\Addressable\\548d241513cb6a110cb795e6080bf187\\202854bc525581eff2b060ffe9d512c5\\__data",
-        "bundle": "{BDNetwork.CdnInfo.Info}\\StandaloneWindows64\\{BDNetwork.CdnInfo.Resolution}\\{BDNetwork.CdnInfo.Version}\\localize-localizesound-localvoice_assets_localvoice/local_common_061401.bytes.bundle",
-        "sourceSha256": "f35f5c86b2fb085d4c72ae7c8dcd7bba306893549a3948d52659a1e2f469b8b1",
-        "sampleIndex": 88,
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_061401.bytes.bundle",
+        "sourceHash": "a030b3e8460b42714f69993bd1a0dfcb",
+        "sourceSha256": "4f71414822cc65ff309d5a0ea20f9099d9e565325622d5ad60f0e29a51a17420",
+        "sampleIndex": 89,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -18693,10 +18871,10 @@
         "language": "ko-KR",
         "name": "Char065193_Cutscene1_1",
         "file": "ko-KR/065193/Char065193_Cutscene1_1.wav",
-        "source": "F:\\Neowiz\\Browndust2\\Browndust2_10000001\\BrownDust II_Data\\Addressable\\a4e2c92e92152371da8645160f0c9627\\fa5268ee1b1d78b4cb43af385f226796\\__data",
-        "bundle": "{BDNetwork.CdnInfo.Info}\\StandaloneWindows64\\{BDNetwork.CdnInfo.Resolution}\\{BDNetwork.CdnInfo.Version}\\localize-localizesound-localvoice_assets_localvoice/local_common_065101.bytes.bundle",
-        "sourceSha256": "f7b0b1b97f03c7b2e3e66fd2e05e30c5f9261285b481ea4dcf9f2884a13ccf53",
-        "sampleIndex": 66,
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_065101.bytes.bundle",
+        "sourceHash": "9a7b2a90bfbb017fe93299bf8d8711f0",
+        "sourceSha256": "209355ca32522c9ef891b08fb11e3ea7dd2849f1315b060ba33cf86cc29212c8",
+        "sampleIndex": 67,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -18711,10 +18889,10 @@
         "language": "ko-KR",
         "name": "Char065193_Cutscene1_2",
         "file": "ko-KR/065193/Char065193_Cutscene1_2.wav",
-        "source": "F:\\Neowiz\\Browndust2\\Browndust2_10000001\\BrownDust II_Data\\Addressable\\a4e2c92e92152371da8645160f0c9627\\fa5268ee1b1d78b4cb43af385f226796\\__data",
-        "bundle": "{BDNetwork.CdnInfo.Info}\\StandaloneWindows64\\{BDNetwork.CdnInfo.Resolution}\\{BDNetwork.CdnInfo.Version}\\localize-localizesound-localvoice_assets_localvoice/local_common_065101.bytes.bundle",
-        "sourceSha256": "f7b0b1b97f03c7b2e3e66fd2e05e30c5f9261285b481ea4dcf9f2884a13ccf53",
-        "sampleIndex": 67,
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_065101.bytes.bundle",
+        "sourceHash": "9a7b2a90bfbb017fe93299bf8d8711f0",
+        "sourceSha256": "209355ca32522c9ef891b08fb11e3ea7dd2849f1315b060ba33cf86cc29212c8",
+        "sampleIndex": 68,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -18729,10 +18907,10 @@
         "language": "ko-KR",
         "name": "Char065193_Cutscene8",
         "file": "ko-KR/065193/Char065193_Cutscene8.wav",
-        "source": "F:\\Neowiz\\Browndust2\\Browndust2_10000001\\BrownDust II_Data\\Addressable\\a4e2c92e92152371da8645160f0c9627\\fa5268ee1b1d78b4cb43af385f226796\\__data",
-        "bundle": "{BDNetwork.CdnInfo.Info}\\StandaloneWindows64\\{BDNetwork.CdnInfo.Resolution}\\{BDNetwork.CdnInfo.Version}\\localize-localizesound-localvoice_assets_localvoice/local_common_065101.bytes.bundle",
-        "sourceSha256": "f7b0b1b97f03c7b2e3e66fd2e05e30c5f9261285b481ea4dcf9f2884a13ccf53",
-        "sampleIndex": 68,
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_065101.bytes.bundle",
+        "sourceHash": "9a7b2a90bfbb017fe93299bf8d8711f0",
+        "sourceSha256": "209355ca32522c9ef891b08fb11e3ea7dd2849f1315b060ba33cf86cc29212c8",
+        "sampleIndex": 69,
         "sampleRate": 48000,
         "channels": 1,
         "bitsPerSample": 16,
@@ -20288,6 +20466,438 @@
         "peak": 26600,
         "rms": 7322.685577309169,
         "sha256": "602270a303c95c2d7f1e2bae9ffd5022da690a9af21a2a713712ad83c36c15e3"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char003502_Cutscene3_1",
+        "file": "ko-KR/003502/Char003502_Cutscene3_1.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_003501.bytes.bundle",
+        "sourceHash": "9e6f1bb3616fab8c41c2d3d8a676d89a",
+        "sourceSha256": "97bb86e3b6aa89122f1bbaa328ef0d69e6b397542a503cc2d8a3cd94a6e2060d",
+        "sampleIndex": 54,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 104192,
+        "duration": 2.1706666666666665,
+        "bytes": 208428,
+        "peak": 25236,
+        "rms": 2491.325307790064,
+        "sha256": "282d63fda67cb11b56805fc495e103448a89f8977815ff1b49150c61e5cfd5b9"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char003502_Cutscene3_2",
+        "file": "ko-KR/003502/Char003502_Cutscene3_2.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_003501.bytes.bundle",
+        "sourceHash": "9e6f1bb3616fab8c41c2d3d8a676d89a",
+        "sourceSha256": "97bb86e3b6aa89122f1bbaa328ef0d69e6b397542a503cc2d8a3cd94a6e2060d",
+        "sampleIndex": 55,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 77312,
+        "duration": 1.6106666666666667,
+        "bytes": 154668,
+        "peak": 21517,
+        "rms": 3283.275078941505,
+        "sha256": "5c9e4e194841667ad66e1495b45d985a746775a681b7bb573fa0cff405a98bc3"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char003694_Cutscene5_2",
+        "file": "ko-KR/003694/Char003694_Cutscene5_2.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_003601.bytes.bundle",
+        "sourceHash": "562e533ef990cbba994ea021fc434ae2",
+        "sourceSha256": "ab31b6926e3ba88aa28b877ca029d8ddcdcb0c84403ef9793af2f4528bb952e3",
+        "sampleIndex": 120,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 149760,
+        "duration": 3.12,
+        "bytes": 299564,
+        "peak": 32762,
+        "rms": 5985.612366143476,
+        "sha256": "1e9dc841f63d3c6fe22ce543bb81d23bc54b64eb1abb5b8014e31d1909fa6a16"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char003694_Cutscene6",
+        "file": "ko-KR/003694/Char003694_Cutscene6.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_003601.bytes.bundle",
+        "sourceHash": "562e533ef990cbba994ea021fc434ae2",
+        "sourceSha256": "ab31b6926e3ba88aa28b877ca029d8ddcdcb0c84403ef9793af2f4528bb952e3",
+        "sampleIndex": 121,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 184832,
+        "duration": 3.8506666666666667,
+        "bytes": 369708,
+        "peak": 32768,
+        "rms": 5402.854355365059,
+        "sha256": "7621a256817f0ec0885eb7d55d60921b5cf69e0618cae2c0dc66f563b249477f"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char003694_Cutscene9",
+        "file": "ko-KR/003694/Char003694_Cutscene9.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_003601.bytes.bundle",
+        "sourceHash": "562e533ef990cbba994ea021fc434ae2",
+        "sourceSha256": "ab31b6926e3ba88aa28b877ca029d8ddcdcb0c84403ef9793af2f4528bb952e3",
+        "sampleIndex": 122,
+        "sampleRate": 35343,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 56320,
+        "duration": 1.5935262994086523,
+        "bytes": 112684,
+        "peak": 14355,
+        "rms": 3366.425659781277,
+        "sha256": "68a66aec4571753ebfe57e72e9b3c4c4dd744335057ca74d7f8664eb1fa3daab"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char004302_Cutscene1_2",
+        "file": "ko-KR/004302/Char004302_Cutscene1_2.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_004301.bytes.bundle",
+        "sourceHash": "0ba1f3eb11ba0d242b5037925f8f1681",
+        "sourceSha256": "620abaf14a57ee56ebf3390be6943081b6303308a3ad36e74ee422db2ac3e116",
+        "sampleIndex": 57,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 77312,
+        "duration": 1.6106666666666667,
+        "bytes": 154668,
+        "peak": 22026,
+        "rms": 3123.5982045520773,
+        "sha256": "7485e8658f52468dc7b40e97b27d133af25b658136b542b341645a9cddd5b96b"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char004302_Cutscene5_1",
+        "file": "ko-KR/004302/Char004302_Cutscene5_1.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_004301.bytes.bundle",
+        "sourceHash": "0ba1f3eb11ba0d242b5037925f8f1681",
+        "sourceSha256": "620abaf14a57ee56ebf3390be6943081b6303308a3ad36e74ee422db2ac3e116",
+        "sampleIndex": 58,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 91392,
+        "duration": 1.904,
+        "bytes": 182828,
+        "peak": 21081,
+        "rms": 3252.895859648386,
+        "sha256": "b36017695118d384b06eaef61e6dd065f1196abfd0a3a34feb04f15bc877e083"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char021291_BattleSkill_1",
+        "file": "ko-KR/021291/Char021291_BattleSkill_1.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_021201.bytes.bundle",
+        "sourceHash": "cf9ea654a52a58915cd3fc70e4cd2611",
+        "sourceSha256": "281b33def51d84d9ca6b7704a2fc5b805414e05189f0ffb2dfff7534538e258d",
+        "sampleIndex": 18,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 53760,
+        "duration": 1.12,
+        "bytes": 107564,
+        "peak": 24658,
+        "rms": 3045.546080947651,
+        "sha256": "9c65cb1eb9990baac70dabf27d108ba1b947b0c5412ebd6988d2cf0ae1fdfcfd"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char021291_BattleSkill_2",
+        "file": "ko-KR/021291/Char021291_BattleSkill_2.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_021201.bytes.bundle",
+        "sourceHash": "cf9ea654a52a58915cd3fc70e4cd2611",
+        "sourceSha256": "281b33def51d84d9ca6b7704a2fc5b805414e05189f0ffb2dfff7534538e258d",
+        "sampleIndex": 19,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 158208,
+        "duration": 3.296,
+        "bytes": 316460,
+        "peak": 17825,
+        "rms": 2599.4780437912846,
+        "sha256": "4bd497759ea39273a85cbaf696d1100889180fe35d23dee2b30a0b14c8d8a8b5"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char067592_Cutscene2",
+        "file": "ko-KR/067592/Char067592_Cutscene2.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_067501.bytes.bundle",
+        "sourceHash": "d158ff3d73533ae4ed541452fb0c423f",
+        "sourceSha256": "3bb5229e37e84dfa310e947536c359426af5df49e3d2a310de3653622fc90fdf",
+        "sampleIndex": 106,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 114432,
+        "duration": 2.384,
+        "bytes": 228908,
+        "peak": 32703,
+        "rms": 4656.386177745306,
+        "sha256": "96bda1a96a8399d18d88e638dc2082746a866db9759fb273bec078a25e2f6771"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char067592_Cutscene4",
+        "file": "ko-KR/067592/Char067592_Cutscene4.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_067501.bytes.bundle",
+        "sourceHash": "d158ff3d73533ae4ed541452fb0c423f",
+        "sourceSha256": "3bb5229e37e84dfa310e947536c359426af5df49e3d2a310de3653622fc90fdf",
+        "sampleIndex": 107,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 92416,
+        "duration": 1.9253333333333333,
+        "bytes": 184876,
+        "peak": 26600,
+        "rms": 4154.886466916638,
+        "sha256": "8ea82b611a91692aa350c482cd1f13fcd01d682c68a6643fe68dee8de86895ff"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char067592_Cutscene8",
+        "file": "ko-KR/067592/Char067592_Cutscene8.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_067501.bytes.bundle",
+        "sourceHash": "d158ff3d73533ae4ed541452fb0c423f",
+        "sourceSha256": "3bb5229e37e84dfa310e947536c359426af5df49e3d2a310de3653622fc90fdf",
+        "sampleIndex": 108,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 63232,
+        "duration": 1.3173333333333332,
+        "bytes": 126508,
+        "peak": 20956,
+        "rms": 1266.769661719919,
+        "sha256": "40fb04eebacf3cac00a03b20e98226dbde304c1199e592bdc7da8fb2b822962a"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char067804_Cutscene1_1",
+        "file": "ko-KR/067804/Char067804_Cutscene1_1.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_067801.bytes.bundle",
+        "sourceHash": "9f6c05b176c9ff30ff0c300ce6e1ff5e",
+        "sourceSha256": "727b4178cd59da5916d58e8b95ba1b1c7e6da26b708636d079e6f54f10d069e1",
+        "sampleIndex": 81,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 136960,
+        "duration": 2.8533333333333335,
+        "bytes": 273964,
+        "peak": 15302,
+        "rms": 2240.90925800205,
+        "sha256": "ff1777e80e891fd5ef5d61112e1f7108c8f2211bd6f272592a5118d936011658"
+      },
+      {
+        "language": "ko-KR",
+        "name": "Char067804_Cutscene1_2",
+        "file": "ko-KR/067804/Char067804_Cutscene1_2.wav",
+        "source": "localize-localizesound-localvoice_assets_localvoice/local_common_067801.bytes.bundle",
+        "sourceHash": "9f6c05b176c9ff30ff0c300ce6e1ff5e",
+        "sourceSha256": "727b4178cd59da5916d58e8b95ba1b1c7e6da26b708636d079e6f54f10d069e1",
+        "sampleIndex": 82,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 121856,
+        "duration": 2.538666666666667,
+        "bytes": 243756,
+        "peak": 31494,
+        "rms": 3414.647822728744,
+        "sha256": "746c07ab37ffd522d25834d869d00e6fe5841895d2d4ae3335085a210b3ea09b"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char003502_Cutscene3_1",
+        "file": "ja-JP/003502/Char003502_Cutscene3_1.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_003501_jp.bytes.bundle",
+        "sourceHash": "5a43ab6854364dcb2acf8f947451be97",
+        "sourceSha256": "da9a10a27fee51e19c454c7767d578cf4f3551bc98c7f1dc01427969505c94de",
+        "sampleIndex": 54,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 106496,
+        "duration": 2.2186666666666666,
+        "bytes": 213036,
+        "peak": 26771,
+        "rms": 5017.959962557351,
+        "sha256": "5aae7d946618582273e14d02019b2c31091c17a8c6251b7bb56ca1194c4fb557"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char003502_Cutscene3_2",
+        "file": "ja-JP/003502/Char003502_Cutscene3_2.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_003501_jp.bytes.bundle",
+        "sourceHash": "5a43ab6854364dcb2acf8f947451be97",
+        "sourceSha256": "da9a10a27fee51e19c454c7767d578cf4f3551bc98c7f1dc01427969505c94de",
+        "sampleIndex": 55,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 89856,
+        "duration": 1.872,
+        "bytes": 179756,
+        "peak": 26310,
+        "rms": 5869.418817160291,
+        "sha256": "53ac626884c6b42c62db7e6e776a1b1b6e213683ac930723468d438bff44fc77"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char003694_Cutscene5_2",
+        "file": "ja-JP/003694/Char003694_Cutscene5_2.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_003601_jp.bytes.bundle",
+        "sourceHash": "5f66d7b36b90c1f2cc964b75735cebdd",
+        "sourceSha256": "7043baab49375dc302236813931e37e1e054fe8f19821fd4dd18da9fca101dde",
+        "sampleIndex": 120,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 158720,
+        "duration": 3.3066666666666666,
+        "bytes": 317484,
+        "peak": 26654,
+        "rms": 6941.602128515425,
+        "sha256": "7126fbca514e13d05947b169e38ed65581c5c61f815f4ac2561b4335b59e797e"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char003694_Cutscene6",
+        "file": "ja-JP/003694/Char003694_Cutscene6.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_003601_jp.bytes.bundle",
+        "sourceHash": "5f66d7b36b90c1f2cc964b75735cebdd",
+        "sourceSha256": "7043baab49375dc302236813931e37e1e054fe8f19821fd4dd18da9fca101dde",
+        "sampleIndex": 121,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 175104,
+        "duration": 3.648,
+        "bytes": 350252,
+        "peak": 27121,
+        "rms": 6806.500627756319,
+        "sha256": "d612ac978cc50d47b67b4cbdab8ef53d4efbfc0a87a43841a5a2b1f47039a965"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char003694_Cutscene9",
+        "file": "ja-JP/003694/Char003694_Cutscene9.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_003601_jp.bytes.bundle",
+        "sourceHash": "5f66d7b36b90c1f2cc964b75735cebdd",
+        "sourceSha256": "7043baab49375dc302236813931e37e1e054fe8f19821fd4dd18da9fca101dde",
+        "sampleIndex": 122,
+        "sampleRate": 42375,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 31488,
+        "duration": 0.7430796460176992,
+        "bytes": 63020,
+        "peak": 23576,
+        "rms": 4933.44101355073,
+        "sha256": "e30204814ab93901ccb09cbcf69e7c89f69977d1b47fd731a0b7d5028e82162b"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char067592_Cutscene2",
+        "file": "ja-JP/067592/Char067592_Cutscene2.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_067501_jp.bytes.bundle",
+        "sourceHash": "abaa64ad9dc8f8732a32b2cab5075bad",
+        "sourceSha256": "30452006303c77dbd7137ed02ee6f65e5e1ac93ea65b90f6eb030fd07ff55b3c",
+        "sampleIndex": 106,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 113664,
+        "duration": 2.368,
+        "bytes": 227372,
+        "peak": 26781,
+        "rms": 6950.792074210966,
+        "sha256": "eccd367b4288aa4ea0e7aaccb78fdffcd7f494beb75f229fbd958196db60404b"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char067592_Cutscene4",
+        "file": "ja-JP/067592/Char067592_Cutscene4.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_067501_jp.bytes.bundle",
+        "sourceHash": "abaa64ad9dc8f8732a32b2cab5075bad",
+        "sourceSha256": "30452006303c77dbd7137ed02ee6f65e5e1ac93ea65b90f6eb030fd07ff55b3c",
+        "sampleIndex": 107,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 59392,
+        "duration": 1.2373333333333334,
+        "bytes": 118828,
+        "peak": 26480,
+        "rms": 5138.997026488503,
+        "sha256": "93039f6d7ec14639ae2d5c6601bb9fa70dc02cdb03edc500d28ed3ca48b81dac"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char067592_Cutscene8",
+        "file": "ja-JP/067592/Char067592_Cutscene8.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_067501_jp.bytes.bundle",
+        "sourceHash": "abaa64ad9dc8f8732a32b2cab5075bad",
+        "sourceSha256": "30452006303c77dbd7137ed02ee6f65e5e1ac93ea65b90f6eb030fd07ff55b3c",
+        "sampleIndex": 108,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 46848,
+        "duration": 0.976,
+        "bytes": 93740,
+        "peak": 19815,
+        "rms": 3313.6577717911537,
+        "sha256": "577e3f99a68133d975ed2232c71749a90b297b206ea57d306181e1e222ea9ff2"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char067804_Cutscene1_1",
+        "file": "ja-JP/067804/Char067804_Cutscene1_1.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_067801_jp.bytes.bundle",
+        "sourceHash": "432a5ffb52eb982d4bb9166f256c8868",
+        "sourceSha256": "42449b9d4fc9195465e852e7d2429b43db3a5f414d0220dfccbc86aaf0607da3",
+        "sampleIndex": 81,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 98560,
+        "duration": 2.0533333333333332,
+        "bytes": 197164,
+        "peak": 15524,
+        "rms": 3830.401592479467,
+        "sha256": "15ff266094914e8c672280c37f989d86af7b3c2ce4aec493204d5f59d63ec348"
+      },
+      {
+        "language": "ja-JP",
+        "name": "Char067804_Cutscene1_2",
+        "file": "ja-JP/067804/Char067804_Cutscene1_2.wav",
+        "source": "localize-localizesound-localvoice_jp_assets_localvoice_jp/local_common_067801_jp.bytes.bundle",
+        "sourceHash": "432a5ffb52eb982d4bb9166f256c8868",
+        "sourceSha256": "42449b9d4fc9195465e852e7d2429b43db3a5f414d0220dfccbc86aaf0607da3",
+        "sampleIndex": 82,
+        "sampleRate": 48000,
+        "channels": 1,
+        "bitsPerSample": 16,
+        "frames": 110848,
+        "duration": 2.3093333333333335,
+        "bytes": 221740,
+        "peak": 27301,
+        "rms": 6908.491873505837,
+        "sha256": "76688a56a93f7c17f0070e31c5c9997032427b85cb8320f4c7443bf6e2708614"
       }
     ],
     "inventory": [
@@ -23409,341 +24019,177 @@
     }
   ],
   "currentBuild": {
-    "gameVersion": "2.39.10",
-    "catalogHash": "b6638a00fb6584b4b0ea6f78fedbad6d",
+    "gameVersion": "2.40.15",
+    "catalogHash": "d9a6b2fbb8568c46bbdc7a6530b433c3",
     "renderer": "FMOD 2.03.12 WAVWRITER_NRT, Studio SYNCHRONOUS_UPDATE, Core STREAM_FROM_UPDATE, paused pre-roll at timeline 0, 48kHz stereo PCM16, 512-frame DSP blocks",
     "renderBanks": [
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\SoundMaster\\28B5628854E30FBBA375EEBEE1CF55DB483C71B4",
-        "result": 0,
+        "bundleId": "common-soundmaster_assets_all.bundle",
+        "bundleHash": "38bf7280c4da069e28edc7f00f86d54e",
+        "bank": "Master",
         "sha256": "2eb15181231933b838f742635456efa9f1692445ee045cf944b2da2987314c10"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\SoundMaster\\670376621CD06FEABE98436E50C388089C4A17DE",
-        "result": 0,
-        "sha256": "9496611e239cf7a9c76c39ffb4bc2be9f1ae654c0f6b69e9c5b4140cb666dae9"
+        "bundleId": "common-soundmaster_assets_all.bundle",
+        "bundleHash": "38bf7280c4da069e28edc7f00f86d54e",
+        "bank": "Master.strings",
+        "sha256": "a4b81a077a91a9be9ba4e8b205ac2d9e76945fcc10a34562998da807b0b5b851"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\SoundMaster\\EBD132D43FEFEB15B4E5E2ECD51B590F52947420",
-        "result": 0,
-        "sha256": "331c7fe22a1a82b9271fb7c7d72b6ec4cf6b74acfbbdaf55514178d2a84f8c07"
+        "bundleId": "common-interactionvoice_assets_bundleinteractionvoice/interaction_char067592.bytes.bundle",
+        "bundleHash": "3dd75d10b15e97637807d39e56097148",
+        "bank": "Interaction_Char067592",
+        "sha256": "34a8e661da230884fd55651b7e95ea8acdd679bbf6169db254d092b15c66a4d5"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\0310379CEF43B1A98259BC22481DB95F964CFC01",
-        "result": 0,
-        "sha256": "f7102af4a27306b58b068273b1e8e3f0f3a31e79db5737a4b0570726938fb180"
+        "bundleId": "common-sound_assets_sound/character_skills.bytes.bundle",
+        "bundleHash": "ebd9df03a6665943d769eb1bad17614e",
+        "bank": "Character_Skills",
+        "sha256": "72340b15a0a781a0534b5617ff6991ae3d0ffdbc4c6affbac1c6230f66f9d047"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\0819BDE969F4F0A514DE0197DB21DDD6F016C21E",
-        "result": 0,
-        "sha256": "752f43b37e5fbb92175d31c9442f716bd00c7f62d3efacdd2810b55c1dabc6cd"
+        "bundleId": "common-sound_assets_sound/character_skills_group00.bytes.bundle",
+        "bundleHash": "9a4b813b6c6f52a46dd49522d1988e67",
+        "bank": "Character_Skills_Group00",
+        "sha256": "cef8a7b2a63291d6c0afb8291cf69cf15926b86a491ff95cff1e7a91f5c67709"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\09E2A91DD9247E32505219ADF894CDC206A88A19",
-        "result": 0,
-        "sha256": "da9addb53086bceb2372557b6ef41d11acf2c325a7935d52ab44d720115b6f21"
+        "bundleId": "common-sound_assets_sound/character_skills_group01.bytes.bundle",
+        "bundleHash": "1cc6c4e3927fc3ba549b598c59cc501c",
+        "bank": "Character_Skills_Group01",
+        "sha256": "b077c51339b905ba52164f0e4cc0866e6812e187b0035dadb8448719715c0e9a"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\0C896B80D6A4E61C1C2B5A7DD82F2ABBBA59DC16",
-        "result": 0,
-        "sha256": "95bc4fac109d0634c38b728da1083678dffc8466944b2b2148e3b2675dc3cf21"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\14891A217F2956C8EB6FB27CC5BC260C2F8C841C",
-        "result": 0,
-        "sha256": "b50ff48367b1cf4d79f8b213c817dba3a1788fde9612d035a7303917cc11068f"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\1F1557DEA7EA1EE5D14DDFF997468A84609F332C",
-        "result": 0,
-        "sha256": "8fe867c75db59d5b0287ecf419c0925a2b92483f07146c030b85eb5a96bf32c8"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\220EB6E87813AB4C1B462D07617D3036FC6FE155",
-        "result": 0,
-        "sha256": "fce26f679eccaa9c2c344c7abbe1356a4c784e8b66702fc71f5348df5887b2a5"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\236138E5927511B9FA680CF27347AF396F0B9887",
-        "result": 0,
-        "sha256": "0d96f3bd5f7f90fd3b3d2863702fba2709870c162eac671d99fee416f9ffd638"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\247DC0536C26B878007035072B5B23910439A851",
-        "result": 0,
-        "sha256": "8e756f00062224341583d16e76978745e21bea8c801a2b0b50fe5cab7cb74399"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\247DF8AD21B0BB584D5EB7FD0FC98177C22D6716",
-        "result": 0,
-        "sha256": "f19186c798c5e49197a0f360680cf7ac844a6a626249cc61ec09f6107c6029f8"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\248EF3BE0DE9804CA09CADC13BD2137FD4D6DCB7",
-        "result": 0,
-        "sha256": "e1ca06d054386533cc774f28ce60fa2e172938bd43f3fbf97f9a8c7fd8cafbed"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\2766F07DE544DDCF9A3D75FC67A2EEEFF0CE845A",
-        "result": 0,
-        "sha256": "a017ba05066e7755d874b9d0a86cfa2f93afcef96d04ed0bbb210c28d31f8a61"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\29224C2CED224AD8E9A444CB56BA11B779E0456B",
-        "result": 0,
-        "sha256": "c1c139864e7e67163bc027158747862799bbb1380e6310dd1595a4f68da6439c"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\2A041DA5ED9F47CAA36781F0CDBB1E6FEBBA77B5",
-        "result": 0,
-        "sha256": "c1b4f624902e724be8d570ade8ffa816c2091bf020a8d8c02b55cc685325359a"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\308E94D12622D693D91EC18941E84794F0209672",
-        "result": 0,
-        "sha256": "0df87b174cba3c00a022f13ca1e723d601af2dd26f67dcd65fb45aa382d1d3a6"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\342271E9887477BD308B35108B7346D60DDED17E",
-        "result": 0,
-        "sha256": "5eee84a58947754de0da0bcf0f067a46e7d525d26aff26808045d9ef2616c22a"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\351E692724866C2B2FA349E6F7D5248D382F7D7A",
-        "result": 0,
-        "sha256": "fd4ba4a9a383a4859cab1edb5d9a54e4cebe1bb3fe31ceb87ec75370170a059b"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\3B1103587489BCE5FB5721EB018041FF84313BFD",
-        "result": 0,
-        "sha256": "27bc7a8c616e7a499db420e559891bf81f42a9f95f33daaafe1b58925420f158"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\3BD6E241244C1B1DEE19F8B6C6A5593A7E90ADBE",
-        "result": 0,
-        "sha256": "ed32b322e03febcb7657df5879b076abf28e463c454b5e6e43121d0cdbf826be"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\41456672A62B74FAABD95FD5E61D607A28CFE209",
-        "result": 0,
-        "sha256": "8bb2ffe98131d1e8159f200f85324adc01683417d961a1eceb92f2e5f1b7c221"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\50F6143AEB77EE9D3C7780091BE2104AD5CDCA5D",
-        "result": 0,
-        "sha256": "5c1b30b66c6ac49788e189c995b89a6d5b4b3bd4784fbc8d83b49a3fcf6e417e"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\530B9E8F8EDFDAAEFBCA2C5C4E5981131FD28587",
-        "result": 0,
-        "sha256": "b3f5c16a60ac947a3dacc4ccfed2cce47dd056a76dea395908b6ef3aed8e1af3"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\537AECE25FCA286DD75B748A87C0305A6DF83D0F",
-        "result": 0,
-        "sha256": "5912b81aafe7b08f77a484efb17f1c029927def2c0a91dc3f866ed4f7eb2abd5"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\58FF8588AD033637A7C591920B285F68C8627E5A",
-        "result": 0,
-        "sha256": "5103a61776130315c71d3ed4e36a3fb6e4bf93861d273b2be86fdcfb67983ba8"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\605A0D4027E7586BDC419C18CF09757D2FC0BD11",
-        "result": 0,
-        "sha256": "a5894fece9afa309be3866aa8af51666e9b0a7fc93be63780b8e5d2b63a217a1"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\686BAF5C5687D19BB370AF8D0B6041A0018A054D",
-        "result": 0,
-        "sha256": "6fa55554b436ec5f866e8eb787917c4d29853e0d2f0eee52eab20a0dd71e6edf"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\79C7F73975453DB1DCF2DF9B7826678B28711775",
-        "result": 0,
-        "sha256": "90dcdbb8ff0e9c523944a4c6fd19659262c0c1e2eb15ff36b441084bf09f8ad6"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\7D93265151529E1F6A412559625BAFE3F4A4ADCF",
-        "result": 0,
-        "sha256": "a73753742373c13f6f30c4ca26792a9a6696ea19e26ed9ae57dead6ca42999c2"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\85CDEA6AA612121FE8335E053227F31AD0BE5814",
-        "result": 0,
-        "sha256": "cf1f8a09d74f90a20c1b6e52c7cf2fed2c5c28ae7e563e7919d51e82a9f3f28b"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\89B2C23FAF6797B9BC44D94770123B8A7BB4DF30",
-        "result": 0,
-        "sha256": "b55402ac742aa0727fb8bfdb0c996c30dedfb20069ac1a40250bafaae37e95ef"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\9032622C7211BEC06E3F9568721D0F8D732E49EE",
-        "result": 0,
+        "bundleId": "common-sound_assets_sound/monster_skills.bytes.bundle",
+        "bundleHash": "c7c164590dd3b6866a0fab9565938e81",
+        "bank": "Monster_Skills",
         "sha256": "4af82673a23bd6e50b1cc8c8781032acbe53cc0747ff28985c834f14c232e063"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\930C110A06A010CD811413A6DFE7555F0B78320E",
-        "result": 0,
-        "sha256": "a12a673243655b2ea37db80dfe4260291ce5140222aec98420c36c8f36677615"
+        "bundleId": "common-sound_assets_sound/monster_skills_group00.bytes.bundle",
+        "bundleHash": "30aa8bed7b2be59b1a4f9feb03b7b9d9",
+        "bank": "Monster_Skills_Group00",
+        "sha256": "0df87b174cba3c00a022f13ca1e723d601af2dd26f67dcd65fb45aa382d1d3a6"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\9888B638CB1CEBEBBE29BB80CD873246EADCF096",
-        "result": 0,
-        "sha256": "319bc4cd5b0ccd88a3c6b35f3c1325371f57e97f7885825ee3fad036823ba0b9"
+        "bundleId": "common-sound_assets_sound/monster_skills_group01.bytes.bundle",
+        "bundleHash": "fe8f1d436fad70297da02ffdf0f9cdcf",
+        "bank": "Monster_Skills_Group01",
+        "sha256": "fa0a40e73e11a2c7ba25eea42edd85e7e072481cd4345ce689053ee37edc6a68"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\9C365B958F8C0CB0B1F66F972C81F675317730D2",
-        "result": 0,
-        "sha256": "a4cb3156e4be8e5405002cbff4780c21cced1cd1f7ccb687996333cb984454d1"
+        "bundleId": "common-sound_assets_sound/ui_talent_skills.bytes.bundle",
+        "bundleHash": "49dc7ef53c97ca9cdae4723d1b42efff",
+        "bank": "UI_Talent_Skills",
+        "sha256": "6fa55554b436ec5f866e8eb787917c4d29853e0d2f0eee52eab20a0dd71e6edf"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\A17FADEBF070040C03B70996AD24F265443BDA0C",
-        "result": 0,
+        "bundleId": "common-sound_assets_sound/visual_interaction_bgm.bytes.bundle",
+        "bundleHash": "fc429f11d29f298c4f1b72b23106a4b9",
+        "bank": "Visual_Interaction_BGM",
+        "sha256": "d8c16a422c259582ff23b38e4a0c819e21321eded92182c9d52b43e166f5ad79"
+      },
+      {
+        "bundleId": "common-sound_assets_sound/visual_interaction_sfx.bytes.bundle",
+        "bundleHash": "8a687409ceeaa51d41d9257cd2a117da",
+        "bank": "Visual_Interaction_SFX",
+        "sha256": "752f43b37e5fbb92175d31c9442f716bd00c7f62d3efacdd2810b55c1dabc6cd"
+      },
+      {
+        "bundleId": "common-sound_assets_sound/visual_novel_bgm.bytes.bundle",
+        "bundleHash": "32438d5a792dfed026506eb0e99a1c78",
+        "bank": "Visual_Novel_BGM",
         "sha256": "c0d831ef4d3a45f12afec8317d6a4c0809ec0a3de42dc5a7a6a69cd1f7212a11"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\A231BA47E28DD0FF0EE7D6EF908FEE01516C7D29",
-        "result": 0,
-        "sha256": "5f3f39c9e5b1fad0e2e416bd55452223e7f9472bcb7134b671b79408addfc52b"
+        "bundleId": "common-sound_assets_sound/visual_novel_bgm_group00.bytes.bundle",
+        "bundleHash": "9e94b61697ef73fd69755b0a817dd84b",
+        "bank": "Visual_Novel_BGM_Group00",
+        "sha256": "eefcbdf29f8f315f8e52865fb0e0fb1d49131924dfdb17f77e2e894153e22ad1"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\A49E2E1EF77692418B34FD5DD5BAE357D4AAD71F",
-        "result": 0,
-        "sha256": "65c70e66199b19f0b57173a3f249c71273cd16b9daf39c744bbdc586341d3c27"
+        "bundleId": "common-sound_assets_sound/visual_novel_bgm_group01.bytes.bundle",
+        "bundleHash": "62290326e866c2d009467c62ccfe7f22",
+        "bank": "Visual_Novel_BGM_Group01",
+        "sha256": "bf7f3a8ee6d23529b617478f317fbb9e957d11bf3186b2d9319bf019d67a963b"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\A94AA353416DED51C9CA0C7CF7BEB96844D3F8D3",
-        "result": 0,
-        "sha256": "4ec024f4da051e14344b2a9b4b724016e15ad555519eee48b1c1fc599b73a09a"
+        "bundleId": "common-sound_assets_sound/visual_novel_sfx.bytes.bundle",
+        "bundleHash": "b0c0bb37837993c68dc6f01eee9cb0ee",
+        "bank": "Visual_Novel_SFX",
+        "sha256": "7854cbcc94202389373857728e7881458aaae604cf605d8fe8fb9d36de160a7c"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\AB94D40BD5E4B28844001A1BCA237C70951D5154",
-        "result": 0,
-        "sha256": "e9c1017a5d860fee8a3dc3c034cf21ae4b539f98d1e8016f67a07bc2dd28f94c"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\AD2D4E35735FF0C5FDA326D5028F1BDE6EC8E4B0",
-        "result": 0,
-        "sha256": "0f270fd18f9568e9c9481f0207259364634c81c613aae0c711f8e03598013797"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\BCC5DDCBC57C5C62B0260E9A1FF6841E35D1B433",
-        "result": 0,
-        "sha256": "1dbeee894da8fefc9e6c6568072263537bbbdd27042f05f067877de1549c5b69"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\C17A405445C2FD8C026871A9168BA1DD96A4CE2B",
-        "result": 0,
-        "sha256": "54869c32328337f41fb588d309df1105e65f57d23c876bac55bff4efc552abda"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\C7907D2D85E3F8D3A5393B8AED75B38AAA17463D",
-        "result": 0,
-        "sha256": "9063f42a600f519643931df9a88fc8e311aa96c5bf1e7ae11430da12aed71ea1"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\C99DA2E4766BF79264E9C6BE09C7443B5C37FD81",
-        "result": 0,
-        "sha256": "18ffd5413f4c0d8ab52e002c128287581d909301c9d5de69d0a6b27e5a133e40"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\CE87F6173004134036C20501136FEA7B1E4289EA",
-        "result": 0,
-        "sha256": "ae16b8f441e5a0da1c9acfb1e4ec7b4834d49a7d58519ff5a36f97486e800aee"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\D203CA8844C3B445F1B57E4475FB50102F07DEF2",
-        "result": 0,
-        "sha256": "4079f0eda9b6fda98528dcdc8a358beb8b751c9c1f0df6d12445989d1ece5e86"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\D4B503032649CAEB5256EDAE7E1AE4DED1C76167",
-        "result": 0,
-        "sha256": "840807aff4d94e15ea875e7b3616645cc4f73028d2feffdd257d223435dd02cc"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\D4E7FE2427234E45CA05E4BA7A21DD670D8AA7BF",
-        "result": 0,
-        "sha256": "7f77fbb7e3964e9fae732504b14e911f9b5f03cdf44c622cc1e0953009e64853"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\DB970FAB3DBD3D7ACC0EFF0C32D8ED9E3BD1278F",
-        "result": 0,
-        "sha256": "06f8867f72393f529a02984dd99604b54178e15ec4e445e1f0ba6233b008f22f"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\DC252FA43A468B13A2A842F6D31A044768B99F46",
-        "result": 0,
-        "sha256": "90478435615694159e488207bf4f14206d893488dd532e92893a87c9ff02e91b"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\DCB18C4D5E8C94DF1595367F1AB9AF6C341DEE66",
-        "result": 0,
-        "sha256": "6b5f94710dcf60c18f37d93a56f67b7e46aca71886e8f4437ce4276f8f8200ff"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\DF284A604AA9C2AE2FA385039C77AC384BB2D0C1",
-        "result": 0,
-        "sha256": "8b09783fa6f7ebe7c28818cafff4dc265ee455e24941d710bb8f48479259810d"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\E3A13E025174640A28EF3BE90D264D8C698DB01F",
-        "result": 0,
-        "sha256": "861eaaad802e47b5f539e4429955cd9a58df9b13d7a794a9f77520ef4b1b3e4d"
-      },
-      {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\E918091C2C824A1E63B31E11C133B412AF695EFE",
-        "result": 0,
+        "bundleId": "common-sound_assets_sound/voice_visual_novel.bytes.bundle",
+        "bundleHash": "0524a533534007b09cb89c62454798c0",
+        "bank": "Voice_Visual_Novel",
         "sha256": "88a3783b243162c8999a0de0509a837ea9f7866d76cfe4b6f0c9e81bf9a5c226"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\FD621C7BB2F9F9DB712C407BBEAC4D878104CD9D",
-        "result": 0,
-        "sha256": "1e6a91e4e6bb4bf80432b16a005a1c31ba7a6c0a2da7110c610c5c233d7b6276"
+        "bundleId": "common-sound_assets_sound/voice_visual_novel_group00.bytes.bundle",
+        "bundleHash": "870987e3ebd959d706b9ceec3dbe37c3",
+        "bank": "Voice_Visual_Novel_Group00",
+        "sha256": "ed32b322e03febcb7657df5879b076abf28e463c454b5e6e43121d0cdbf826be"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\FE23D945DABB1D74FD3DC5D788387ACA06D29A25",
-        "result": 0,
-        "sha256": "88e57d749149c96251dfba45ff40a7f62ce06670f21ff9a80303bb4e225ef4c0"
+        "bundleId": "common-soundmaster_assets_all.bundle",
+        "bundleHash": "38bf7280c4da069e28edc7f00f86d54e",
+        "bank": "UI_Title_Screen",
+        "sha256": "9496611e239cf7a9c76c39ffb4bc2be9f1ae654c0f6b69e9c5b4140cb666dae9"
       },
       {
-        "file": "C:\\Users\\admin\\AppData\\LocalLow\\Gamfs\\BrownDust II\\SoundData\\Patched\\Sound\\FF7A0810B7C9ECAD1538C34AAE3A6F5A2DC54BB4",
-        "result": 0,
-        "sha256": "cef8a7b2a63291d6c0afb8291cf69cf15926b86a491ff95cff1e7a91f5c67709"
+        "bundleId": "common-sound_assets_sound/voice_common.bytes.bundle",
+        "bundleHash": "af67ee075bb0257182b5b2e9cd0aa6c1",
+        "bank": "Voice_Common",
+        "sha256": "ec50eda79a6039bc53196b92953d0bc9edbf527ed31c1b8a5ddfb4fdce776351"
+      },
+      {
+        "bundleId": "common-sound_assets_sound/voice_dialog_group00.bytes.bundle",
+        "bundleHash": "e3e437bd966819e9a080094f9fd08a6f",
+        "bank": "Voice_Dialog_Group00",
+        "sha256": "4164082d40cdde1c4f9ac6bc66910363d8a71ba223063bf26e7be307a689ca4a"
       }
     ],
     "verifiedEffects": [
       {
+        "event": "event:/Characters/PC/BattleCutScene/Char003502_Skill_CutScene_01",
+        "file": "sfx/Char003502_Skill_CutScene_01.wav",
+        "sha256": "011f2ec1d10e3bfa9c9208c5d19bd3426ccbe28eb0332bf67a3eb1380d26f632"
+      },
+      {
+        "event": "event:/Characters/PC/BattleCutScene/Char003694_Skill_CutScene_01",
+        "file": "sfx/Char003694_Skill_CutScene_01.wav",
+        "sha256": "8af55d380c19cc62ca70b26f7de44642028c005b0c782871a9e5d474556bc35c"
+      },
+      {
         "event": "event:/Characters/PC/BattleCutScene/Char004302_Skill_CutScene_01",
         "file": "sfx/Char004302_Skill_CutScene_01.wav",
-        "duration": 9.141333333333334,
         "sha256": "a42d0020a44ca17233c3a15562b15256e41099a02ae626cd0106df275f8ba372"
       },
       {
         "event": "event:/Characters/PC/BattleCutScene/Char021291_Skill_CutScene_01",
         "file": "sfx/Char021291_Skill_CutScene_01.wav",
-        "duration": 11.338666666666667,
         "sha256": "347ff03581a5ac3c128e83d9f820e29e74cdf95dfbf81cd5b7786ab9184a0b88"
       },
       {
-        "event": "event:/Characters/PC/BattleCutScene/Char067203_Skill_CutScene_01",
-        "file": "sfx/Char067203_Skill_CutScene_01.wav",
-        "duration": 8.682666666666666,
-        "sha256": "0cb00d8f45ea82fd4ec9fbe1061e19566d3ff848f308fdc784cbcc310e500e6b"
+        "event": "event:/Characters/PC/BattleCutScene/Char061492_Skill_CutScene_01",
+        "file": "sfx/Char061492_Skill_CutScene_01.wav",
+        "sha256": "598a6318f93b26269d4be92de368d45364cddd09e22b73dc0abab6d2b5d61524"
       },
       {
-        "event": "event:/Characters/PC/BattleCutScene/Char001297_Skill_CutScene_01",
-        "file": "sfx/Char001297_Skill_CutScene_01.wav",
-        "duration": 10.485333333333333,
-        "sha256": "3a7a74b58eedf40341fcb570fde9737e314fd2f7f42b95bcd3c03920efec6e9e"
+        "event": "event:/Characters/PC/BattleCutScene/Char065193_Skill_CutScene_01",
+        "file": "sfx/Char065193_Skill_CutScene_01.wav",
+        "sha256": "b2351f77b690b43fabfac9a9b2110d977aa73fef31a0c3373186152881e53395"
       },
       {
-        "event": "event:/Characters/PC/BattleCutScene/Char068001_Skill_CutScene_01",
-        "file": "sfx/Char068001_Skill_CutScene_01.wav",
-        "duration": 9.109333333333334,
-        "sha256": "28b07117caf18fb29aebd91bb85dbb5b5c523c70ce8c3be6a30e4779f24250be"
+        "event": "event:/Characters/PC/BattleCutScene/Char067592_Skill_CutScene_01",
+        "file": "sfx/Char067592_Skill_CutScene_01.wav",
+        "sha256": "4c7120235d591c7166e9fe457dec06595ccee14c304d57df4412f9963191b7f6"
+      },
+      {
+        "event": "event:/Characters/PC/BattleCutScene/Char067804_Skill_CutScene_01",
+        "file": "sfx/Char067804_Skill_CutScene_01.wav",
+        "sha256": "2269bf5ca2640b8376b4a24f1fd29d616a3b0b586d3f8ab8d56f50bac42b5aa9"
       }
     ],
     "officialTimelines": {
@@ -23758,18 +24204,18 @@
       "004302": {
         "file": "timelines/spine-4.2/004302.json",
         "sourceTimeline": "Char004302",
-        "bundleHash": "dd0d966492fe54776645e7ecde514d9b",
+        "bundleHash": "f0682c97db01d91c42df40161d0f3c87",
         "clips": 3,
         "missingJapanese": 0,
-        "missingKorean": 2
+        "missingKorean": 0
       },
       "021291": {
         "file": "timelines/spine-4.2/021291.json",
         "sourceTimeline": "Char021291",
-        "bundleHash": "3921b721031bcf3524839cfac6dc05e5",
+        "bundleHash": "a071b742760369be558b474336b7b697",
         "clips": 3,
         "missingJapanese": 0,
-        "missingKorean": 2
+        "missingKorean": 0
       },
       "067203": {
         "file": "timelines/spine-4.2/067203.json",
@@ -23786,6 +24232,56 @@
         "clips": 3,
         "missingJapanese": 0,
         "missingKorean": 2
+      },
+      "061492": {
+        "file": "timelines/spine-4.2/061492.json",
+        "sourceTimeline": "Char061492",
+        "bundleHash": "1234a47ad8bb6f0ad81be328651695d0",
+        "clips": 3,
+        "missingJapanese": 0,
+        "missingKorean": 0
+      }
+    },
+    "sourceTimelines": {
+      "003502": {
+        "file": "timelines/source/003502.json",
+        "bundleId": "common-cutscenes-character_assets_cutscenes/character/char003502_281790db78c4d53bb4afdf6a39e546b4.bundle",
+        "bundleHash": "281790db78c4d53bb4afdf6a39e546b4"
+      },
+      "003694": {
+        "file": "timelines/source/003694.json",
+        "bundleId": "common-cutscenes-character_assets_cutscenes/character/char003694_ebfcbd4e7c60b9de12561cc67348a9b8.bundle",
+        "bundleHash": "ebfcbd4e7c60b9de12561cc67348a9b8"
+      },
+      "004302": {
+        "file": "timelines/source/004302.json",
+        "bundleId": "common-cutscenes-character_assets_cutscenes/character/char004302_f0682c97db01d91c42df40161d0f3c87.bundle",
+        "bundleHash": "f0682c97db01d91c42df40161d0f3c87"
+      },
+      "021291": {
+        "file": "timelines/source/021291.json",
+        "bundleId": "common-cutscenes-character_assets_cutscenes/character/char021291_a071b742760369be558b474336b7b697.bundle",
+        "bundleHash": "a071b742760369be558b474336b7b697"
+      },
+      "061492": {
+        "file": "timelines/source/061492.json",
+        "bundleId": "common-cutscenes-character_assets_cutscenes/character/char061492_1234a47ad8bb6f0ad81be328651695d0.bundle",
+        "bundleHash": "1234a47ad8bb6f0ad81be328651695d0"
+      },
+      "065193": {
+        "file": "timelines/source/065193.json",
+        "bundleId": "common-cutscenes-character_assets_cutscenes/character/char065193_a4ca51f392070412b7fec1f1044c5506.bundle",
+        "bundleHash": "a4ca51f392070412b7fec1f1044c5506"
+      },
+      "067592": {
+        "file": "timelines/source/067592.json",
+        "bundleId": "common-cutscenes-character_assets_cutscenes/character/char067592_2ae43f8d216cd7271d94221345a3841f.bundle",
+        "bundleHash": "2ae43f8d216cd7271d94221345a3841f"
+      },
+      "067804": {
+        "file": "timelines/source/067804.json",
+        "bundleId": "common-cutscenes-character_assets_cutscenes/character/char067804_0d8df63f48f468718389db2d810088fe.bundle",
+        "bundleHash": "0d8df63f48f468718389db2d810088fe"
       }
     }
   }

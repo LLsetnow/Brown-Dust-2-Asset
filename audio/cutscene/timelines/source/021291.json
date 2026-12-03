@@ -1,0 +1,164 @@
+{
+  "gameVersion": "2.40.15",
+  "cutsceneId": "021291",
+  "bundleId": "common-cutscenes-character_assets_cutscenes/character/char021291_a071b742760369be558b474336b7b697.bundle",
+  "bundleHash": "a071b742760369be558b474336b7b697",
+  "timelines": [
+    {
+      "name": "Char021291_loop",
+      "clips": [],
+      "duration": 5.6666669845581055,
+      "animations": [
+        {
+          "start": 0,
+          "duration": 5.6666669845581055,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "loop",
+          "assetName": "SpineAnimationStateClip",
+          "name": "loop"
+        }
+      ]
+    },
+    {
+      "name": "Char021291",
+      "clips": [
+        {
+          "start": 0,
+          "duration": 5,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char021291_Skill_CutScene_01",
+          "assetName": "FMODEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": -778594124,
+            "Data2": 1084979102,
+            "Data3": -2122903633,
+            "Data4": 83697554
+          },
+          "kind": "sfx",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 11.300000190734863,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "sfx",
+            "result": 0,
+            "display": "Char021291_Skill_CutScene_01",
+            "guid": {
+              "Data1": 3516373172,
+              "Data2": 1084979102,
+              "Data3": 2172063663,
+              "Data4": 83697554
+            },
+            "event": "event:/Characters/PC/BattleCutScene/Char021291_Skill_CutScene_01",
+            "lengthMs": 11300
+          }
+        },
+        {
+          "start": 2.966666666666667,
+          "duration": 2.3333333333333335,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char021291_Cutscene1",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": 1536664840,
+            "Data2": 1141838046,
+            "Data3": 399699612,
+            "Data4": 2045376984
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char021291_Cutscene1",
+            "guid": {
+              "Data1": 1536664840,
+              "Data2": 1141838046,
+              "Data3": 399699612,
+              "Data4": 2045376984
+            },
+            "event": "event:/Voices/Common/Char021291/Char021291_Cutscene1",
+            "lengthMs": 2000,
+            "samples": [
+              "Char021291/Char021291_BattleSkill_1"
+            ]
+          }
+        },
+        {
+          "start": 5,
+          "duration": 2.0500000000000007,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char021291_Cutscene2",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)(Clone)(Clone)",
+          "guid": {
+            "Data1": 1336179585,
+            "Data2": 1152953824,
+            "Data3": 84758432,
+            "Data4": 868076695
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char021291_Cutscene2",
+            "guid": {
+              "Data1": 1336179585,
+              "Data2": 1152953824,
+              "Data3": 84758432,
+              "Data4": 868076695
+            },
+            "event": "event:/Voices/Common/Char021291/Char021291_Cutscene2",
+            "lengthMs": 2000,
+            "samples": [
+              "Char021291/Char021291_BattleSkill_2"
+            ]
+          }
+        }
+      ],
+      "duration": 9.266666666666667,
+      "animations": [
+        {
+          "start": 0,
+          "duration": 4.366666666666666,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "A_cut",
+          "assetName": "SpineAnimationStateClip",
+          "name": "A_cut"
+        },
+        {
+          "start": 4.366666666666666,
+          "duration": 4.900000000000001,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "B_cut",
+          "assetName": "SpineAnimationStateClip",
+          "name": "B_cut"
+        }
+      ]
+    }
+  ]
+}

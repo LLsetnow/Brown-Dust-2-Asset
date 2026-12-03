@@ -1,0 +1,148 @@
+{
+  "gameVersion": "2.40.15",
+  "cutsceneId": "004302",
+  "bundleId": "common-cutscenes-character_assets_cutscenes/character/char004302_f0682c97db01d91c42df40161d0f3c87.bundle",
+  "bundleHash": "f0682c97db01d91c42df40161d0f3c87",
+  "timelines": [
+    {
+      "name": "Char004302",
+      "clips": [
+        {
+          "start": 0,
+          "duration": 5,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char004302_Skill_CutScene_01",
+          "assetName": "FMODEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": 1870560838,
+            "Data2": 1200974911,
+            "Data3": -1733632082,
+            "Data4": -226198029
+          },
+          "kind": "sfx",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 9.104999542236328,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "sfx",
+            "result": 0,
+            "display": "Char004302_Skill_CutScene_01",
+            "guid": {
+              "Data1": 1870560838,
+              "Data2": 1200974911,
+              "Data3": 2561335214,
+              "Data4": 4068769267
+            },
+            "event": "event:/Characters/PC/BattleCutScene/Char004302_Skill_CutScene_01",
+            "lengthMs": 9105
+          }
+        },
+        {
+          "start": 1.7166666666666666,
+          "duration": 2.833333333333333,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char004302_Cutscene1",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": 383469809,
+            "Data2": 1233082670,
+            "Data3": 1829633724,
+            "Data4": -300334542
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char004302_Cutscene1",
+            "guid": {
+              "Data1": 383469809,
+              "Data2": 1233082670,
+              "Data3": 1829633724,
+              "Data4": 3994632754
+            },
+            "event": "event:/Voices/Common/Char004302/Char004302_Cutscene1",
+            "lengthMs": 2000,
+            "samples": [
+              "Char004302/Char004302_Cutscene5_1"
+            ]
+          }
+        },
+        {
+          "start": 6,
+          "duration": 1.3833333333333337,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "Char004302_Cutscene2",
+          "assetName": "FMODVoiceEventPlayable(Clone)(Clone)",
+          "guid": {
+            "Data1": 1577813723,
+            "Data2": 1116500147,
+            "Data3": -13625921,
+            "Data4": -1412477605
+          },
+          "kind": "voice",
+          "stopType": 2,
+          "parameters": [],
+          "volume": 1,
+          "eventLength": 0,
+          "easeIn": 0,
+          "easeOut": 0,
+          "blendIn": 0,
+          "blendOut": 0,
+          "resolved": {
+            "kind": "voice",
+            "result": 0,
+            "display": "Char004302_Cutscene2",
+            "guid": {
+              "Data1": 1577813723,
+              "Data2": 1116500147,
+              "Data3": 4281341375,
+              "Data4": 2882489691
+            },
+            "event": "event:/Voices/Common/Char004302/Char004302_Cutscene2",
+            "lengthMs": 2000,
+            "samples": [
+              "Char004302/Char004302_Cutscene1_2"
+            ]
+          }
+        }
+      ],
+      "duration": 7.900000095367432,
+      "animations": [
+        {
+          "start": 0,
+          "duration": 4.1666669845581055,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_A",
+          "assetName": "SpineAnimationStateClip(Clone)(Clone)",
+          "name": "cut_A"
+        },
+        {
+          "start": 4.1666669845581055,
+          "duration": 3.733333110809326,
+          "clipIn": 0,
+          "speed": 1,
+          "display": "cut_B",
+          "assetName": "SpineAnimationStateClip(Clone)(Clone)",
+          "name": "cut_B"
+        }
+      ]
+    }
+  ]
+}

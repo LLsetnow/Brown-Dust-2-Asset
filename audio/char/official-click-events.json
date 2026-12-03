@@ -4,7 +4,7 @@
     "protobufField": 11,
     "commonSha256": "7cbb7275a9fc137592b01383113381f18d209903d34963bdd70c9ad0d5b666ba",
     "resolution": "FMOD create-programmer-sound callbacks",
-    "resolvedEvents": 621,
+    "resolvedEvents": 636,
     "refreshes": [
       {
         "gameVersion": "2.39.10",
@@ -12,6 +12,17 @@
         "commonSha256": "47c513cd813f22d0594962cd57fa958e0d5dc1eef7a982e68fdc2c4f76db0a71",
         "costumeIds": [
           "067203"
+        ]
+      },
+      {
+        "gameVersion": "2.40.15",
+        "catalogHash": "d9a6b2fbb8568c46bbdc7a6530b433c3",
+        "commonSha256": "050a6283d31992f8f2d5bf5357cfd91d2c9438edfc3649d8517d3e98bbcef2f6",
+        "costumeIds": [
+          "003502",
+          "003694",
+          "067592",
+          "067804"
         ]
       }
     ]
@@ -1329,6 +1340,25 @@
       ]
     },
     {
+      "costumeId": "003502",
+      "skeleton": "Char003502",
+      "illustration": "illust_char003502_231",
+      "events": [
+        {
+          "event": "Common/Char003502/Profile/Char003502_NormalLine_1",
+          "sample": "Char003502/Char003502_BattleReady_1"
+        },
+        {
+          "event": "Common/Char003502/Profile/Char003502_NormalLine_2",
+          "sample": "Char003502/Char003502_BattleReady_2"
+        },
+        {
+          "event": "Common/Char003502/Profile/Char003502_NormalLine_3",
+          "sample": "Char003502/Char003502_BattleReady_3"
+        }
+      ]
+    },
+    {
       "costumeId": "003601",
       "skeleton": "Char003601",
       "illustration": "illust_char003601_138",
@@ -1401,6 +1431,25 @@
         {
           "event": "Common/Char003604/Profile/Char003604_NormalLine_3",
           "sample": "Char003604/Char003604_BattleReady_3"
+        }
+      ]
+    },
+    {
+      "costumeId": "003694",
+      "skeleton": "Char003694",
+      "illustration": "illust_char003694_234",
+      "events": [
+        {
+          "event": "Common/Char003694/Profile/Char003694_NormalLine_1",
+          "sample": "Char003694/Char003694_BattleReady_1"
+        },
+        {
+          "event": "Common/Char003694/Profile/Char003694_NormalLine_2",
+          "sample": "Char003694/Char003694_BattleReady_2"
+        },
+        {
+          "event": "Common/Char003694/Profile/Char003694_NormalLine_3",
+          "sample": "Char003694/Char003694_BattleReady_3"
         }
       ]
     },
@@ -3571,6 +3620,25 @@
       ]
     },
     {
+      "costumeId": "067203",
+      "skeleton": "Char067203",
+      "illustration": "illust_char067203_230",
+      "events": [
+        {
+          "event": "Common/Char067203/Profile/Char067203_NormalLine_1",
+          "sample": "Char067203/Char067203_BattleReady_1"
+        },
+        {
+          "event": "Common/Char067203/Profile/Char067203_NormalLine_2",
+          "sample": "Char067203/Char067203_BattleReady_2"
+        },
+        {
+          "event": "Common/Char067203/Profile/Char067203_NormalLine_3",
+          "sample": "Char067203/Char067203_BattleReady_3"
+        }
+      ]
+    },
+    {
       "costumeId": "067301",
       "skeleton": "Char067301",
       "illustration": "illust_char067301_132",
@@ -3761,6 +3829,25 @@
       ]
     },
     {
+      "costumeId": "067592",
+      "skeleton": "Char067592",
+      "illustration": "illust_char067592_233",
+      "events": [
+        {
+          "event": "Common/Char067592/Profile/Char067592_NormalLine_1",
+          "sample": "Char067592/Char067592_BattleReady_1"
+        },
+        {
+          "event": "Common/Char067592/Profile/Char067592_NormalLine_2",
+          "sample": "Char067592/Char067592_BattleReady_2"
+        },
+        {
+          "event": "Common/Char067592/Profile/Char067592_NormalLine_3",
+          "sample": "Char067592/Char067592_BattleReady_3"
+        }
+      ]
+    },
+    {
       "costumeId": "067601",
       "skeleton": "Char067601",
       "illustration": "illust_char067601_167",
@@ -3894,6 +3981,25 @@
       ]
     },
     {
+      "costumeId": "067804",
+      "skeleton": "Char067804",
+      "illustration": "illust_char067804_232",
+      "events": [
+        {
+          "event": "Common/Char067804/Profile/Char067804_NormalLine_1",
+          "sample": "Char067804/Char067804_BattleReady_1"
+        },
+        {
+          "event": "Common/Char067804/Profile/Char067804_NormalLine_2",
+          "sample": "Char067804/Char067804_BattleReady_2"
+        },
+        {
+          "event": "Common/Char067804/Profile/Char067804_NormalLine_3",
+          "sample": "Char067804/Char067804_BattleReady_3"
+        }
+      ]
+    },
+    {
       "costumeId": "067901",
       "skeleton": "Char067901",
       "illustration": "illust_char067901_222",
@@ -3947,25 +4053,6 @@
         {
           "event": "Common/Char068001/Profile/Char068001_NormalLine_3",
           "sample": "Char068001/Char068001_BattleReady_3"
-        }
-      ]
-    },
-    {
-      "costumeId": "067203",
-      "skeleton": "Char067203",
-      "illustration": "illust_char067203_230",
-      "events": [
-        {
-          "event": "Common/Char067203/Profile/Char067203_NormalLine_1",
-          "sample": "Char067203/Char067203_BattleReady_1"
-        },
-        {
-          "event": "Common/Char067203/Profile/Char067203_NormalLine_2",
-          "sample": "Char067203/Char067203_BattleReady_2"
-        },
-        {
-          "event": "Common/Char067203/Profile/Char067203_NormalLine_3",
-          "sample": "Char067203/Char067203_BattleReady_3"
         }
       ]
     }

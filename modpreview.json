@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "gameVersion": "2.39.10",
-  "catalogVersion": "2026.11.22.1",
+  "gameVersion": "2.40.15",
+  "catalogVersion": "2026.12.03.1",
   "illustrationBackgrounds": {
     "backgrounds": {
       "illust_char000101_1": "novel_background_160",
@@ -211,7 +211,11 @@
       "illust_char067803_199": "novel_background_72",
       "illust_char067901_222": "novel_background_35",
       "illust_char067902_226": "novel_background_90",
-      "illust_char068001_228": "novel_background_35"
+      "illust_char068001_228": "novel_background_35",
+      "illust_char003502_231": "novel_background_39",
+      "illust_char003694_234": "novel_background_7",
+      "illust_char067592_233": "novel_background_101",
+      "illust_char067804_232": "novel_background_101"
     },
     "skeletons": {
       "char000101": "illust_char000101_1",
@@ -421,7 +425,11 @@
       "char067803": "illust_char067803_199",
       "char067901": "illust_char067901_222",
       "char067902": "illust_char067902_226",
-      "char068001": "illust_char068001_228"
+      "char068001": "illust_char068001_228",
+      "char003502": "illust_char003502_231",
+      "char003694": "illust_char003694_234",
+      "char067592": "illust_char067592_233",
+      "char067804": "illust_char067804_232"
     }
   },
   "novelBackgroundIds": [
@@ -605,7 +613,11 @@
     187,
     188,
     189,
-    190
+    190,
+    191,
+    196,
+    197,
+    198
   ],
   "datingAssets": {
     "illust_dating22": [
@@ -675,6 +687,10 @@
     ],
     "illust_dating21": [
       "illust_dating21"
+    ],
+    "illust_dating23": [
+      "illust_dating23_1",
+      "illust_dating23_2"
     ]
   },
   "cutsceneRevisions": {

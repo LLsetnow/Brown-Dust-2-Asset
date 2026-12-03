@@ -11,3 +11,7 @@ index.json 为覆盖统计，timelines/ 为演出时间轴，extraction-manifest
 ## Spine 4.2 时间轴
 
 游戏 2.39.10 的官方时间轴见 [index.json](index.json) 中的 `officialTimelines`。每份记录包含来源 bundle hash、动画片段、FMOD 事件 GUID 和可用的语言文件。
+
+## 游戏 2.40.15
+
+已提取 8 套服装的技能时间轴与完整 FMOD 事件，并导出配套日语和韩语台词。`timelines/source/` 保留 Unity 时间轴、事件 GUID 和来源 bundle。已核对预览轨道的 3 套服装见 `index.json` 中的 `officialTimelines`，本次新增的 8 份来源记录见 `sourceTimelines`。
