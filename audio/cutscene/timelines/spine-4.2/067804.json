@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "cutsceneId": "067804",
+  "visualSignature": "828f0faf3b973ddd0787cfc449d13f52eaa3ff4ee7b5f26d6ef5ab1341c5bc19",
+  "duration": 9.216666666666667,
+  "sourceTimeline": "Char067804",
+  "clips": [
+    {
+      "id": "9d2922c0-45661f99-6e0ff78e-9c920071-0",
+      "event": "event:/Characters/PC/BattleCutScene/Char067804_Skill_CutScene_01",
+      "kind": "sfx",
+      "start": 0,
+      "duration": 5,
+      "offset": 0,
+      "speed": 1,
+      "volume": 1,
+      "stopMode": "none",
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "files": {
+        "sfx": [
+          "sfx/Char067804_Skill_CutScene_01.wav"
+        ]
+      }
+    },
+    {
+      "id": "247a22b3-43c616ff-5119a982-a0f634cd-1",
+      "event": "event:/Voices/Common/Char067804/Char067804_Cutscene1",
+      "kind": "voice",
+      "start": 2.7333333333333334,
+      "duration": 5,
+      "offset": 0,
+      "speed": 1,
+      "volume": 1,
+      "stopMode": "none",
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "files": {
+        "ja-JP": [
+          "ja-JP/067804/Char067804_Cutscene1_1.wav"
+        ],
+        "ko-KR": [
+          "ko-KR/067804/Char067804_Cutscene1_1.wav"
+        ]
+      }
+    },
+    {
+      "id": "f7abd975-47bbc44e-b1148490-46f43cb7-2",
+      "event": "event:/Voices/Common/Char067804/Char067804_Cutscene2",
+      "kind": "voice",
+      "start": 5.783333333333333,
+      "duration": 2.4833333333333334,
+      "offset": 0,
+      "speed": 1,
+      "volume": 1,
+      "stopMode": "none",
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "files": {
+        "ja-JP": [
+          "ja-JP/067804/Char067804_Cutscene1_2.wav"
+        ],
+        "ko-KR": [
+          "ko-KR/067804/Char067804_Cutscene1_2.wav"
+        ]
+      }
+    }
+  ]
+}

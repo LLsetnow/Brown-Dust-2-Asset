@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T04:14:35.465Z",
+  "generatedAt": "2026-12-03T05:17:51.844Z",
   "counts": {
     "performances": 178,
     "timelineClips": 552,
@@ -11,7 +11,7 @@
     "koreanVoices": 324,
     "missingJapaneseEvents": 1,
     "missingKoreanEvents": 49,
-    "officialTimelines": 6
+    "officialTimelines": 10
   },
   "performances": [
     {
@@ -1662,6 +1662,38 @@
       "file": "timelines/spine-4.2/061492.json",
       "sourceTimeline": "Char061492",
       "bundleHash": "1234a47ad8bb6f0ad81be328651695d0",
+      "clips": 3,
+      "missingJapanese": 0,
+      "missingKorean": 0
+    },
+    "003502": {
+      "file": "timelines/spine-4.2/003502.json",
+      "sourceTimeline": "Char003502",
+      "bundleHash": "281790db78c4d53bb4afdf6a39e546b4",
+      "clips": 3,
+      "missingJapanese": 0,
+      "missingKorean": 0
+    },
+    "003694": {
+      "file": "timelines/spine-4.2/003694.json",
+      "sourceTimeline": "Char003694",
+      "bundleHash": "ebfcbd4e7c60b9de12561cc67348a9b8",
+      "clips": 4,
+      "missingJapanese": 0,
+      "missingKorean": 0
+    },
+    "067592": {
+      "file": "timelines/spine-4.2/067592.json",
+      "sourceTimeline": "Char067592",
+      "bundleHash": "2ae43f8d216cd7271d94221345a3841f",
+      "clips": 4,
+      "missingJapanese": 0,
+      "missingKorean": 0
+    },
+    "067804": {
+      "file": "timelines/spine-4.2/067804.json",
+      "sourceTimeline": "Char067804",
+      "bundleHash": "0d8df63f48f468718389db2d810088fe",
       "clips": 3,
       "missingJapanese": 0,
       "missingKorean": 0

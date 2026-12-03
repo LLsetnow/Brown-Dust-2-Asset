@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "game": "Brown Dust II",
   "gameVersion": "2.40.15",
-  "catalogVersion": "2026.12.03.1",
+  "catalogVersion": "2026.12.03.2",
   "checkedAt": "2026-12-03T12:19:58.629+08:00",
   "installation": {
     "directory": "F:/Neowiz/Browndust2/BrownDust2_10000002",
@@ -117,13 +117,23 @@
     "atlasPagesVerified": 198,
     "rawSkillTimelines": 8,
     "runtimeAudioTimelinesUpdated": [
+      "003502",
+      "003694",
+      "067592",
+      "067804",
       "004302",
       "021291",
       "061492"
     ],
     "manifestFilesVerified": 30,
     "designDatingLobbyRows": 29,
-    "designDatingInteractions": 23
+    "designDatingInteractions": 23,
+    "previewCutsceneTimelines": [
+      "003502",
+      "003694",
+      "067592",
+      "067804"
+    ]
   },
   "costumes": [
     {
@@ -11446,6 +11456,123 @@
       "width": 2048,
       "height": 2048,
       "mode": "RGBA"
+    }
+  ],
+  "cutsceneTimelines": [
+    {
+      "id": "003502",
+      "revision": 1,
+      "timeline": "Char003502",
+      "visualPath": "spine/cutscenes/timelines/003502.r1.json",
+      "visualSha256": "b233623634199224285aa1a7cec6c5689a9c66b9addadaf638e50f500d3bbaf5",
+      "audioPath": "audio/cutscene/timelines/003502.json",
+      "spine42AudioPath": "audio/cutscene/timelines/spine-4.2/003502.json",
+      "visualSignature": "9e3fecccc891af18167f8063466864029cf66dbc2da3cbda9ff3f4c20f7470dc",
+      "source": {
+        "id": "common-cutscenes-character_assets_cutscenes/character/char003502_281790db78c4d53bb4afdf6a39e546b4.bundle",
+        "hash": "281790db78c4d53bb4afdf6a39e546b4"
+      },
+      "animationClips": 3,
+      "curves": 24,
+      "activations": 1,
+      "spine": {
+        "": "spine-4.2/cutscenes/cutscene_char003502/cutscene_char003502"
+      },
+      "texturesCount": 11,
+      "audioClips": 3,
+      "warnings": {}
+    },
+    {
+      "id": "003694",
+      "revision": 1,
+      "timeline": "Char003694",
+      "visualPath": "spine/cutscenes/timelines/003694.r1.json",
+      "visualSha256": "c0af18628c53346a16d7405e57a3f169495c167d819ff668eea59f1b56879ff8",
+      "audioPath": "audio/cutscene/timelines/003694.json",
+      "spine42AudioPath": "audio/cutscene/timelines/spine-4.2/003694.json",
+      "visualSignature": "f4f540bba292283a38891f5961c26599a5f2a21e3990e6a9582fd7b453a97f0a",
+      "source": {
+        "id": "common-cutscenes-character_assets_cutscenes/character/char003694_ebfcbd4e7c60b9de12561cc67348a9b8.bundle",
+        "hash": "ebfcbd4e7c60b9de12561cc67348a9b8"
+      },
+      "animationClips": 6,
+      "curves": 14,
+      "activations": 3,
+      "spine": {
+        "": "spine-4.2/cutscenes/cutscene_char003694/cutscene_char003694",
+        "additional-1": "spine-4.2/cutscenes/cutscene_char003694/cutscene_char003694_1"
+      },
+      "texturesCount": 4,
+      "audioClips": 4,
+      "warnings": {
+        "skipped_sliced_images": {
+          "Anchors/object/B1/Overbg (1)": 1
+        },
+        "unsupported_curve_attributes": {
+          "114/130897217": 1
+        }
+      }
+    },
+    {
+      "id": "067592",
+      "revision": 1,
+      "timeline": "Char067592",
+      "visualPath": "spine/cutscenes/timelines/067592.r1.json",
+      "visualSha256": "6c9227b1498455a2cb561f964ae46cc78201e9f199156c0856efbdf4779d6e40",
+      "audioPath": "audio/cutscene/timelines/067592.json",
+      "spine42AudioPath": "audio/cutscene/timelines/spine-4.2/067592.json",
+      "visualSignature": "fbbad42d3fd4425d0158f2cebc77dd1755edd538eafa6b6a942db340ca293b50",
+      "source": {
+        "id": "common-cutscenes-character_assets_cutscenes/character/char067592_2ae43f8d216cd7271d94221345a3841f.bundle",
+        "hash": "2ae43f8d216cd7271d94221345a3841f"
+      },
+      "animationClips": 2,
+      "curves": 65,
+      "activations": 0,
+      "spine": {
+        "": "spine-4.2/cutscenes/cutscene_char067592/cutscene_char067592"
+      },
+      "texturesCount": 10,
+      "audioClips": 4,
+      "warnings": {
+        "unsupported_curve_attributes": {
+          "114/130897217": 4
+        }
+      }
+    },
+    {
+      "id": "067804",
+      "revision": 1,
+      "timeline": "Char067804",
+      "visualPath": "spine/cutscenes/timelines/067804.r1.json",
+      "visualSha256": "c4a4344a72cf904471655a678ea238f48b98305c32a19298cb1360988deeb937",
+      "audioPath": "audio/cutscene/timelines/067804.json",
+      "spine42AudioPath": "audio/cutscene/timelines/spine-4.2/067804.json",
+      "visualSignature": "828f0faf3b973ddd0787cfc449d13f52eaa3ff4ee7b5f26d6ef5ab1341c5bc19",
+      "source": {
+        "id": "common-cutscenes-character_assets_cutscenes/character/char067804_0d8df63f48f468718389db2d810088fe.bundle",
+        "hash": "0d8df63f48f468718389db2d810088fe"
+      },
+      "animationClips": 8,
+      "curves": 42,
+      "activations": 2,
+      "spine": {
+        "": "spine-4.2/cutscenes/cutscene_char067804/cutscene_char067804",
+        "additional-1": "spine-4.2/cutscenes/cutscene_char067804_1/cutscene_char067804"
+      },
+      "texturesCount": 9,
+      "audioClips": 3,
+      "warnings": {
+        "missing_skeleton_animations": {
+          "Anchors/object/B/SkeletonGraphic (cutscene_char067804)_FX_Middle:cut_B_FX_middle": 1
+        },
+        "unresolved_curve_paths": {
+          "1400199881": 1
+        },
+        "unsupported_curve_attributes": {
+          "114/130897217": 1
+        }
+      }
     }
   ]
 }
