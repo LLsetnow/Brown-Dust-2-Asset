@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "gameVersion": "2.41.12",
-  "catalogVersion": "2026.12.17.2",
+  "catalogVersion": "2026.12.17.3",
   "illustrationBackgrounds": {
     "backgrounds": {
       "illust_char000101_1": "novel_background_160",
@@ -698,6 +698,10 @@
     "illust_dating23": [
       "illust_dating23_1",
       "illust_dating23_2"
+    ],
+    "illust_dating24": [
+      "illust_dating24_1",
+      "illust_dating24_2"
     ]
   },
   "cutsceneRevisions": {
