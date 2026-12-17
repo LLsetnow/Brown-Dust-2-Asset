@@ -4,7 +4,7 @@
     "protobufField": 11,
     "commonSha256": "7cbb7275a9fc137592b01383113381f18d209903d34963bdd70c9ad0d5b666ba",
     "resolution": "FMOD create-programmer-sound callbacks",
-    "resolvedEvents": 636,
+    "resolvedEvents": 645,
     "refreshes": [
       {
         "gameVersion": "2.39.10",
@@ -23,6 +23,15 @@
           "003694",
           "067592",
           "067804"
+        ]
+      },
+      {
+        "gameVersion": "2.41.12",
+        "resolution": "Current FMOD Profile/NormalLine programmer-sound callbacks; ordinary Japanese verified; Korean unavailable locally",
+        "costumeIds": [
+          "004292",
+          "068002",
+          "068092"
         ]
       }
     ]
@@ -4053,6 +4062,63 @@
         {
           "event": "Common/Char068001/Profile/Char068001_NormalLine_3",
           "sample": "Char068001/Char068001_BattleReady_3"
+        }
+      ]
+    },
+    {
+      "costumeId": "068002",
+      "skeleton": "Char068002",
+      "illustration": "illust_char068002_236",
+      "events": [
+        {
+          "event": "Common/Char068002/Profile/Char068002_NormalLine_1",
+          "sample": "Char068002/Char068002_BattleReady_1"
+        },
+        {
+          "event": "Common/Char068002/Profile/Char068002_NormalLine_2",
+          "sample": "Char068002/Char068002_BattleReady_2"
+        },
+        {
+          "event": "Common/Char068002/Profile/Char068002_NormalLine_3",
+          "sample": "Char068002/Char068002_BattleReady_3"
+        }
+      ]
+    },
+    {
+      "costumeId": "068092",
+      "skeleton": "Char068092",
+      "illustration": "illust_char068092_237",
+      "events": [
+        {
+          "event": "Common/Char068092/Profile/Char068092_NormalLine_1",
+          "sample": "Char068092/Char068092_BattleReady_1"
+        },
+        {
+          "event": "Common/Char068092/Profile/Char068092_NormalLine_2",
+          "sample": "Char068092/Char068092_BattleReady_2"
+        },
+        {
+          "event": "Common/Char068092/Profile/Char068092_NormalLine_3",
+          "sample": "Char068092/Char068092_BattleReady_3"
+        }
+      ]
+    },
+    {
+      "costumeId": "004292",
+      "skeleton": "Char004292",
+      "illustration": "illust_char004292_235",
+      "events": [
+        {
+          "event": "Common/Char004292/Profile/Char004292_NormalLine_1",
+          "sample": "Char004292/Char004292_BattleReady_1"
+        },
+        {
+          "event": "Common/Char004292/Profile/Char004292_NormalLine_2",
+          "sample": "Char004292/Char004292_BattleReady_2"
+        },
+        {
+          "event": "Common/Char004292/Profile/Char004292_NormalLine_3",
+          "sample": "Char004292/Char004292_BattleReady_3"
         }
       ]
     }
