@@ -11016,15 +11016,18 @@
     "chineseName": "帕莱特",
     "canonicalCostumeIds": [
       "004201",
-      "004202"
+      "004202",
+      "004292"
     ],
     "costumeIds": [
       "004201",
-      "004202"
+      "004202",
+      "004292"
     ],
     "costumeAssetIds": [
       "004201",
-      "004202"
+      "004202",
+      "004292"
     ],
     "costumeIdAliases": {},
     "datingIds": [
@@ -24128,13 +24131,19 @@
     "englishName": "Valze",
     "chineseName": "斐杰",
     "canonicalCostumeIds": [
-      "068001"
+      "068001",
+      "068002",
+      "068092"
     ],
     "costumeIds": [
-      "068001"
+      "068001",
+      "068002",
+      "068092"
     ],
     "costumeAssetIds": [
-      "068001"
+      "068001",
+      "068002",
+      "068092"
     ],
     "costumeIdAliases": {},
     "datingIds": [],
