@@ -1,15 +1,15 @@
 {
   "counts": {
-    "performances": 178,
-    "timelineClips": 552,
-    "soundEffects": 179,
-    "streamingSoundEffects": 31,
-    "audioBytes": 396105828,
-    "japaneseVoices": 372,
+    "performances": 181,
+    "timelineClips": 561,
+    "soundEffects": 182,
+    "streamingSoundEffects": 33,
+    "audioBytes": 403401712,
+    "japaneseVoices": 378,
     "koreanVoices": 324,
     "missingJapaneseEvents": 1,
-    "missingKoreanEvents": 49,
-    "officialTimelines": 6
+    "missingKoreanEvents": 55,
+    "officialTimelines": 13
   },
   "missing": [
     {
@@ -411,6 +411,54 @@
       "language": "ko-KR",
       "start": 3.933333333333333,
       "reason": "Programmer sample absent from installed language banks"
+    },
+    {
+      "cutsceneId": "068002",
+      "event": "event:/Voices/Common/Char068002/Char068002_Cutscene1",
+      "sample": "Char068002_Cutscene1_1",
+      "language": "ko-KR",
+      "start": 2,
+      "reason": "Korean LocalVoice bundle absent from local 2.41.12 cache"
+    },
+    {
+      "cutsceneId": "068002",
+      "event": "event:/Voices/Common/Char068002/Char068002_Cutscene2",
+      "sample": "Char068002_Cutscene1_2",
+      "language": "ko-KR",
+      "start": 5.516666825612387,
+      "reason": "Korean LocalVoice bundle absent from local 2.41.12 cache"
+    },
+    {
+      "cutsceneId": "068092",
+      "event": "event:/Voices/Common/Char068092/Char068092_Cutscene1",
+      "sample": "Char068092_Cutscene1_1",
+      "language": "ko-KR",
+      "start": 0,
+      "reason": "Korean LocalVoice bundle absent from local 2.41.12 cache"
+    },
+    {
+      "cutsceneId": "068092",
+      "event": "event:/Voices/Common/Char068092/Char068092_Cutscene2",
+      "sample": "Char068092_Cutscene1_2",
+      "language": "ko-KR",
+      "start": 4.800000190734863,
+      "reason": "Korean LocalVoice bundle absent from local 2.41.12 cache"
+    },
+    {
+      "cutsceneId": "004292",
+      "event": "event:/Voices/Common/Char004292/Char004292_Cutscene1",
+      "sample": "Char004292_Cutscene5_1",
+      "language": "ko-KR",
+      "start": 0.75,
+      "reason": "Korean LocalVoice bundle absent from local 2.41.12 cache"
+    },
+    {
+      "cutsceneId": "004292",
+      "event": "event:/Voices/Common/Char004292/Char004292_Cutscene2",
+      "sample": "Char004292_Cutscene5_2",
+      "language": "ko-KR",
+      "start": 7.116666666666666,
+      "reason": "Korean LocalVoice bundle absent from local 2.41.12 cache"
     }
   ]
 }

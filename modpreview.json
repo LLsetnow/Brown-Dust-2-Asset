@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "gameVersion": "2.41.12",
-  "catalogVersion": "2026.12.17.1",
+  "catalogVersion": "2026.12.17.2",
   "illustrationBackgrounds": {
     "backgrounds": {
       "illust_char000101_1": "novel_background_160",
@@ -429,7 +429,10 @@
       "char003502": "illust_char003502_231",
       "char003694": "illust_char003694_234",
       "char067592": "illust_char067592_233",
-      "char067804": "illust_char067804_232"
+      "char067804": "illust_char067804_232",
+      "char068002": "illust_char068002_236",
+      "char068092": "illust_char068092_237",
+      "char004292": "illust_char004292_235"
     }
   },
   "novelBackgroundIds": [
@@ -615,9 +618,13 @@
     189,
     190,
     191,
+    192,
+    193,
+    195,
     196,
     197,
-    198
+    198,
+    210
   ],
   "datingAssets": {
     "illust_dating22": [

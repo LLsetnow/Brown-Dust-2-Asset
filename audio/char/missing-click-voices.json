@@ -450,6 +450,60 @@
       "costumeId": "067203",
       "skeleton": "Char067203",
       "sample": "Char067203_BattleReady_3"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "068002",
+      "skeleton": "Char068002",
+      "sample": "Char068002_BattleReady_1"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "068002",
+      "skeleton": "Char068002",
+      "sample": "Char068002_BattleReady_2"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "068002",
+      "skeleton": "Char068002",
+      "sample": "Char068002_BattleReady_3"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "068092",
+      "skeleton": "Char068092",
+      "sample": "Char068092_BattleReady_1"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "068092",
+      "skeleton": "Char068092",
+      "sample": "Char068092_BattleReady_2"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "068092",
+      "skeleton": "Char068092",
+      "sample": "Char068092_BattleReady_3"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "004292",
+      "skeleton": "Char004292",
+      "sample": "Char004292_BattleReady_1"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "004292",
+      "skeleton": "Char004292",
+      "sample": "Char004292_BattleReady_2"
+    },
+    {
+      "language": "ko-KR",
+      "costumeId": "004292",
+      "skeleton": "Char004292",
+      "sample": "Char004292_BattleReady_3"
     }
   ]
 }

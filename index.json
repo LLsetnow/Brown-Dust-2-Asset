@@ -11086,7 +11086,10 @@
         "Char004202_Special3_1",
         "Char004202_Special4_1",
         "Char004202_Surprise_1",
-        "Char004202_Worry_1"
+        "Char004202_Worry_1",
+        "Char004292_BattleReady_1",
+        "Char004292_BattleReady_2",
+        "Char004292_BattleReady_3"
       ],
       "skillCutscene": [
         "Char004201_Cutscene3_1",
@@ -11094,7 +11097,10 @@
         "Char004201_Skill_CutScene_01",
         "Char004202_Skill_CutScene_01",
         "Char004202_Special1_1",
-        "Char004202_Special3_1"
+        "Char004202_Special3_1",
+        "Char004292_Cutscene5_1",
+        "Char004292_Cutscene5_2",
+        "Char004292_Skill_CutScene_01"
       ],
       "dating": [
         "0d64e5d523a59f074d4d91006445dcfc596d7a30badbb204656b571a6f2f657e",
@@ -11209,15 +11215,21 @@
         "Common/Char004201/Profile/Char004201_NormalLine_3",
         "Common/Char004202/Profile/Char004202_NormalLine_1",
         "Common/Char004202/Profile/Char004202_NormalLine_2",
-        "Common/Char004202/Profile/Char004202_NormalLine_3"
+        "Common/Char004202/Profile/Char004202_NormalLine_3",
+        "Common/Char004292/Profile/Char004292_NormalLine_1",
+        "Common/Char004292/Profile/Char004292_NormalLine_2",
+        "Common/Char004292/Profile/Char004292_NormalLine_3"
       ],
       "skillCutscene": [
         "event:/Characters/PC/BattleCutScene/Char004201_Skill_CutScene_01",
         "event:/Characters/PC/BattleCutScene/Char004202_Skill_CutScene_01",
+        "event:/Characters/PC/BattleCutScene/Char004292_Skill_CutScene_01",
         "event:/Voices/Common/Char004201/Char004201_Cutscene1",
         "event:/Voices/Common/Char004201/Char004201_Cutscene2",
         "event:/Voices/Common/Char004202/Char004202_Cutscene1",
-        "event:/Voices/Common/Char004202/Char004202_Cutscene2"
+        "event:/Voices/Common/Char004202/Char004202_Cutscene2",
+        "event:/Voices/Common/Char004292/Char004292_Cutscene1",
+        "event:/Voices/Common/Char004292/Char004292_Cutscene2"
       ],
       "dating": [
         "Common/Char004202/Interaction/Char004102_Int_Mix1_1_1",
@@ -11429,19 +11441,25 @@
         "ko-KR/004202/Char004202_Special3_1.wav",
         "ko-KR/004202/Char004202_Special4_1.wav",
         "ko-KR/004202/Char004202_Surprise_1.wav",
-        "ko-KR/004202/Char004202_Worry_1.wav"
+        "ko-KR/004202/Char004202_Worry_1.wav",
+        "ja-JP/004292/Char004292_BattleReady_1.wav",
+        "ja-JP/004292/Char004292_BattleReady_2.wav",
+        "ja-JP/004292/Char004292_BattleReady_3.wav"
       ],
       "skillCutscene": [
         "ja-JP/004201/Char004201_Cutscene3_1.wav",
         "ja-JP/004201/Char004201_Cutscene3_2.wav",
         "ja-JP/004202/Char004202_Special1_1.wav",
         "ja-JP/004202/Char004202_Special3_1.wav",
+        "ja-JP/004292/Char004292_Cutscene5_1.wav",
+        "ja-JP/004292/Char004292_Cutscene5_2.wav",
         "ko-KR/004201/Char004201_Cutscene3_1.wav",
         "ko-KR/004201/Char004201_Cutscene3_2.wav",
         "ko-KR/004202/Char004202_Special1_1.wav",
         "ko-KR/004202/Char004202_Special3_1.wav",
         "sfx/Char004201_Skill_CutScene_01.wav",
-        "sfx/Char004202_Skill_CutScene_01.wav"
+        "sfx/Char004202_Skill_CutScene_01.wav",
+        "sfx/Char004292_Skill_CutScene_01.wav"
       ],
       "dating": [
         "0d64e5d523a59f074d4d91006445dcfc596d7a30badbb204656b571a6f2f657e.ogg",
@@ -24200,12 +24218,24 @@
         "Char068001_Sigh_1",
         "Char068001_Smile_1",
         "Char068001_Surprise_1",
-        "Char068001_Worry_1"
+        "Char068001_Worry_1",
+        "Char068002_BattleReady_1",
+        "Char068002_BattleReady_2",
+        "Char068002_BattleReady_3",
+        "Char068092_BattleReady_1",
+        "Char068092_BattleReady_2",
+        "Char068092_BattleReady_3"
       ],
       "skillCutscene": [
         "Char068001_Cutscene4",
         "Char068001_Cutscene8",
-        "Char068001_Skill_CutScene_01"
+        "Char068001_Skill_CutScene_01",
+        "Char068002_Cutscene1_1",
+        "Char068002_Cutscene1_2",
+        "Char068002_Skill_CutScene_01",
+        "Char068092_Cutscene1_1",
+        "Char068092_Cutscene1_2",
+        "Char068092_Skill_CutScene_01"
       ],
       "dating": []
     },
@@ -24213,12 +24243,24 @@
       "characterVoice": [
         "Common/Char068001/Profile/Char068001_NormalLine_1",
         "Common/Char068001/Profile/Char068001_NormalLine_2",
-        "Common/Char068001/Profile/Char068001_NormalLine_3"
+        "Common/Char068001/Profile/Char068001_NormalLine_3",
+        "Common/Char068002/Profile/Char068002_NormalLine_1",
+        "Common/Char068002/Profile/Char068002_NormalLine_2",
+        "Common/Char068002/Profile/Char068002_NormalLine_3",
+        "Common/Char068092/Profile/Char068092_NormalLine_1",
+        "Common/Char068092/Profile/Char068092_NormalLine_2",
+        "Common/Char068092/Profile/Char068092_NormalLine_3"
       ],
       "skillCutscene": [
         "event:/Characters/PC/BattleCutScene/Char068001_Skill_CutScene_01",
+        "event:/Characters/PC/BattleCutScene/Char068002_Skill_CutScene_01",
+        "event:/Characters/PC/BattleCutScene/Char068092_Skill_CutScene_01",
         "event:/Voices/Common/Char068001/Char068001_Cutscene1",
-        "event:/Voices/Common/Char068001/Char068001_Cutscene2"
+        "event:/Voices/Common/Char068001/Char068001_Cutscene2",
+        "event:/Voices/Common/Char068002/Char068002_Cutscene1",
+        "event:/Voices/Common/Char068002/Char068002_Cutscene2",
+        "event:/Voices/Common/Char068092/Char068092_Cutscene1",
+        "event:/Voices/Common/Char068092/Char068092_Cutscene2"
       ],
       "dating": []
     },
@@ -24265,12 +24307,24 @@
         "ja-JP/068001/Char068001_Sigh_1.wav",
         "ja-JP/068001/Char068001_Smile_1.wav",
         "ja-JP/068001/Char068001_Surprise_1.wav",
-        "ja-JP/068001/Char068001_Worry_1.wav"
+        "ja-JP/068001/Char068001_Worry_1.wav",
+        "ja-JP/068002/Char068002_BattleReady_1.wav",
+        "ja-JP/068002/Char068002_BattleReady_2.wav",
+        "ja-JP/068002/Char068002_BattleReady_3.wav",
+        "ja-JP/068092/Char068092_BattleReady_1.wav",
+        "ja-JP/068092/Char068092_BattleReady_2.wav",
+        "ja-JP/068092/Char068092_BattleReady_3.wav"
       ],
       "skillCutscene": [
         "ja-JP/068001/Char068001_Cutscene4.wav",
         "ja-JP/068001/Char068001_Cutscene8.wav",
-        "sfx/Char068001_Skill_CutScene_01.wav"
+        "ja-JP/068002/Char068002_Cutscene1_1.wav",
+        "ja-JP/068002/Char068002_Cutscene1_2.wav",
+        "ja-JP/068092/Char068092_Cutscene1_1.wav",
+        "ja-JP/068092/Char068092_Cutscene1_2.wav",
+        "sfx/Char068001_Skill_CutScene_01.wav",
+        "sfx/Char068002_Skill_CutScene_01.wav",
+        "sfx/Char068092_Skill_CutScene_01.wav"
       ],
       "dating": []
     },

@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T05:17:51.844Z",
+  "generatedAt": "2026-12-17T06:46:00.029Z",
   "counts": {
-    "performances": 178,
-    "timelineClips": 552,
-    "soundEffects": 179,
-    "streamingSoundEffects": 31,
-    "audioBytes": 396105828,
-    "japaneseVoices": 372,
+    "performances": 181,
+    "timelineClips": 561,
+    "soundEffects": 182,
+    "streamingSoundEffects": 33,
+    "audioBytes": 403401712,
+    "japaneseVoices": 378,
     "koreanVoices": 324,
     "missingJapaneseEvents": 1,
-    "missingKoreanEvents": 49,
-    "officialTimelines": 10
+    "missingKoreanEvents": 55,
+    "officialTimelines": 13
   },
   "performances": [
     {
@@ -1615,6 +1615,33 @@
       "voices": 2,
       "missingJapanese": 0,
       "missingKorean": 0
+    },
+    {
+      "cutsceneId": "068002",
+      "timeline": "Char068002",
+      "clips": 3,
+      "sfx": 1,
+      "voices": 2,
+      "missingJapanese": 0,
+      "missingKorean": 2
+    },
+    {
+      "cutsceneId": "068092",
+      "timeline": "Char068092",
+      "clips": 3,
+      "sfx": 1,
+      "voices": 2,
+      "missingJapanese": 0,
+      "missingKorean": 2
+    },
+    {
+      "cutsceneId": "004292",
+      "timeline": "Char004292",
+      "clips": 3,
+      "sfx": 1,
+      "voices": 2,
+      "missingJapanese": 0,
+      "missingKorean": 2
     }
   ],
   "officialTimelines": {
@@ -1697,6 +1724,30 @@
       "clips": 3,
       "missingJapanese": 0,
       "missingKorean": 0
+    },
+    "068002": {
+      "file": "timelines/spine-4.2/068002.json",
+      "sourceTimeline": "Char068002",
+      "bundleHash": "c5a927bd86fdaa81de7409fa9aebafcd",
+      "clips": 3,
+      "missingJapanese": 0,
+      "missingKorean": 2
+    },
+    "068092": {
+      "file": "timelines/spine-4.2/068092.json",
+      "sourceTimeline": "Char068092",
+      "bundleHash": "db3cca198cf49b4ed88ba3b03093b1e7",
+      "clips": 3,
+      "missingJapanese": 0,
+      "missingKorean": 2
+    },
+    "004292": {
+      "file": "timelines/spine-4.2/004292.json",
+      "sourceTimeline": "Char004292",
+      "bundleHash": "8d94a3a9be34e1c33520905058e64f64",
+      "clips": 3,
+      "missingJapanese": 0,
+      "missingKorean": 2
     }
   },
   "sourceTimelines": {
@@ -1739,6 +1790,21 @@
       "file": "timelines/source/067804.json",
       "bundleId": "common-cutscenes-character_assets_cutscenes/character/char067804_0d8df63f48f468718389db2d810088fe.bundle",
       "bundleHash": "0d8df63f48f468718389db2d810088fe"
+    },
+    "068002": {
+      "file": "timelines/source/068002.json",
+      "bundleId": "common-cutscenes-character_assets_cutscenes/character/char068002_c5a927bd86fdaa81de7409fa9aebafcd.bundle",
+      "bundleHash": "c5a927bd86fdaa81de7409fa9aebafcd"
+    },
+    "068092": {
+      "file": "timelines/source/068092.json",
+      "bundleId": "common-cutscenes-character_assets_cutscenes/character/char068092_db3cca198cf49b4ed88ba3b03093b1e7.bundle",
+      "bundleHash": "db3cca198cf49b4ed88ba3b03093b1e7"
+    },
+    "004292": {
+      "file": "timelines/source/004292.json",
+      "bundleId": "common-cutscenes-character_assets_cutscenes/character/char004292_8d94a3a9be34e1c33520905058e64f64.bundle",
+      "bundleHash": "8d94a3a9be34e1c33520905058e64f64"
     }
   }
 }

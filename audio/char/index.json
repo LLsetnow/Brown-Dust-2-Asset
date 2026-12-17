@@ -5,7 +5,7 @@
     "protobufField": 11,
     "commonSha256": "7cbb7275a9fc137592b01383113381f18d209903d34963bdd70c9ad0d5b666ba",
     "resolution": "FMOD create-programmer-sound callbacks",
-    "resolvedEvents": 636,
+    "resolvedEvents": 645,
     "refreshes": [
       {
         "gameVersion": "2.39.10",
@@ -24,6 +24,15 @@
           "003694",
           "067592",
           "067804"
+        ]
+      },
+      {
+        "gameVersion": "2.41.12",
+        "resolution": "Current FMOD Profile/NormalLine programmer-sound callbacks; ordinary Japanese verified; Korean unavailable locally",
+        "costumeIds": [
+          "004292",
+          "068002",
+          "068092"
         ]
       }
     ]
@@ -8107,6 +8116,78 @@
             "event": "Common/Char067804/Profile/Char067804_NormalLine_3"
           }
         ]
+      }
+    },
+    "char068002": {
+      "costumeId": "068002",
+      "illustration": "illust_char068002_236",
+      "voices": {
+        "ja-JP": [
+          {
+            "name": "Char068002_BattleReady_1",
+            "file": "ja-JP/068002/Char068002_BattleReady_1.wav",
+            "event": "Common/Char068002/Profile/Char068002_NormalLine_1"
+          },
+          {
+            "name": "Char068002_BattleReady_2",
+            "file": "ja-JP/068002/Char068002_BattleReady_2.wav",
+            "event": "Common/Char068002/Profile/Char068002_NormalLine_2"
+          },
+          {
+            "name": "Char068002_BattleReady_3",
+            "file": "ja-JP/068002/Char068002_BattleReady_3.wav",
+            "event": "Common/Char068002/Profile/Char068002_NormalLine_3"
+          }
+        ],
+        "ko-KR": []
+      }
+    },
+    "char068092": {
+      "costumeId": "068092",
+      "illustration": "illust_char068092_237",
+      "voices": {
+        "ja-JP": [
+          {
+            "name": "Char068092_BattleReady_1",
+            "file": "ja-JP/068092/Char068092_BattleReady_1.wav",
+            "event": "Common/Char068092/Profile/Char068092_NormalLine_1"
+          },
+          {
+            "name": "Char068092_BattleReady_2",
+            "file": "ja-JP/068092/Char068092_BattleReady_2.wav",
+            "event": "Common/Char068092/Profile/Char068092_NormalLine_2"
+          },
+          {
+            "name": "Char068092_BattleReady_3",
+            "file": "ja-JP/068092/Char068092_BattleReady_3.wav",
+            "event": "Common/Char068092/Profile/Char068092_NormalLine_3"
+          }
+        ],
+        "ko-KR": []
+      }
+    },
+    "char004292": {
+      "costumeId": "004292",
+      "illustration": "illust_char004292_235",
+      "voices": {
+        "ja-JP": [
+          {
+            "name": "Char004292_BattleReady_1",
+            "file": "ja-JP/004292/Char004292_BattleReady_1.wav",
+            "event": "Common/Char004292/Profile/Char004292_NormalLine_1"
+          },
+          {
+            "name": "Char004292_BattleReady_2",
+            "file": "ja-JP/004292/Char004292_BattleReady_2.wav",
+            "event": "Common/Char004292/Profile/Char004292_NormalLine_2"
+          },
+          {
+            "name": "Char004292_BattleReady_3",
+            "file": "ja-JP/004292/Char004292_BattleReady_3.wav",
+            "event": "Common/Char004292/Profile/Char004292_NormalLine_3"
+          }
+        ],
+        "ko-KR": []
       }
     }
   }
