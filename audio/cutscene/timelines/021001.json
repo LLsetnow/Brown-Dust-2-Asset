@@ -39,7 +39,9 @@
         "ja-JP": [
           "ja-JP/021001/Char021001_BattleSkill_1.wav"
         ],
-        "ko-KR": []
+        "ko-KR": [
+          "ko-KR/021001/Char021001_BattleSkill_1.wav"
+        ]
       }
     },
     {
@@ -58,7 +60,9 @@
         "ja-JP": [
           "ja-JP/021001/Char021001_BattleSkill_2.wav"
         ],
-        "ko-KR": []
+        "ko-KR": [
+          "ko-KR/021001/Char021001_BattleSkill_2.wav"
+        ]
       }
     }
   ]

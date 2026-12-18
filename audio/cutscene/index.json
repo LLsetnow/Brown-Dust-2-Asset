@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T06:46:00.029Z",
+  "generatedAt": "2026-12-18T08:22:38.242528+00:00",
   "counts": {
-    "performances": 181,
-    "timelineClips": 561,
+    "performances": 182,
+    "timelineClips": 564,
     "soundEffects": 182,
     "streamingSoundEffects": 33,
-    "audioBytes": 403401712,
+    "audioBytes": 414889784,
     "japaneseVoices": 378,
-    "koreanVoices": 324,
+    "koreanVoices": 378,
     "missingJapaneseEvents": 1,
-    "missingKoreanEvents": 55,
+    "missingKoreanEvents": 1,
     "officialTimelines": 13
   },
   "performances": [
@@ -417,7 +417,7 @@
       "sfx": 1,
       "voices": 1,
       "missingJapanese": 0,
-      "missingKorean": 1
+      "missingKorean": 0
     },
     {
       "cutsceneId": "001206",
@@ -426,7 +426,7 @@
       "sfx": 1,
       "voices": 3,
       "missingJapanese": 0,
-      "missingKorean": 3
+      "missingKorean": 0
     },
     {
       "cutsceneId": "001207",
@@ -435,7 +435,7 @@
       "sfx": 1,
       "voices": 3,
       "missingJapanese": 0,
-      "missingKorean": 3
+      "missingKorean": 0
     },
     {
       "cutsceneId": "001297",
@@ -444,7 +444,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "002401",
@@ -624,7 +624,7 @@
       "sfx": 1,
       "voices": 1,
       "missingJapanese": 0,
-      "missingKorean": 1
+      "missingKorean": 0
     },
     {
       "cutsceneId": "003702",
@@ -633,7 +633,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "003703",
@@ -642,7 +642,7 @@
       "sfx": 1,
       "voices": 1,
       "missingJapanese": 0,
-      "missingKorean": 1
+      "missingKorean": 0
     },
     {
       "cutsceneId": "003793",
@@ -651,7 +651,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "003801",
@@ -741,7 +741,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "004102",
@@ -750,7 +750,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "004192",
@@ -759,7 +759,7 @@
       "sfx": 1,
       "voices": 3,
       "missingJapanese": 0,
-      "missingKorean": 3
+      "missingKorean": 0
     },
     {
       "cutsceneId": "004201",
@@ -786,7 +786,7 @@
       "sfx": 1,
       "voices": 3,
       "missingJapanese": 0,
-      "missingKorean": 3
+      "missingKorean": 0
     },
     {
       "cutsceneId": "004302",
@@ -912,7 +912,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "021101",
@@ -921,7 +921,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "021201",
@@ -930,7 +930,7 @@
       "sfx": 1,
       "voices": 3,
       "missingJapanese": 0,
-      "missingKorean": 3
+      "missingKorean": 0
     },
     {
       "cutsceneId": "021291",
@@ -948,7 +948,7 @@
       "sfx": 1,
       "voices": 1,
       "missingJapanese": 0,
-      "missingKorean": 1
+      "missingKorean": 0
     },
     {
       "cutsceneId": "021391",
@@ -957,7 +957,7 @@
       "sfx": 1,
       "voices": 3,
       "missingJapanese": 0,
-      "missingKorean": 3
+      "missingKorean": 0
     },
     {
       "cutsceneId": "060401",
@@ -1389,7 +1389,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "067202",
@@ -1398,7 +1398,7 @@
       "sfx": 1,
       "voices": 1,
       "missingJapanese": 0,
-      "missingKorean": 1
+      "missingKorean": 0
     },
     {
       "cutsceneId": "067301",
@@ -1560,7 +1560,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "067902",
@@ -1569,7 +1569,7 @@
       "sfx": 1,
       "voices": 3,
       "missingJapanese": 0,
-      "missingKorean": 3
+      "missingKorean": 0
     },
     {
       "cutsceneId": "068001",
@@ -1578,7 +1578,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "003502",
@@ -1623,7 +1623,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "068092",
@@ -1632,7 +1632,7 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
     },
     {
       "cutsceneId": "004292",
@@ -1641,7 +1641,16 @@
       "sfx": 1,
       "voices": 2,
       "missingJapanese": 0,
-      "missingKorean": 2
+      "missingKorean": 0
+    },
+    {
+      "cutsceneId": "067203",
+      "timeline": "Char067203",
+      "clips": 3,
+      "sfx": 1,
+      "voices": 2,
+      "missingJapanese": 0,
+      "missingKorean": 0
     }
   ],
   "officialTimelines": {
