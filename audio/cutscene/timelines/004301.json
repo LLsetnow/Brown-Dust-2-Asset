@@ -39,7 +39,9 @@
         "ja-JP": [
           "ja-JP/004301/Char004301_Cutscene1_1.wav"
         ],
-        "ko-KR": []
+        "ko-KR": [
+          "ko-KR/004301/Char004301_Cutscene1_1.wav"
+        ]
       }
     },
     {
@@ -58,7 +60,9 @@
         "ja-JP": [
           "ja-JP/004301/Char004301_Cutscene1_2.wav"
         ],
-        "ko-KR": []
+        "ko-KR": [
+          "ko-KR/004301/Char004301_Cutscene1_2.wav"
+        ]
       }
     },
     {
@@ -77,7 +81,9 @@
         "ja-JP": [
           "ja-JP/004301/Char004301_Cutscene8.wav"
         ],
-        "ko-KR": []
+        "ko-KR": [
+          "ko-KR/004301/Char004301_Cutscene8.wav"
+        ]
       }
     }
   ]

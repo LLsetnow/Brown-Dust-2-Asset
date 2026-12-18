@@ -39,7 +39,9 @@
         "ja-JP": [
           "ja-JP/004102/Char004102_Smile_1.wav"
         ],
-        "ko-KR": []
+        "ko-KR": [
+          "ko-KR/004102/Char004102_Smile_1.wav"
+        ]
       }
     },
     {
@@ -58,7 +60,9 @@
         "ja-JP": [
           "ja-JP/004102/Char004102_Cutscene6.wav"
         ],
-        "ko-KR": []
+        "ko-KR": [
+          "ko-KR/004102/Char004102_Cutscene6.wav"
+        ]
       }
     }
   ]

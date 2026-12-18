@@ -34,6 +34,40 @@
           "068002",
           "068092"
         ]
+      },
+      {
+        "catalogHash": "b316c1e6ae5a20a97213eb67686cd122",
+        "resolution": "KO exact sample names from JA event bindings",
+        "costumeIds": [
+          "001201",
+          "001206",
+          "001207",
+          "001297",
+          "003701",
+          "003702",
+          "003703",
+          "003793",
+          "004101",
+          "004102",
+          "004192",
+          "004292",
+          "004301",
+          "004302",
+          "021001",
+          "021101",
+          "021201",
+          "021291",
+          "021301",
+          "021391",
+          "067201",
+          "067202",
+          "067203",
+          "067901",
+          "067902",
+          "068001",
+          "068002",
+          "068092"
+        ]
       }
     ]
   },
@@ -1859,7 +1893,23 @@
             "event": "Common/Char001201/Profile/Char001201_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char001201_BattleReady_1",
+            "file": "ko-KR/001201/Char001201_BattleReady_1.wav",
+            "event": "Common/Char001201/Profile/Char001201_NormalLine_1"
+          },
+          {
+            "name": "Char001201_BattleReady_2",
+            "file": "ko-KR/001201/Char001201_BattleReady_2.wav",
+            "event": "Common/Char001201/Profile/Char001201_NormalLine_2"
+          },
+          {
+            "name": "Char001201_BattleReady_3",
+            "file": "ko-KR/001201/Char001201_BattleReady_3.wav",
+            "event": "Common/Char001201/Profile/Char001201_NormalLine_3"
+          }
+        ]
       }
     },
     "char001206": {
@@ -1883,7 +1933,23 @@
             "event": "Common/Char001206/Profile/Char001206_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char001206_BattleReady_1",
+            "file": "ko-KR/001206/Char001206_BattleReady_1.wav",
+            "event": "Common/Char001206/Profile/Char001206_NormalLine_1"
+          },
+          {
+            "name": "Char001206_BattleReady_2",
+            "file": "ko-KR/001206/Char001206_BattleReady_2.wav",
+            "event": "Common/Char001206/Profile/Char001206_NormalLine_2"
+          },
+          {
+            "name": "Char001206_BattleReady_3",
+            "file": "ko-KR/001206/Char001206_BattleReady_3.wav",
+            "event": "Common/Char001206/Profile/Char001206_NormalLine_3"
+          }
+        ]
       }
     },
     "char001207": {
@@ -1907,7 +1973,23 @@
             "event": "Common/Char001207/Profile/Char001207_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char001207_BattleReady_1",
+            "file": "ko-KR/001207/Char001207_BattleReady_1.wav",
+            "event": "Common/Char001207/Profile/Char001207_NormalLine_1"
+          },
+          {
+            "name": "Char001207_BattleReady_2",
+            "file": "ko-KR/001207/Char001207_BattleReady_2.wav",
+            "event": "Common/Char001207/Profile/Char001207_NormalLine_2"
+          },
+          {
+            "name": "Char001207_BattleReady_3",
+            "file": "ko-KR/001207/Char001207_BattleReady_3.wav",
+            "event": "Common/Char001207/Profile/Char001207_NormalLine_3"
+          }
+        ]
       }
     },
     "char001297": {
@@ -1931,7 +2013,23 @@
             "event": "Common/Char001297/Profile/Char001297_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char001297_BattleReady_1",
+            "file": "ko-KR/001297/Char001297_BattleReady_1.wav",
+            "event": "Common/Char001297/Profile/Char001297_NormalLine_1"
+          },
+          {
+            "name": "Char001297_BattleReady_2",
+            "file": "ko-KR/001297/Char001297_BattleReady_2.wav",
+            "event": "Common/Char001297/Profile/Char001297_NormalLine_2"
+          },
+          {
+            "name": "Char001297_BattleReady_3",
+            "file": "ko-KR/001297/Char001297_BattleReady_3.wav",
+            "event": "Common/Char001297/Profile/Char001297_NormalLine_3"
+          }
+        ]
       }
     },
     "char100101": {
@@ -2915,7 +3013,23 @@
             "event": "Common/Char003701/Profile/Char003701_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char003701_BattleReady_1",
+            "file": "ko-KR/003701/Char003701_BattleReady_1.wav",
+            "event": "Common/Char003701/Profile/Char003701_NormalLine_1"
+          },
+          {
+            "name": "Char003701_BattleReady_2",
+            "file": "ko-KR/003701/Char003701_BattleReady_2.wav",
+            "event": "Common/Char003701/Profile/Char003701_NormalLine_2"
+          },
+          {
+            "name": "Char003701_BattleReady_3",
+            "file": "ko-KR/003701/Char003701_BattleReady_3.wav",
+            "event": "Common/Char003701/Profile/Char003701_NormalLine_3"
+          }
+        ]
       }
     },
     "char003702": {
@@ -2939,7 +3053,23 @@
             "event": "Common/Char003702/Profile/Char003702_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char003702_BattleReady_1",
+            "file": "ko-KR/003702/Char003702_BattleReady_1.wav",
+            "event": "Common/Char003702/Profile/Char003702_NormalLine_1"
+          },
+          {
+            "name": "Char003702_BattleReady_2",
+            "file": "ko-KR/003702/Char003702_BattleReady_2.wav",
+            "event": "Common/Char003702/Profile/Char003702_NormalLine_2"
+          },
+          {
+            "name": "Char003702_BattleReady_3",
+            "file": "ko-KR/003702/Char003702_BattleReady_3.wav",
+            "event": "Common/Char003702/Profile/Char003702_NormalLine_3"
+          }
+        ]
       }
     },
     "char003703": {
@@ -2963,7 +3093,23 @@
             "event": "Common/Char003703/Profile/Char003703_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char003703_BattleReady_1",
+            "file": "ko-KR/003703/Char003703_BattleReady_1.wav",
+            "event": "Common/Char003703/Profile/Char003703_NormalLine_1"
+          },
+          {
+            "name": "Char003703_BattleReady_2",
+            "file": "ko-KR/003703/Char003703_BattleReady_2.wav",
+            "event": "Common/Char003703/Profile/Char003703_NormalLine_2"
+          },
+          {
+            "name": "Char003703_BattleReady_3",
+            "file": "ko-KR/003703/Char003703_BattleReady_3.wav",
+            "event": "Common/Char003703/Profile/Char003703_NormalLine_3"
+          }
+        ]
       }
     },
     "char003793": {
@@ -2987,7 +3133,23 @@
             "event": "Common/Char003793/Profile/Char003793_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char003793_BattleReady_1",
+            "file": "ko-KR/003793/Char003793_BattleReady_1.wav",
+            "event": "Common/Char003793/Profile/Char003793_NormalLine_1"
+          },
+          {
+            "name": "Char003793_BattleReady_2",
+            "file": "ko-KR/003793/Char003793_BattleReady_2.wav",
+            "event": "Common/Char003793/Profile/Char003793_NormalLine_2"
+          },
+          {
+            "name": "Char003793_BattleReady_3",
+            "file": "ko-KR/003793/Char003793_BattleReady_3.wav",
+            "event": "Common/Char003793/Profile/Char003793_NormalLine_3"
+          }
+        ]
       }
     },
     "char003801": {
@@ -3371,7 +3533,23 @@
             "event": "Common/Char004101/Profile/Char004101_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char004101_BattleReady_1",
+            "file": "ko-KR/004101/Char004101_BattleReady_1.wav",
+            "event": "Common/Char004101/Profile/Char004101_NormalLine_1"
+          },
+          {
+            "name": "Char004101_BattleReady_2",
+            "file": "ko-KR/004101/Char004101_BattleReady_2.wav",
+            "event": "Common/Char004101/Profile/Char004101_NormalLine_2"
+          },
+          {
+            "name": "Char004101_BattleReady_3",
+            "file": "ko-KR/004101/Char004101_BattleReady_3.wav",
+            "event": "Common/Char004101/Profile/Char004101_NormalLine_3"
+          }
+        ]
       }
     },
     "char004102": {
@@ -3395,7 +3573,23 @@
             "event": "Common/Char004102/Profile/Char004102_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char004102_BattleReady_1",
+            "file": "ko-KR/004102/Char004102_BattleReady_1.wav",
+            "event": "Common/Char004102/Profile/Char004102_NormalLine_1"
+          },
+          {
+            "name": "Char004102_BattleReady_2",
+            "file": "ko-KR/004102/Char004102_BattleReady_2.wav",
+            "event": "Common/Char004102/Profile/Char004102_NormalLine_2"
+          },
+          {
+            "name": "Char004102_BattleReady_3",
+            "file": "ko-KR/004102/Char004102_BattleReady_3.wav",
+            "event": "Common/Char004102/Profile/Char004102_NormalLine_3"
+          }
+        ]
       }
     },
     "char004192": {
@@ -3419,7 +3613,23 @@
             "event": "Common/Char004192/Profile/Char004192_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char004192_BattleReady_1",
+            "file": "ko-KR/004192/Char004192_BattleReady_1.wav",
+            "event": "Common/Char004192/Profile/Char004192_NormalLine_1"
+          },
+          {
+            "name": "Char004192_BattleReady_2",
+            "file": "ko-KR/004192/Char004192_BattleReady_2.wav",
+            "event": "Common/Char004192/Profile/Char004192_NormalLine_2"
+          },
+          {
+            "name": "Char004192_BattleReady_3",
+            "file": "ko-KR/004192/Char004192_BattleReady_3.wav",
+            "event": "Common/Char004192/Profile/Char004192_NormalLine_3"
+          }
+        ]
       }
     },
     "char004201": {
@@ -3523,7 +3733,23 @@
             "event": "Common/Char004301/Profile/Char004301_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char004301_BattleReady_1",
+            "file": "ko-KR/004301/Char004301_BattleReady_1.wav",
+            "event": "Common/Char004301/Profile/Char004301_NormalLine_1"
+          },
+          {
+            "name": "Char004301_BattleReady_2",
+            "file": "ko-KR/004301/Char004301_BattleReady_2.wav",
+            "event": "Common/Char004301/Profile/Char004301_NormalLine_2"
+          },
+          {
+            "name": "Char004301_BattleReady_3",
+            "file": "ko-KR/004301/Char004301_BattleReady_3.wav",
+            "event": "Common/Char004301/Profile/Char004301_NormalLine_3"
+          }
+        ]
       }
     },
     "char004302": {
@@ -3547,7 +3773,23 @@
             "event": "Common/Char004302/Profile/Char004302_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char004302_BattleReady_1",
+            "file": "ko-KR/004302/Char004302_BattleReady_1.wav",
+            "event": "Common/Char004302/Profile/Char004302_NormalLine_1"
+          },
+          {
+            "name": "Char004302_BattleReady_2",
+            "file": "ko-KR/004302/Char004302_BattleReady_2.wav",
+            "event": "Common/Char004302/Profile/Char004302_NormalLine_2"
+          },
+          {
+            "name": "Char004302_BattleReady_3",
+            "file": "ko-KR/004302/Char004302_BattleReady_3.wav",
+            "event": "Common/Char004302/Profile/Char004302_NormalLine_3"
+          }
+        ]
       }
     },
     "char020001": {
@@ -4051,7 +4293,23 @@
             "event": "Common/Char021001/Profile/Char021001_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char021001_BattleReady_1",
+            "file": "ko-KR/021001/Char021001_BattleReady_1.wav",
+            "event": "Common/Char021001/Profile/Char021001_NormalLine_1"
+          },
+          {
+            "name": "Char021001_BattleReady_2",
+            "file": "ko-KR/021001/Char021001_BattleReady_2.wav",
+            "event": "Common/Char021001/Profile/Char021001_NormalLine_2"
+          },
+          {
+            "name": "Char021001_BattleReady_3",
+            "file": "ko-KR/021001/Char021001_BattleReady_3.wav",
+            "event": "Common/Char021001/Profile/Char021001_NormalLine_3"
+          }
+        ]
       }
     },
     "char021101": {
@@ -4075,7 +4333,23 @@
             "event": "Common/Char021101/Profile/Char021101_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char021101_BattleReady_1",
+            "file": "ko-KR/021101/Char021101_BattleReady_1.wav",
+            "event": "Common/Char021101/Profile/Char021101_NormalLine_1"
+          },
+          {
+            "name": "Char021101_BattleReady_2",
+            "file": "ko-KR/021101/Char021101_BattleReady_2.wav",
+            "event": "Common/Char021101/Profile/Char021101_NormalLine_2"
+          },
+          {
+            "name": "Char021101_BattleReady_3",
+            "file": "ko-KR/021101/Char021101_BattleReady_3.wav",
+            "event": "Common/Char021101/Profile/Char021101_NormalLine_3"
+          }
+        ]
       }
     },
     "char021201": {
@@ -4099,7 +4373,23 @@
             "event": "Common/Char021201/Profile/Char021201_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char021201_BattleReady_1",
+            "file": "ko-KR/021201/Char021201_BattleReady_1.wav",
+            "event": "Common/Char021201/Profile/Char021201_NormalLine_1"
+          },
+          {
+            "name": "Char021201_BattleReady_2",
+            "file": "ko-KR/021201/Char021201_BattleReady_2.wav",
+            "event": "Common/Char021201/Profile/Char021201_NormalLine_2"
+          },
+          {
+            "name": "Char021201_BattleReady_3",
+            "file": "ko-KR/021201/Char021201_BattleReady_3.wav",
+            "event": "Common/Char021201/Profile/Char021201_NormalLine_3"
+          }
+        ]
       }
     },
     "char021291": {
@@ -4123,7 +4413,23 @@
             "event": "Common/Char021291/Profile/Char021291_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char021291_BattleReady_1",
+            "file": "ko-KR/021291/Char021291_BattleReady_1.wav",
+            "event": "Common/Char021291/Profile/Char021291_NormalLine_1"
+          },
+          {
+            "name": "Char021291_BattleReady_2",
+            "file": "ko-KR/021291/Char021291_BattleReady_2.wav",
+            "event": "Common/Char021291/Profile/Char021291_NormalLine_2"
+          },
+          {
+            "name": "Char021291_BattleReady_3",
+            "file": "ko-KR/021291/Char021291_BattleReady_3.wav",
+            "event": "Common/Char021291/Profile/Char021291_NormalLine_3"
+          }
+        ]
       }
     },
     "char021301": {
@@ -4147,7 +4453,23 @@
             "event": "Common/Char021301/Profile/Char021301_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char021301_BattleReady_1",
+            "file": "ko-KR/021301/Char021301_BattleReady_1.wav",
+            "event": "Common/Char021301/Profile/Char021301_NormalLine_1"
+          },
+          {
+            "name": "Char021301_BattleReady_2",
+            "file": "ko-KR/021301/Char021301_BattleReady_2.wav",
+            "event": "Common/Char021301/Profile/Char021301_NormalLine_2"
+          },
+          {
+            "name": "Char021301_BattleReady_3",
+            "file": "ko-KR/021301/Char021301_BattleReady_3.wav",
+            "event": "Common/Char021301/Profile/Char021301_NormalLine_3"
+          }
+        ]
       }
     },
     "char021391": {
@@ -4171,7 +4493,23 @@
             "event": "Common/Char021391/Profile/Char021391_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char021391_BattleReady_1",
+            "file": "ko-KR/021391/Char021391_BattleReady_1.wav",
+            "event": "Common/Char021391/Profile/Char021391_NormalLine_1"
+          },
+          {
+            "name": "Char021391_BattleReady_2",
+            "file": "ko-KR/021391/Char021391_BattleReady_2.wav",
+            "event": "Common/Char021391/Profile/Char021391_NormalLine_2"
+          },
+          {
+            "name": "Char021391_BattleReady_3",
+            "file": "ko-KR/021391/Char021391_BattleReady_3.wav",
+            "event": "Common/Char021391/Profile/Char021391_NormalLine_3"
+          }
+        ]
       }
     },
     "char100501": {
@@ -7155,7 +7493,23 @@
             "event": "Common/Char067201/Profile/Char067201_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char067201_BattleReady_1",
+            "file": "ko-KR/067201/Char067201_BattleReady_1.wav",
+            "event": "Common/Char067201/Profile/Char067201_NormalLine_1"
+          },
+          {
+            "name": "Char067201_BattleReady_2",
+            "file": "ko-KR/067201/Char067201_BattleReady_2.wav",
+            "event": "Common/Char067201/Profile/Char067201_NormalLine_2"
+          },
+          {
+            "name": "Char067201_BattleReady_3",
+            "file": "ko-KR/067201/Char067201_BattleReady_3.wav",
+            "event": "Common/Char067201/Profile/Char067201_NormalLine_3"
+          }
+        ]
       }
     },
     "char067202": {
@@ -7179,7 +7533,23 @@
             "event": "Common/Char067202/Profile/Char067202_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char067202_BattleReady_1",
+            "file": "ko-KR/067202/Char067202_BattleReady_1.wav",
+            "event": "Common/Char067202/Profile/Char067202_NormalLine_1"
+          },
+          {
+            "name": "Char067202_BattleReady_2",
+            "file": "ko-KR/067202/Char067202_BattleReady_2.wav",
+            "event": "Common/Char067202/Profile/Char067202_NormalLine_2"
+          },
+          {
+            "name": "Char067202_BattleReady_3",
+            "file": "ko-KR/067202/Char067202_BattleReady_3.wav",
+            "event": "Common/Char067202/Profile/Char067202_NormalLine_3"
+          }
+        ]
       }
     },
     "char067301": {
@@ -7883,7 +8253,23 @@
             "event": "Common/Char067901/Profile/Char067901_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char067901_BattleReady_1",
+            "file": "ko-KR/067901/Char067901_BattleReady_1.wav",
+            "event": "Common/Char067901/Profile/Char067901_NormalLine_1"
+          },
+          {
+            "name": "Char067901_BattleReady_2",
+            "file": "ko-KR/067901/Char067901_BattleReady_2.wav",
+            "event": "Common/Char067901/Profile/Char067901_NormalLine_2"
+          },
+          {
+            "name": "Char067901_BattleReady_3",
+            "file": "ko-KR/067901/Char067901_BattleReady_3.wav",
+            "event": "Common/Char067901/Profile/Char067901_NormalLine_3"
+          }
+        ]
       }
     },
     "char067902": {
@@ -7907,7 +8293,23 @@
             "event": "Common/Char067902/Profile/Char067902_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char067902_BattleReady_1",
+            "file": "ko-KR/067902/Char067902_BattleReady_1.wav",
+            "event": "Common/Char067902/Profile/Char067902_NormalLine_1"
+          },
+          {
+            "name": "Char067902_BattleReady_2",
+            "file": "ko-KR/067902/Char067902_BattleReady_2.wav",
+            "event": "Common/Char067902/Profile/Char067902_NormalLine_2"
+          },
+          {
+            "name": "Char067902_BattleReady_3",
+            "file": "ko-KR/067902/Char067902_BattleReady_3.wav",
+            "event": "Common/Char067902/Profile/Char067902_NormalLine_3"
+          }
+        ]
       }
     },
     "char068001": {
@@ -7931,7 +8333,23 @@
             "event": "Common/Char068001/Profile/Char068001_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char068001_BattleReady_1",
+            "file": "ko-KR/068001/Char068001_BattleReady_1.wav",
+            "event": "Common/Char068001/Profile/Char068001_NormalLine_1"
+          },
+          {
+            "name": "Char068001_BattleReady_2",
+            "file": "ko-KR/068001/Char068001_BattleReady_2.wav",
+            "event": "Common/Char068001/Profile/Char068001_NormalLine_2"
+          },
+          {
+            "name": "Char068001_BattleReady_3",
+            "file": "ko-KR/068001/Char068001_BattleReady_3.wav",
+            "event": "Common/Char068001/Profile/Char068001_NormalLine_3"
+          }
+        ]
       }
     },
     "char067203": {
@@ -7955,7 +8373,23 @@
             "event": "Common/Char067203/Profile/Char067203_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char067203_BattleReady_1",
+            "file": "ko-KR/067203/Char067203_BattleReady_1.wav",
+            "event": "Common/Char067203/Profile/Char067203_NormalLine_1"
+          },
+          {
+            "name": "Char067203_BattleReady_2",
+            "file": "ko-KR/067203/Char067203_BattleReady_2.wav",
+            "event": "Common/Char067203/Profile/Char067203_NormalLine_2"
+          },
+          {
+            "name": "Char067203_BattleReady_3",
+            "file": "ko-KR/067203/Char067203_BattleReady_3.wav",
+            "event": "Common/Char067203/Profile/Char067203_NormalLine_3"
+          }
+        ]
       }
     },
     "char003502": {
@@ -8139,7 +8573,23 @@
             "event": "Common/Char068002/Profile/Char068002_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char068002_BattleReady_1",
+            "file": "ko-KR/068002/Char068002_BattleReady_1.wav",
+            "event": "Common/Char068002/Profile/Char068002_NormalLine_1"
+          },
+          {
+            "name": "Char068002_BattleReady_2",
+            "file": "ko-KR/068002/Char068002_BattleReady_2.wav",
+            "event": "Common/Char068002/Profile/Char068002_NormalLine_2"
+          },
+          {
+            "name": "Char068002_BattleReady_3",
+            "file": "ko-KR/068002/Char068002_BattleReady_3.wav",
+            "event": "Common/Char068002/Profile/Char068002_NormalLine_3"
+          }
+        ]
       }
     },
     "char068092": {
@@ -8163,7 +8613,23 @@
             "event": "Common/Char068092/Profile/Char068092_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char068092_BattleReady_1",
+            "file": "ko-KR/068092/Char068092_BattleReady_1.wav",
+            "event": "Common/Char068092/Profile/Char068092_NormalLine_1"
+          },
+          {
+            "name": "Char068092_BattleReady_2",
+            "file": "ko-KR/068092/Char068092_BattleReady_2.wav",
+            "event": "Common/Char068092/Profile/Char068092_NormalLine_2"
+          },
+          {
+            "name": "Char068092_BattleReady_3",
+            "file": "ko-KR/068092/Char068092_BattleReady_3.wav",
+            "event": "Common/Char068092/Profile/Char068092_NormalLine_3"
+          }
+        ]
       }
     },
     "char004292": {
@@ -8187,7 +8653,23 @@
             "event": "Common/Char004292/Profile/Char004292_NormalLine_3"
           }
         ],
-        "ko-KR": []
+        "ko-KR": [
+          {
+            "name": "Char004292_BattleReady_1",
+            "file": "ko-KR/004292/Char004292_BattleReady_1.wav",
+            "event": "Common/Char004292/Profile/Char004292_NormalLine_1"
+          },
+          {
+            "name": "Char004292_BattleReady_2",
+            "file": "ko-KR/004292/Char004292_BattleReady_2.wav",
+            "event": "Common/Char004292/Profile/Char004292_NormalLine_2"
+          },
+          {
+            "name": "Char004292_BattleReady_3",
+            "file": "ko-KR/004292/Char004292_BattleReady_3.wav",
+            "event": "Common/Char004292/Profile/Char004292_NormalLine_3"
+          }
+        ]
       }
     }
   }
