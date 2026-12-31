@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T08:22:38.242528+00:00",
+  "generatedAt": "2026-12-31T19:45:57.312Z",
   "counts": {
-    "performances": 182,
-    "timelineClips": 564,
-    "soundEffects": 182,
-    "streamingSoundEffects": 33,
-    "audioBytes": 414889784,
-    "japaneseVoices": 378,
-    "koreanVoices": 378,
+    "performances": 184,
+    "timelineClips": 572,
+    "soundEffects": 184,
+    "streamingSoundEffects": 34,
+    "audioBytes": 421035936,
+    "japaneseVoices": 384,
+    "koreanVoices": 384,
     "missingJapaneseEvents": 1,
     "missingKoreanEvents": 1,
-    "officialTimelines": 13
+    "officialTimelines": 15
   },
   "performances": [
     {
@@ -1651,6 +1651,24 @@
       "voices": 2,
       "missingJapanese": 0,
       "missingKorean": 0
+    },
+    {
+      "cutsceneId": "003393",
+      "timeline": "Char003393",
+      "clips": 4,
+      "sfx": 1,
+      "voices": 3,
+      "missingJapanese": 0,
+      "missingKorean": 0
+    },
+    {
+      "cutsceneId": "060707",
+      "timeline": "Char060707",
+      "clips": 4,
+      "sfx": 1,
+      "voices": 3,
+      "missingJapanese": 0,
+      "missingKorean": 0
     }
   ],
   "officialTimelines": {
@@ -1757,6 +1775,22 @@
       "clips": 3,
       "missingJapanese": 0,
       "missingKorean": 2
+    },
+    "003393": {
+      "file": "timelines/spine-4.2/003393.json",
+      "sourceTimeline": "Char003393",
+      "bundleHash": "ac33a07af12859d70309e96f5da672b4",
+      "clips": 4,
+      "missingJapanese": 0,
+      "missingKorean": 0
+    },
+    "060707": {
+      "file": "timelines/spine-4.2/060707.json",
+      "sourceTimeline": "Char060707",
+      "bundleHash": "204e1ab528f6ee792b477ca8e65c609a",
+      "clips": 4,
+      "missingJapanese": 0,
+      "missingKorean": 0
     }
   },
   "sourceTimelines": {
@@ -1814,6 +1848,16 @@
       "file": "timelines/source/004292.json",
       "bundleId": "common-cutscenes-character_assets_cutscenes/character/char004292_8d94a3a9be34e1c33520905058e64f64.bundle",
       "bundleHash": "8d94a3a9be34e1c33520905058e64f64"
+    },
+    "003393": {
+      "file": "timelines/source/003393.json",
+      "bundleId": "common-cutscenes-character_assets_cutscenes/character/char003393_ac33a07af12859d70309e96f5da672b4.bundle",
+      "bundleHash": "ac33a07af12859d70309e96f5da672b4"
+    },
+    "060707": {
+      "file": "timelines/source/060707.json",
+      "bundleId": "common-cutscenes-character_assets_cutscenes/character/char060707_204e1ab528f6ee792b477ca8e65c609a.bundle",
+      "bundleHash": "204e1ab528f6ee792b477ca8e65c609a"
     }
   }
 }
