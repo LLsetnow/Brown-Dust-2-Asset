@@ -16,7 +16,7 @@ if (!preview.gameVersion || !preview.catalogVersion || !characters.version ||
 const datingFiles = await readdir(new URL('audio/dating/', root))
 const files = [
   'characters.json', 'modpreview.json', 'modmanager.json', 'index.json',
-  'audio/char/index.json', 'audio/cutscene/index.json', 'audio/dating/index.json',
+  'audio/char/index.json', 'audio/cutscene/index.json', 'audio/dating/index.json', 'audio/glulink/index.json',
   ...datingFiles.filter(file => /^illust_dating\d+\.json$/.test(file))
     .sort((a, b) => a.localeCompare(b, 'en', { numeric: true }))
     .map(file => `audio/dating/${file}`),

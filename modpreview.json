@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "gameVersion": "2.42.10",
-  "catalogVersion": "2026.12.31.1",
+  "catalogVersion": "2026.12.31.2",
   "illustrationBackgrounds": {
     "backgrounds": {
       "illust_char000101_1": "novel_background_160",
@@ -959,5 +959,9 @@
         "fever": "audio/minigames/rhythm-fever.ogg"
       }
     }
-  ]
+  ],
+  "glulink": {
+    "index": "glulink/index.json",
+    "audioIndex": "audio/glulink/index.json"
+  }
 }

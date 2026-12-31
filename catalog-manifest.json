@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "2026.12.31.1",
+  "catalogVersion": "2026.12.31.2",
   "gameVersion": "2.42.10",
   "files": [
     {
@@ -10,152 +10,157 @@
     },
     {
       "path": "modpreview.json",
-      "dataVersion": "2026.12.31.1",
-      "sha256": "17b9dfa286d01632bff6c92a20f8e44384c1b3ae58dbfcc7005535309dca9b56"
+      "dataVersion": "2026.12.31.2",
+      "sha256": "ecbd3c3fc4999ad1f3bcf4d2998ddc15786cc075aa13a12d2e5e94c61dfe469e"
     },
     {
       "path": "modmanager.json",
-      "dataVersion": "2026.12.31.1",
-      "sha256": "edc4967cbfd4787b3007163493414f88c9d00361618542e5985b1c2ae4e6cb49"
+      "dataVersion": "2026.12.31.2",
+      "sha256": "1bb52bd500df4b51f04829ddd48cec3a876a934a9246bb1dde4f0747737fc583"
     },
     {
       "path": "index.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "ee844cdd08cfa65e7bbbe2c1f601e0e3778a139c80972501f4d2f849e60245e1"
     },
     {
       "path": "audio/char/index.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "89bbf36a8b123620772cff7c6dea34229140e32f1c65403ba68507233340bba0"
     },
     {
       "path": "audio/cutscene/index.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "37ac166ae77852c170e67482b5651a2ea37ce531d93e0233013df8b74738b8e9"
     },
     {
       "path": "audio/dating/index.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "33597f3f14345985b05fb1d4c8c904026d2780182a98f99caac380e62672ddaa"
     },
     {
+      "path": "audio/glulink/index.json",
+      "dataVersion": "2026.12.31.2",
+      "sha256": "3e56b5eefa03ca0c0301f83e25407c8b383a8ba8d7968b55f4029c13cdb6094c"
+    },
+    {
       "path": "audio/dating/illust_dating1.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "be940fcbf9c3216067e003cf12969dff63fde9ba33cb769261130cb7be86e75c"
     },
     {
       "path": "audio/dating/illust_dating2.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "9e3f4be3db7740562912acdfa52fa28b5f8c858fb948373e0d9bbcde045f4a13"
     },
     {
       "path": "audio/dating/illust_dating3.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "a1b510dfbe3a1c2a265db6dbe667f873539f5c30f3d0930ad32d36e489ed4897"
     },
     {
       "path": "audio/dating/illust_dating4.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "30a42a784ce9be9de58f8e5f21374ff6efa71d57802e109c6be0075a91cd318f"
     },
     {
       "path": "audio/dating/illust_dating5.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "c33789d8902bff313abda50a2bcf244496544de42429cf54b4038ceba204a127"
     },
     {
       "path": "audio/dating/illust_dating6.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "86ebb04e54db2cc6bc1b918fac131e20ee349d54ca63189b285220c395620fa0"
     },
     {
       "path": "audio/dating/illust_dating7.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "1069822949ca8e538d1e143df3daf139595b7c452ef6742d61a4b36121321e34"
     },
     {
       "path": "audio/dating/illust_dating8.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "f3c0a7d7cea49b0e5a5fa61922d88520326370a321722250895803f744cf14a5"
     },
     {
       "path": "audio/dating/illust_dating9.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "39059d2471f747db2ebbd4a5931ea7e763f93e444e7bb55a7620ffd3b1c1f923"
     },
     {
       "path": "audio/dating/illust_dating10.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "c5c3aacc5c908ffea935effd31685993c580262dce1587a474516ef709aea926"
     },
     {
       "path": "audio/dating/illust_dating11.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "823f802996c180514f7a578acc0fc3d405618a120476d271ce00b73195784da6"
     },
     {
       "path": "audio/dating/illust_dating12.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "50b5878af6e46c7f6918a7c6a709d2be7d488102701900a07e10d186851eb125"
     },
     {
       "path": "audio/dating/illust_dating13.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "a8e1735e1430e7646514d65c084306337b037f793526faa09e5c87424652c8ff"
     },
     {
       "path": "audio/dating/illust_dating14.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "ec6024cfbd2d0b69aa0feb48f15636b3a731f1ddaf035d867fe962f0541fc1a1"
     },
     {
       "path": "audio/dating/illust_dating15.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "dc5ae72b39ea2410f992b0d80b8be115bd2926435ec9ed9fd9e74dd523d1382b"
     },
     {
       "path": "audio/dating/illust_dating16.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "d3698835cca52f72aa37ca5a3be87e2d23622f61d259b0ce519258da2856045f"
     },
     {
       "path": "audio/dating/illust_dating17.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "8cf7d7936789c99623b03a4b1693e8b8d4a2aa9464cf6bbcd5979f8907e9f2c3"
     },
     {
       "path": "audio/dating/illust_dating18.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "5055f493aa87dc8720e49f4078048e1a808c76662716b23bb900cc194eee3d57"
     },
     {
       "path": "audio/dating/illust_dating19.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "3afe977365fd6968665580432e3f7e9dc93237245c34ee243f246a427152d5c3"
     },
     {
       "path": "audio/dating/illust_dating20.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "fa4bf2a1d090a31ad5379f77941be4adda42b1583f5d1e9c82401edf5ec7604e"
     },
     {
       "path": "audio/dating/illust_dating21.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "9a07c356fe9d4c69bb946c493bdca1d94f2dbcacd8da9ecfee36f93e7c466d40"
     },
     {
       "path": "audio/dating/illust_dating22.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "2426cea58c99318a742f161c5e4a1ffd59e76eda7f84b70ff44eef6f5014840d"
     },
     {
       "path": "audio/dating/illust_dating23.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "736dd1f30938093384074eb68b9255d67236b6d4f31c789b8289227be7d12779"
     },
     {
       "path": "audio/dating/illust_dating24.json",
-      "dataVersion": "2026.12.31.1",
+      "dataVersion": "2026.12.31.2",
       "sha256": "59ef1201038250d8fd67437075f4b0f5f450d97aecdd18b5f2a033484084aaf2"
     }
   ]

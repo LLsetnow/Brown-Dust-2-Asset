@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2.42.10",
+  "catalogVersion": "2026.12.31.2",
+  "codec": "ogg-vorbis",
+  "languages": [
+    "ja-JP",
+    "ko-KR"
+  ],
+  "profiles": {
+    "1": {
+      "profileId": 1,
+      "audioIndex": "glulink/profiles/1/audio.json",
+      "languages": {
+        "ja-JP": {
+          "baseDir": "audio/glulink/ja-JP/1",
+          "clipCount": 1578
+        },
+        "ko-KR": {
+          "baseDir": "audio/glulink/ko-KR/1",
+          "clipCount": 1578
+        }
+      }
+    }
+  }
+}
