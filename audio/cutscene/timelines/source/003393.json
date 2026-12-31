@@ -1,0 +1,159 @@
+{
+  "bundleHash": "ac33a07af12859d70309e96f5da672b4",
+  "timelines": [
+    {
+      "name": "Char003393",
+      "clips": [
+        {
+          "guid": {
+            "Data1": -807764050,
+            "Data2": 1140557450,
+            "Data3": 212387975,
+            "Data4": -1563247408
+          },
+          "start": 0.0,
+          "duration": 5.0,
+          "clipIn": 0.0,
+          "speed": 1.0,
+          "kind": "sfx",
+          "stopType": 2,
+          "volume": 1.0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "resolved": {
+            "guid": {
+              "Data1": -807764050,
+              "Data2": 1140557450,
+              "Data3": 212387975,
+              "Data4": -1563247408
+            },
+            "key": "cfda7fae-43fb868a-0ca8c887-a2d2bcd0",
+            "kind": "sfx",
+            "result": 0,
+            "display": "sfx",
+            "pathResult": 0,
+            "event": "event:/Characters/PC/BattleCutScene/Char003393_Skill_CutScene_01",
+            "lengthMs": 12323
+          },
+          "display": "Char003393_Skill_CutScene_01",
+          "easeIn": 0,
+          "easeOut": 0
+        },
+        {
+          "guid": {
+            "Data1": 1967583654,
+            "Data2": 1239257889,
+            "Data3": -2011811959,
+            "Data4": 1621143160
+          },
+          "start": 0.0,
+          "duration": 5.0,
+          "clipIn": 0.0,
+          "speed": 1.0,
+          "kind": "voice",
+          "stopType": 2,
+          "volume": 1.0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "resolved": {
+            "guid": {
+              "Data1": 1967583654,
+              "Data2": 1239257889,
+              "Data3": -2011811959,
+              "Data4": 1621143160
+            },
+            "key": "7546f1a6-49dd9321-88162f89-60a0ae78",
+            "kind": "voice",
+            "result": 0,
+            "display": "voice",
+            "pathResult": 0,
+            "event": "event:/Voices/Common/Char003393/Char003393_Cutscene1",
+            "lengthMs": 2000,
+            "samples": [
+              "Char003393/Char003393_Cutscene1_1"
+            ]
+          },
+          "display": "Char003393_Cutscene1",
+          "easeIn": 0,
+          "easeOut": 0
+        },
+        {
+          "guid": {
+            "Data1": -883072014,
+            "Data2": 1176310695,
+            "Data3": -526254670,
+            "Data4": -972260685
+          },
+          "start": 3.3,
+          "duration": 5.0,
+          "clipIn": 0.0,
+          "speed": 1.0,
+          "kind": "voice",
+          "stopType": 2,
+          "volume": 1.0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "resolved": {
+            "guid": {
+              "Data1": -883072014,
+              "Data2": 1176310695,
+              "Data3": -526254670,
+              "Data4": -972260685
+            },
+            "key": "cb5d63f2-461d13a7-e0a1fdb2-c60c7ab3",
+            "kind": "voice",
+            "result": 0,
+            "display": "voice",
+            "pathResult": 0,
+            "event": "event:/Voices/Common/Char003393/Char003393_Cutscene2",
+            "lengthMs": 200,
+            "samples": [
+              "Char003393/Char003393_Cutscene2"
+            ]
+          },
+          "display": "Char003393_Cutscene2",
+          "easeIn": 0,
+          "easeOut": 0
+        },
+        {
+          "guid": {
+            "Data1": 1779972558,
+            "Data2": 1135909171,
+            "Data3": -1219799650,
+            "Data4": 2113359478
+          },
+          "start": 9.983333333333333,
+          "duration": 0.9833333333333343,
+          "clipIn": 0.0,
+          "speed": 1.0,
+          "kind": "voice",
+          "stopType": 2,
+          "volume": 1.0,
+          "fadeIn": 0,
+          "fadeOut": 0,
+          "resolved": {
+            "guid": {
+              "Data1": 1779972558,
+              "Data2": 1135909171,
+              "Data3": -1219799650,
+              "Data4": 2113359478
+            },
+            "key": "6a1839ce-43b49933-b74b559e-7df74e76",
+            "kind": "voice",
+            "result": 0,
+            "display": "voice",
+            "pathResult": 0,
+            "event": "event:/Voices/Common/Char003393/Char003393_Cutscene3",
+            "lengthMs": 20,
+            "samples": [
+              "Char003393/Char003393_Neutral_1"
+            ]
+          },
+          "display": "Char003393_Cutscene3",
+          "easeIn": 0,
+          "easeOut": 0
+        }
+      ]
+    }
+  ]
+}

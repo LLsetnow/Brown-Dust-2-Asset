@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "cutsceneId": "060707",
+  "visualSignature": "cf1d4af0a5a29565bfeb94ee5a3590329e16b2e422c6326a40f08241ee82c1b3",
+  "duration": 9.383333333332,
+  "sourceTimeline": "Char060707",
+  "clips": [
+    {
+      "id": "03ad6918-4daed7cd-91b17982-11fc34c5-0",
+      "event": "event:/Characters/PC/BattleCutScene/Char060707_Skill_CutScene_01",
+      "kind": "sfx",
+      "start": 0,
+      "duration": 5,
+      "offset": 0,
+      "speed": 1,
+      "volume": 1,
+      "stopMode": "none",
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "files": {
+        "sfx": [
+          "sfx/Char060707_Skill_CutScene_01.wav"
+        ]
+      }
+    },
+    {
+      "id": "30eed809-415c29a6-ed3d528e-b2f60de3-1",
+      "event": "event:/Voices/Common/Char060707/Char060707_Cutscene1",
+      "kind": "voice",
+      "start": 0,
+      "duration": 5,
+      "offset": 0,
+      "speed": 1,
+      "volume": 1,
+      "stopMode": "none",
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "files": {
+        "ja-JP": [
+          "ja-JP/060707/Char060707_Cutscene1_2.wav"
+        ],
+        "ko-KR": [
+          "ko-KR/060707/Char060707_Cutscene1_2.wav"
+        ]
+      }
+    },
+    {
+      "id": "38f031ac-41f893b9-67eebcb4-0563d187-2",
+      "event": "event:/Voices/Common/Char060707/Char060707_Cutscene2",
+      "kind": "voice",
+      "start": 3.6666667461395264,
+      "duration": 5,
+      "offset": 0,
+      "speed": 1,
+      "volume": 1,
+      "stopMode": "none",
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "files": {
+        "ja-JP": [
+          "ja-JP/060707/Char060707_Cutscene8.wav"
+        ],
+        "ko-KR": [
+          "ko-KR/060707/Char060707_Cutscene8.wav"
+        ]
+      }
+    },
+    {
+      "id": "4d653c4b-468eb0a3-c267a894-bcab9234-3",
+      "event": "event:/Voices/Common/Char060707/Char060707_Cutscene3",
+      "kind": "voice",
+      "start": 8.066666666666666,
+      "duration": 1.1333333333333329,
+      "offset": 0,
+      "speed": 1,
+      "volume": 1,
+      "stopMode": "none",
+      "fadeIn": 0,
+      "fadeOut": 0,
+      "files": {
+        "ja-JP": [
+          "ja-JP/060707/Char060707_Cutscene7.wav"
+        ],
+        "ko-KR": [
+          "ko-KR/060707/Char060707_Cutscene7.wav"
+        ]
+      }
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "gameVersion": "2.41.12",
-  "catalogVersion": "2026.12.18.1",
+  "gameVersion": "2.42.10",
+  "catalogVersion": "2026.12.31.1",
   "illustrationBackgrounds": {
     "backgrounds": {
       "illust_char000101_1": "novel_background_160",
@@ -218,7 +218,9 @@
       "illust_char067804_232": "novel_background_101",
       "illust_char004292_235": "novel_background_39",
       "illust_char068002_236": "novel_background_19",
-      "illust_char068092_237": "novel_background_130"
+      "illust_char068092_237": "novel_background_130",
+      "illust_char003393_241": "novel_background_124",
+      "illust_char060707_243": "novel_background_2"
     },
     "skeletons": {
       "char000101": "illust_char000101_1",
@@ -435,7 +437,9 @@
       "char067804": "illust_char067804_232",
       "char068002": "illust_char068002_236",
       "char068092": "illust_char068092_237",
-      "char004292": "illust_char004292_235"
+      "char004292": "illust_char004292_235",
+      "char003393": "illust_char003393_241",
+      "char060707": "illust_char060707_243"
     }
   },
   "novelBackgroundIds": [
@@ -635,7 +639,8 @@
       "illust_dating22_2"
     ],
     "illust_dating1": [
-      "illust_dating1"
+      "illust_dating1",
+      "illust_dating1_2"
     ],
     "illust_dating2": [
       "illust_dating2"
@@ -889,7 +894,9 @@
     "103201": 5,
     "103301": 5,
     "103401": 5,
-    "103501": 5
+    "103501": 5,
+    "003393": 1,
+    "060707": 1
   },
   "minigames": [
     {
