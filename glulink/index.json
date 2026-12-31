@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "gameVersion": "2.42.10",
+  "catalogVersion": "2026.12.31.2",
+  "profiles": [
+    {
+      "id": 1,
+      "key": "profile-1",
+      "costumeId": "003303",
+      "name": {
+        "ko-KR": "네브리스",
+        "zh-CN": "内布利斯",
+        "zh-TW": "內布利斯",
+        "en-US": "Nebris",
+        "ja-JP": "ネブリス"
+      },
+      "stats": {
+        "nodes": 100,
+        "messages": 306,
+        "selects": 24,
+        "timelines": 61,
+        "videoSpines": 6,
+        "visualSpines": 4,
+        "voiceClips": {
+          "ja-JP": 1578,
+          "ko-KR": 1578
+        }
+      },
+      "files": {
+        "route": "glulink/profiles/1/route.json",
+        "text": {
+          "ko-KR": "glulink/profiles/1/text/ko-KR.json",
+          "zh-CN": "glulink/profiles/1/text/zh-CN.json",
+          "zh-TW": "glulink/profiles/1/text/zh-TW.json",
+          "en-US": "glulink/profiles/1/text/en-US.json",
+          "ja-JP": "glulink/profiles/1/text/ja-JP.json"
+        },
+        "timelineVisual": "glulink/profiles/1/timeline-visual.json",
+        "animationCurves": "glulink/profiles/1/animation-curves.json",
+        "audio": "glulink/profiles/1/audio.json",
+        "catalog": "glulink/profiles/1/catalog.json"
+      }
+    }
+  ]
+}

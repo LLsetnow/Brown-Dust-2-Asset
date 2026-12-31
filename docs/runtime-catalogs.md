@@ -7,9 +7,10 @@ BD2ModManager 读取已安装的游戏版本，在现有素材库根目录同步
 | `catalog-manifest.json` | 游戏版本、配置版本、文件相对路径和 SHA-256 |
 | `characters.json` | 角色、服装、立绘、技能骨骼和约会编号 |
 | `modmanager.json` | 原生约会入口迁移及插件默认约会配置 |
-| `modpreview.json` | 背景、立绘映射、约会骨骼、技能时间轴版本以及小游戏 |
-| `index.json`、`audio/*/index.json` | 资产和语音索引 |
+| `modpreview.json` | 背景、立绘映射、约会骨骼、技能时间轴版本、小游戏以及 GluLink 入口（`glulink`） |
+| `index.json`、`audio/*/index.json` | 资产和语音索引（含 `audio/glulink/index.json`） |
 | `audio/dating/illust_dating*.json` | 约会互动配置 |
+| `glulink/index.json` 与 `glulink/profiles/<profileId>/*` | GluLink 分支叙事/视频通话总表、路线表、按语言拆分文本、VN 时间轴、动画曲线与语音索引（按需拉取；为兼容旧版 `BD2ModManager` 的 `catalog-manifest.json` 路径白名单，`glulink/` 下文件暂不写入 `catalog-manifest.json`，而通过 `modpreview.json` 的 `glulink.index` 与 `audio/glulink/index.json` 发现） |
 
 游戏更新时，更新对应的 JSON 和素材。在 `modmanager.json` 和 `modpreview.json` 中填写相同的 `gameVersion` 与 `catalogVersion`。只修订配表时，保留游戏版本并提高配置版本。
 
