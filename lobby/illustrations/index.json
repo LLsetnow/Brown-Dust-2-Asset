@@ -1,0 +1,2052 @@
+{
+  "gameVersion": "2.42.10",
+  "category": "Friendship",
+  "categoryZh": "好感度展示",
+  "type": 5,
+  "pathBase": "asset repository root",
+  "summary": {
+    "category": "好感度展示",
+    "total": 68,
+    "primaryImageAll": 66,
+    "primaryVisualAll": 66,
+    "unresolvedMainRows": 2,
+    "thumbnailAll": 68,
+    "interactionAvailable": 0
+  },
+  "rows": [
+    {
+      "id": 219,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 60804,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000219,
+      "main": [
+        {
+          "officialName": "SpecialIllust219",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/219.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_219",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/219.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 60804,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000220,
+      "main": [
+        {
+          "officialName": "SpecialIllust220",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/220.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_220",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/220.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 61306,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000221,
+      "main": [
+        {
+          "officialName": "SpecialIllust221",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/221.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_221",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/221.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 61306,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000222,
+      "main": [
+        {
+          "officialName": "SpecialIllust222",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/222.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_222",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/222.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 3801,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000230,
+      "main": [
+        {
+          "officialName": "SpecialIllust230",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/230.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_230",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/230.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 3801,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000231,
+      "main": [
+        {
+          "officialName": "SpecialIllust231",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/231.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_231",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/231.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67504,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000232,
+      "main": [
+        {
+          "officialName": "SpecialIllust232",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/232.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_232",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/232.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67504,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000233,
+      "main": [
+        {
+          "officialName": "SpecialIllust233",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/233.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_233",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/233.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 3701,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000234,
+      "main": [
+        {
+          "officialName": "SpecialIllust234",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/234.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_234",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/234.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 3701,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000235,
+      "main": [
+        {
+          "officialName": "SpecialIllust235",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/235.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_235",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/235.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67104,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000236,
+      "main": [
+        {
+          "officialName": "SpecialIllust236",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/236.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_236",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/236.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67104,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000237,
+      "main": [
+        {
+          "officialName": "SpecialIllust237",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/237.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_237",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/237.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 501,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000238,
+      "main": [
+        {
+          "officialName": "SpecialIllust238",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/238.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_238",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/238.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 501,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000239,
+      "main": [
+        {
+          "officialName": "SpecialIllust239",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/239.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_239",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/239.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67801,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000240,
+      "main": [
+        {
+          "officialName": "SpecialIllust240",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/240.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_240",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/240.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 241,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67801,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000241,
+      "main": [
+        {
+          "officialName": "SpecialIllust241",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-specialillust_1_assets_specialillust_1",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust241.prefab",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust31.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust31.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/vp_specialillust232.asset",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_241",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/241.png",
+          "alternatePaths": []
+        }
+      ],
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/illustrations/thumbnail/241.png",
+        "isFullMainImage": false
+      }
+    },
+    {
+      "id": 243,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4301,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000243,
+      "main": [
+        {
+          "officialName": "SpecialIllust243",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/243.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_243",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/243.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 244,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4301,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000244,
+      "main": [
+        {
+          "officialName": "SpecialIllust244",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/244.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_244",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/244.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 245,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4101,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000245,
+      "main": [
+        {
+          "officialName": "SpecialIllust245",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/245.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_245",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/245.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 246,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4101,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000246,
+      "main": [
+        {
+          "officialName": "SpecialIllust246",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/246.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_246",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/246.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 257,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 66907,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000257,
+      "main": [
+        {
+          "officialName": "SpecialIllust257",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/257.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_257",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/257.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 258,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 66907,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000258,
+      "main": [
+        {
+          "officialName": "SpecialIllust258",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/258.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_258",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/258.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 262,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 61302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000262,
+      "main": [
+        {
+          "officialName": "SpecialIllust262",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/262.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_262",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/262.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 263,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 61302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000263,
+      "main": [
+        {
+          "officialName": "SpecialIllust263",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/263.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_263",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/263.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 276,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 1002,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000276,
+      "main": [
+        {
+          "officialName": "SpecialIllust276",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/276.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_276",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/276.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 277,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 1002,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000277,
+      "main": [
+        {
+          "officialName": "SpecialIllust277",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/277.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_277",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/277.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 286,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 65103,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000286,
+      "main": [
+        {
+          "officialName": "SpecialIllust286",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/286.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_286",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/286.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 287,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 65103,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000287,
+      "main": [
+        {
+          "officialName": "SpecialIllust287",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/287.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_287",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/287.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 288,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 61003,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000288,
+      "main": [
+        {
+          "officialName": "SpecialIllust288",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/288.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_288",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/288.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 289,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 61003,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000289,
+      "main": [
+        {
+          "officialName": "SpecialIllust289",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/289.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_289",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/289.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 298,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67901,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000298,
+      "main": [
+        {
+          "officialName": "SpecialIllust298",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/298.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_298",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/298.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 299,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67901,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000299,
+      "main": [
+        {
+          "officialName": "SpecialIllust299",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/299.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_299",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/299.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 300,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000300,
+      "main": [
+        {
+          "officialName": "SpecialIllust300",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/300.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_300",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/300.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 301,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000301,
+      "main": [
+        {
+          "officialName": "SpecialIllust301",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/301.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_301",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/301.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 307,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 65102,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000307,
+      "main": [
+        {
+          "officialName": "SpecialIllust307",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/307.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_307",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/307.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 65102,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000308,
+      "main": [
+        {
+          "officialName": "SpecialIllust308",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/308.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_308",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/308.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 1001,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000309,
+      "main": [
+        {
+          "officialName": "SpecialIllust309",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/309.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_309",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/309.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 310,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 1001,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000310,
+      "main": [
+        {
+          "officialName": "SpecialIllust310",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-specialillust_1_assets_specialillust_1",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust310.prefab",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust44.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust44.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/vp_specialillust271.asset",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_310",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/310.png",
+          "alternatePaths": []
+        }
+      ],
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/illustrations/thumbnail/310.png",
+        "isFullMainImage": false
+      }
+    },
+    {
+      "id": 312,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 801,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000312,
+      "main": [
+        {
+          "officialName": "SpecialIllust312",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/312.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_312",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/312.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 313,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 801,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000313,
+      "main": [
+        {
+          "officialName": "SpecialIllust313",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/313.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_313",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/313.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 327,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000327,
+      "main": [
+        {
+          "officialName": "SpecialIllust327",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/327.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_327",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/327.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 328,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000328,
+      "main": [
+        {
+          "officialName": "SpecialIllust328",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/328.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_328",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/328.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 329,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4102,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000329,
+      "main": [
+        {
+          "officialName": "SpecialIllust329",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/329.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_329",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/329.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 330,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4102,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000330,
+      "main": [
+        {
+          "officialName": "SpecialIllust330",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/330.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_330",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/330.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 331,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67902,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000331,
+      "main": [
+        {
+          "officialName": "SpecialIllust331",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/331.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_331",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/331.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 332,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67902,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000332,
+      "main": [
+        {
+          "officialName": "SpecialIllust332",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/332.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_332",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/332.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 333,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67103,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000333,
+      "main": [
+        {
+          "officialName": "SpecialIllust333",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/333.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_333",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/333.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 334,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67103,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000334,
+      "main": [
+        {
+          "officialName": "SpecialIllust334",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/334.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_334",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/334.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 350,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 1207,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000350,
+      "main": [
+        {
+          "officialName": "SpecialIllust350",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/350.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_350",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/350.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 351,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 1207,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000351,
+      "main": [
+        {
+          "officialName": "SpecialIllust351",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/351.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_351",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/351.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 352,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 68001,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000346,
+      "main": [
+        {
+          "officialName": "SpecialIllust346",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/movie/main/346.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_346",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/movie/thumbnail/346.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 353,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 68001,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000352,
+      "main": [
+        {
+          "officialName": "SpecialIllust352",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/353.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_352",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/353.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 376,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67203,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000376,
+      "main": [
+        {
+          "officialName": "SpecialIllust376",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/376.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_376",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/376.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 377,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67203,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000377,
+      "main": [
+        {
+          "officialName": "SpecialIllust377",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/377.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_377",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/377.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 378,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 3502,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000378,
+      "main": [
+        {
+          "officialName": "SpecialIllust378",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/378.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_378",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/378.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 379,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 3502,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000379,
+      "main": [
+        {
+          "officialName": "SpecialIllust379",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/379.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_379",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/379.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 380,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67502,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000380,
+      "main": [
+        {
+          "officialName": "SpecialIllust380",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/380.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_380",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/380.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 381,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67502,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000381,
+      "main": [
+        {
+          "officialName": "SpecialIllust381",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/381.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_381",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/381.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 382,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 3604,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000382,
+      "main": [
+        {
+          "officialName": "SpecialIllust382",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/382.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_382",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/382.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 383,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 3604,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000383,
+      "main": [
+        {
+          "officialName": "SpecialIllust383",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/383.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_383",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/383.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 384,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67804,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000384,
+      "main": [
+        {
+          "officialName": "SpecialIllust384",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/384.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_384",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/384.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 385,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 67804,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000385,
+      "main": [
+        {
+          "officialName": "SpecialIllust385",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/385.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_385",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/385.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 400,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 68002,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000400,
+      "main": [
+        {
+          "officialName": "SpecialIllust400",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/400.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_400",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/400.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 401,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 68002,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000401,
+      "main": [
+        {
+          "officialName": "SpecialIllust401",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/401.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_401",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/401.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 402,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4202,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000402,
+      "main": [
+        {
+          "officialName": "SpecialIllust402",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/402.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_402",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/402.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 403,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 4202,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000403,
+      "main": [
+        {
+          "officialName": "SpecialIllust403",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/main/403.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_403",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/illustrations/thumbnail/403.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 414,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 60707,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000414,
+      "main": [
+        {
+          "officialName": "SpecialIllust414",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/illustrations/main/414.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "d4f7280f7d18a7bfdea22028e3b6c967d27394d03e6377bc646990c7622fe514"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_414",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/illustrations/thumbnail/414.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "a74085544df0349b78e5165f62d1a401de9cdfcb6c12715f67e1871c53f355da"
+        }
+      ]
+    },
+    {
+      "id": 415,
+      "type": 5,
+      "category": "Friendship",
+      "categoryZh": "好感度展示",
+      "costumeId": 60707,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000415,
+      "main": [
+        {
+          "officialName": "SpecialIllust415",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/illustrations/main/415.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "77975927acbc5dc8a4ae182ea4461898a83e387c99d95005ed943e348186f7a1"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_415",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/illustrations/thumbnail/415.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "76f0c8dae581c332b872abfb8b48171a69e5762cdaa4708741e53e48bebfae17"
+        }
+      ]
+    }
+  ]
+}

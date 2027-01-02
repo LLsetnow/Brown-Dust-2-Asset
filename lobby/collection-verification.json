@@ -1,0 +1,68 @@
+{
+  "gameVersion": "2.42.10",
+  "summary": {
+    "1": {
+      "category": "动画",
+      "total": 227,
+      "primaryImageAll": 210,
+      "primaryVisualAll": 211,
+      "unresolvedMainRows": 16,
+      "thumbnailAll": 227,
+      "interactionAvailable": 0
+    },
+    "2": {
+      "category": "特殊插画",
+      "total": 97,
+      "primaryImageAll": 66,
+      "primaryVisualAll": 66,
+      "unresolvedMainRows": 31,
+      "thumbnailAll": 97,
+      "interactionAvailable": 31,
+      "nativePrefabDependencyMapped": 31
+    },
+    "3": {
+      "category": "壁纸",
+      "total": 139,
+      "primaryImageAll": 139,
+      "primaryVisualAll": 139,
+      "unresolvedMainRows": 0,
+      "thumbnailAll": 139,
+      "interactionAvailable": 0
+    },
+    "4": {
+      "category": "背景",
+      "total": 107,
+      "primaryImageAll": 107,
+      "primaryVisualAll": 107,
+      "unresolvedMainRows": 0,
+      "thumbnailAll": 107,
+      "interactionAvailable": 0
+    },
+    "5": {
+      "category": "好感度展示",
+      "total": 68,
+      "primaryImageAll": 66,
+      "primaryVisualAll": 66,
+      "unresolvedMainRows": 2,
+      "thumbnailAll": 68,
+      "interactionAvailable": 0
+    }
+  },
+  "allRows": 638,
+  "thumbnailRowsComplete": 638,
+  "supplementalImages": 42,
+  "wallpaperLogicalImages": 466,
+  "wallpaperUniquePhysicalImages": 280,
+  "legacyUIFilesMigrated": 1197,
+  "localeDuplicateCopiesArchived": 186,
+  "updatedExplicitJsonReferences": [
+    "glulink/profiles/1/catalog.json",
+    "glulink/profiles/1/route.json"
+  ],
+  "sharedAtlasesAndSpinePreserved": true,
+  "historicalManifestsPreserved": [
+    "docs/asset-refresh-2026-11-22.json",
+    "docs/asset-refresh-2026-12-03.json"
+  ],
+  "unmappedLegacyWallpaperFiles": 6
+}

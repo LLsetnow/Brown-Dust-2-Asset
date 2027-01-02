@@ -1,0 +1,47 @@
+{
+  "gameVersion": "2.42.10",
+  "rows": [
+    {
+      "originalPath": "ui/bg/bg_home_wallpaper/bg_home_wallpaper_58.png",
+      "path": "lobby/wallpapers/unmapped/main/bg_home_wallpaper_58.png",
+      "officialId": null,
+      "status": "not_referenced_by_current_LobbySettingItemTable",
+      "sha256": "035d66ec659f368aa86d35069df49c676afe43ebec64e630639684dba4278090"
+    },
+    {
+      "originalPath": "ui/bg/bg_home_wallpaper/bg_home_wallpaper_76.png",
+      "path": "lobby/wallpapers/unmapped/main/bg_home_wallpaper_76.png",
+      "officialId": null,
+      "status": "not_referenced_by_current_LobbySettingItemTable",
+      "sha256": "2ea4bdd5a465d300353a30711a207613025ef50e6c4b8a1b64ce14cdd037cdfa"
+    },
+    {
+      "originalPath": "ui/icon/icon_bg/home/256/wallpaper/icon_bg_home_wallpaper_256_38.png",
+      "path": "lobby/wallpapers/unmapped/thumbnail/icon_bg_home_wallpaper_256_38.png",
+      "officialId": null,
+      "status": "not_referenced_by_current_LobbySettingItemTable",
+      "sha256": "3074e987a726f34b31f7cd154800c0fbccff635c8d29f896672c1904c1a2b30a"
+    },
+    {
+      "originalPath": "ui/icon/icon_bg/home/256/wallpaper/icon_bg_home_wallpaper_256_45.png",
+      "path": "lobby/wallpapers/unmapped/thumbnail/icon_bg_home_wallpaper_256_45.png",
+      "officialId": null,
+      "status": "not_referenced_by_current_LobbySettingItemTable",
+      "sha256": "d110a197bd9137af6f37801b54083e599ae16bda13c04d0e47bb58a3f1587cae"
+    },
+    {
+      "originalPath": "ui/icon/icon_bg/home/256/wallpaper/icon_bg_home_wallpaper_256_58.png",
+      "path": "lobby/wallpapers/unmapped/thumbnail/icon_bg_home_wallpaper_256_58.png",
+      "officialId": null,
+      "status": "not_referenced_by_current_LobbySettingItemTable",
+      "sha256": "573c883cc5f2f747658e2d920738eba38fadf32ec008f814b013071b66ce873d"
+    },
+    {
+      "originalPath": "ui/icon/icon_bg/home/256/wallpaper/icon_bg_home_wallpaper_256_76.png",
+      "path": "lobby/wallpapers/unmapped/thumbnail/icon_bg_home_wallpaper_256_76.png",
+      "officialId": null,
+      "status": "not_referenced_by_current_LobbySettingItemTable",
+      "sha256": "9a931e74dc44dff6dede4ad2f0a677cfe61fe38c9d5ed3b70363df1f53667760"
+    }
+  ]
+}

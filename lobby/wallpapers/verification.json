@@ -1,0 +1,15 @@
+{
+  "gameVersion": "2.42.10",
+  "catalogHash": "50c8fa0f06e242e746c9b8028d201546",
+  "rows": 139,
+  "main": 139,
+  "thumbnails": 139,
+  "localizedVariants": 188,
+  "totalFiles": 466,
+  "totalBytes": 746604751,
+  "verifiedSourceBundles": 86,
+  "sha256Verified": 466,
+  "pixelHashVerified": 466,
+  "mainAreaNotLargerThanThumb": [],
+  "errors": 0
+}

@@ -1,0 +1,3343 @@
+{
+  "gameVersion": "2.42.10",
+  "category": "Background",
+  "categoryZh": "背景",
+  "type": 4,
+  "pathBase": "asset repository root",
+  "summary": {
+    "category": "背景",
+    "total": 107,
+    "primaryImageAll": 107,
+    "primaryVisualAll": 107,
+    "unresolvedMainRows": 0,
+    "thumbnailAll": 107,
+    "interactionAvailable": 0
+  },
+  "rows": [
+    {
+      "id": 2000,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200001,
+      "main": [
+        {
+          "officialName": "bg_homedefault_1",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2000.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_1",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2000.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2001,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200002,
+      "main": [
+        {
+          "officialName": "novel_background_1",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2001.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2001-alt1.png",
+            "lobby/backgrounds/main/2001-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_2",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2001.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2002,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200003,
+      "main": [
+        {
+          "officialName": "novel_background_2",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2002.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2002-alt1.png",
+            "lobby/backgrounds/main/2002-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_3",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2002.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2003,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200004,
+      "main": [
+        {
+          "officialName": "novel_background_3",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2003.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2003-alt1.png",
+            "lobby/backgrounds/main/2003-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_4",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2003.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2004,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200005,
+      "main": [
+        {
+          "officialName": "novel_background_7",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2004.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2004-alt1.png",
+            "lobby/backgrounds/main/2004-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_5",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2004.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2005,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200006,
+      "main": [
+        {
+          "officialName": "novel_background_8",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2005.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2005-alt1.png",
+            "lobby/backgrounds/main/2005-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_6",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2005.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2006,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200007,
+      "main": [
+        {
+          "officialName": "novel_background_9",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2006.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2006-alt1.png",
+            "lobby/backgrounds/main/2006-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_7",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2006.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2007,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200008,
+      "main": [
+        {
+          "officialName": "novel_background_10",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2007.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2007-alt1.png",
+            "lobby/backgrounds/main/2007-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_8",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2007.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2008,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200009,
+      "main": [
+        {
+          "officialName": "novel_background_11",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2008.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2008-alt1.png",
+            "lobby/backgrounds/main/2008-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_9",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2008.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2009,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200010,
+      "main": [
+        {
+          "officialName": "novel_background_12",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2009.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2009-alt1.png",
+            "lobby/backgrounds/main/2009-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_10",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2009.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2010,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200011,
+      "main": [
+        {
+          "officialName": "novel_background_13",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2010.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2010-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_11",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2010.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2011,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200012,
+      "main": [
+        {
+          "officialName": "novel_background_14",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2011.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2011-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_12",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2011.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2012,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200013,
+      "main": [
+        {
+          "officialName": "novel_background_15",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2012.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2012-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_13",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2012.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2013,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200014,
+      "main": [
+        {
+          "officialName": "novel_background_16",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2013.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2013-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_14",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2013.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2014,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200015,
+      "main": [
+        {
+          "officialName": "novel_background_19",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2014.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2014-alt1.png",
+            "lobby/backgrounds/main/2014-alt2.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_15",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2014.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2015,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200016,
+      "main": [
+        {
+          "officialName": "novel_background_20",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2015.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2015-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_16",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2015.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2016,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200017,
+      "main": [
+        {
+          "officialName": "novel_background_21",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2016.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2016-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_17",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2016.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2017,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200019,
+      "main": [
+        {
+          "officialName": "novel_background_22",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2017.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2017-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_19",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2017.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2018,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200020,
+      "main": [
+        {
+          "officialName": "novel_background_28",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2018.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2018-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_20",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2018.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2019,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200021,
+      "main": [
+        {
+          "officialName": "novel_background_29",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2019.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2019-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_21",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2019.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2020,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200022,
+      "main": [
+        {
+          "officialName": "novel_background_30",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2020.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2020-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_22",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2020.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2021,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200023,
+      "main": [
+        {
+          "officialName": "novel_background_34",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2021.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2021-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_23",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2021.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2022,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200024,
+      "main": [
+        {
+          "officialName": "novel_background_36",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2022.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2022-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_24",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2022.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2023,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200025,
+      "main": [
+        {
+          "officialName": "novel_background_37",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2023.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2023-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_25",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2023.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2024,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200026,
+      "main": [
+        {
+          "officialName": "novel_background_38",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2024.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2024-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_26",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2024.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2025,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200027,
+      "main": [
+        {
+          "officialName": "novel_background_39",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2025.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2025-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_27",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2025.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2026,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200028,
+      "main": [
+        {
+          "officialName": "novel_background_40",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2026.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2026-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_28",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2026.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2027,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200029,
+      "main": [
+        {
+          "officialName": "novel_background_41",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2027.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2027-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_29",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2027.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2028,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200030,
+      "main": [
+        {
+          "officialName": "novel_background_42",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2028.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2028-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_30",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2028.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2029,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200031,
+      "main": [
+        {
+          "officialName": "novel_background_43",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2029.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2029-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_31",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2029.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2030,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200032,
+      "main": [
+        {
+          "officialName": "novel_background_45",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2030.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2030-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_32",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2030.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2031,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200033,
+      "main": [
+        {
+          "officialName": "novel_background_46",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2031.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2031-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_33",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2031.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2032,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200034,
+      "main": [
+        {
+          "officialName": "novel_background_47",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2032.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2032-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_34",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2032.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2033,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200035,
+      "main": [
+        {
+          "officialName": "novel_background_49",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2033.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2033-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_35",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2033.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2034,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200036,
+      "main": [
+        {
+          "officialName": "novel_background_50",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2034.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2034-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_36",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2034.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2035,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200040,
+      "main": [
+        {
+          "officialName": "novel_background_56",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2035.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2035-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_40",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2035.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2036,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200041,
+      "main": [
+        {
+          "officialName": "novel_background_57",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2036.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2036-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_41",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2036.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2037,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200042,
+      "main": [
+        {
+          "officialName": "novel_background_58",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2037.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2037-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_42",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2037.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2038,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200043,
+      "main": [
+        {
+          "officialName": "novel_background_59",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2038.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2038-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_43",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2038.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2040,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200045,
+      "main": [
+        {
+          "officialName": "novel_background_64",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2040.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2040-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_45",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2040.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2041,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200046,
+      "main": [
+        {
+          "officialName": "novel_background_66",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2041.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2041-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_46",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2041.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2042,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200047,
+      "main": [
+        {
+          "officialName": "novel_background_67",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2042.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2042-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_47",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2042.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2043,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200048,
+      "main": [
+        {
+          "officialName": "novel_background_68",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2043.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2043-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_48",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2043.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2044,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200049,
+      "main": [
+        {
+          "officialName": "novel_background_71",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2044.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2044-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_49",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2044.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2045,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200050,
+      "main": [
+        {
+          "officialName": "novel_background_72",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2045.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2045-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_50",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2045.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2046,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200051,
+      "main": [
+        {
+          "officialName": "novel_background_73",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2046.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2046-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_51",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2046.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2047,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200052,
+      "main": [
+        {
+          "officialName": "novel_background_74",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2047.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2047-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_52",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2047.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2049,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200054,
+      "main": [
+        {
+          "officialName": "novel_background_76",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2049.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2049-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_54",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2049.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2050,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200055,
+      "main": [
+        {
+          "officialName": "novel_background_77",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2050.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2050-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_55",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2050.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2051,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200056,
+      "main": [
+        {
+          "officialName": "novel_background_78",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2051.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2051-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_56",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2051.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2052,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200057,
+      "main": [
+        {
+          "officialName": "novel_background_80",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2052.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2052-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_57",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2052.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2053,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200058,
+      "main": [
+        {
+          "officialName": "novel_background_81",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2053.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2053-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_58",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2053.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2054,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200059,
+      "main": [
+        {
+          "officialName": "novel_background_82",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2054.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2054-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_59",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2054.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2055,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200060,
+      "main": [
+        {
+          "officialName": "novel_background_88",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2055.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2055-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_60",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2055.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2056,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200061,
+      "main": [
+        {
+          "officialName": "novel_background_89",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2056.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2056-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_61",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2056.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2057,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200062,
+      "main": [
+        {
+          "officialName": "novel_background_90",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2057.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2057-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_62",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2057.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2058,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200063,
+      "main": [
+        {
+          "officialName": "novel_background_92",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2058.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2058-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_63",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2058.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2059,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200064,
+      "main": [
+        {
+          "officialName": "novel_background_93",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2059.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2059-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_64",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2059.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2060,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200065,
+      "main": [
+        {
+          "officialName": "novel_background_94",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2060.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2060-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_65",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2060.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2061,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200066,
+      "main": [
+        {
+          "officialName": "novel_background_96",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2061.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2061-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_66",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2061.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2062,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200067,
+      "main": [
+        {
+          "officialName": "novel_background_97",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2062.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2062-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_67",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2062.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2063,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200068,
+      "main": [
+        {
+          "officialName": "novel_background_98",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2063.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2063-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_68",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2063.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2064,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200069,
+      "main": [
+        {
+          "officialName": "novel_background_114",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2064.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2064-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_69",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2064.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2065,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200070,
+      "main": [
+        {
+          "officialName": "novel_background_0",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2065.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2065-alt1.png"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_70",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2065.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2066,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200071,
+      "main": [
+        {
+          "officialName": "novel_background_35",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2066.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2066-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_71",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2066.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2067,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200072,
+      "main": [
+        {
+          "officialName": "novel_background_44",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2067.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2067-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_72",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2067.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2068,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200073,
+      "main": [
+        {
+          "officialName": "novel_background_51",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2068.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2068-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_73",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2068.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2069,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200074,
+      "main": [
+        {
+          "officialName": "novel_background_53",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2069.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2069-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_74",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2069.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2070,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200075,
+      "main": [
+        {
+          "officialName": "novel_background_54",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2070.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2070-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_75",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2070.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2071,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200076,
+      "main": [
+        {
+          "officialName": "novel_background_62",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2071.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2071-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_76",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2071.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2072,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200077,
+      "main": [
+        {
+          "officialName": "novel_background_63",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2072.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2072-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_77",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2072.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2073,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200078,
+      "main": [
+        {
+          "officialName": "novel_background_79",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2073.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2073-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_78",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2073.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2074,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200079,
+      "main": [
+        {
+          "officialName": "novel_background_84",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2074.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2074-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_79",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2074.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2075,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200080,
+      "main": [
+        {
+          "officialName": "novel_background_85",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2075.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2075-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_80",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2075.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2076,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200081,
+      "main": [
+        {
+          "officialName": "novel_background_86",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2076.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2076-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_81",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2076.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2077,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200082,
+      "main": [
+        {
+          "officialName": "novel_background_87",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2077.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2077-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_82",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2077.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2078,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200083,
+      "main": [
+        {
+          "officialName": "novel_background_101",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2078.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2078-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_83",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2078.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2079,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200084,
+      "main": [
+        {
+          "officialName": "novel_background_109",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2079.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2079-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_84",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2079.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2080,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200085,
+      "main": [
+        {
+          "officialName": "novel_background_110",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2080.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2080-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_85",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2080.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2081,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200086,
+      "main": [
+        {
+          "officialName": "novel_background_117",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2081.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2081-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_86",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2081.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2082,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200087,
+      "main": [
+        {
+          "officialName": "novel_background_119",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2082.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2082-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_87",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2082.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2083,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200088,
+      "main": [
+        {
+          "officialName": "novel_background_121",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2083.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2083-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_88",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2083.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2084,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200089,
+      "main": [
+        {
+          "officialName": "novel_background_124",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2084.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2084-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_89",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2084.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2085,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200090,
+      "main": [
+        {
+          "officialName": "novel_background_128",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2085.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2085-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_90",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2085.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2086,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200091,
+      "main": [
+        {
+          "officialName": "novel_background_130",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2086.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2086-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_91",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2086.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2087,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200092,
+      "main": [
+        {
+          "officialName": "novel_background_131",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2087.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2087-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_92",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2087.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2088,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200093,
+      "main": [
+        {
+          "officialName": "novel_background_132",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2088.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2088-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_93",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2088.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2089,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200094,
+      "main": [
+        {
+          "officialName": "novel_background_133",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2089.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2089-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_94",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2089.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2090,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200095,
+      "main": [
+        {
+          "officialName": "novel_background_135",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2090.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2090-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_95",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2090.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2091,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200096,
+      "main": [
+        {
+          "officialName": "novel_background_139",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2091.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2091-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_96",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2091.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2092,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200097,
+      "main": [
+        {
+          "officialName": "novel_background_148",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2092.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2092-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_97",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2092.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2093,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200098,
+      "main": [
+        {
+          "officialName": "novel_background_150",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2093.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2093-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_98",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2093.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2094,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200099,
+      "main": [
+        {
+          "officialName": "novel_background_151",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2094.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2094-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_99",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2094.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2095,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200100,
+      "main": [
+        {
+          "officialName": "novel_background_152",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2095.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2095-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_100",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2095.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2096,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200101,
+      "main": [
+        {
+          "officialName": "novel_background_153",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2096.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2096-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_101",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2096.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2097,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200102,
+      "main": [
+        {
+          "officialName": "novel_background_154",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2097.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2097-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_102",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2097.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2098,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200103,
+      "main": [
+        {
+          "officialName": "novel_background_159",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2098.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2098-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_103",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2098.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2099,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200104,
+      "main": [
+        {
+          "officialName": "novel_background_160",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2099.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2099-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_104",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2099.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2100,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200105,
+      "main": [
+        {
+          "officialName": "novel_background_161",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2100.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2100-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_105",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2100.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2101,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200106,
+      "main": [
+        {
+          "officialName": "novel_background_166",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2101.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2101-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_106",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2101.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2102,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200107,
+      "main": [
+        {
+          "officialName": "novel_background_167",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2102.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2102-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_107",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2102.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2103,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200108,
+      "main": [
+        {
+          "officialName": "novel_background_168",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2103.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2103-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_108",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2103.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2104,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200109,
+      "main": [
+        {
+          "officialName": "novel_background_169",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2104.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2104-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_109",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2104.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2105,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200110,
+      "main": [
+        {
+          "officialName": "novel_background_165",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2105.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2105-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_110",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2105.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2106,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200111,
+      "main": [
+        {
+          "officialName": "novel_background_168",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2103.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2103-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_111",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2106.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2108,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200113,
+      "main": [
+        {
+          "officialName": "novel_background_181",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2108.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2108-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_113",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2108.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 2109,
+      "type": 4,
+      "category": "Background",
+      "categoryZh": "背景",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6200114,
+      "main": [
+        {
+          "officialName": "novel_background_187",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/main/2109.png",
+          "alternatePaths": [
+            "lobby/backgrounds/main/2109-alt1.webp"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_background_256_114",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/backgrounds/thumbnail/2109.png",
+          "alternatePaths": []
+        }
+      ]
+    }
+  ]
+}

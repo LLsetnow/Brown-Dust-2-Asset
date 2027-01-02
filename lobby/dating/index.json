@@ -1,0 +1,4466 @@
+{
+  "gameVersion": "2.42.10",
+  "category": "Illust",
+  "categoryZh": "特殊插画",
+  "type": 2,
+  "pathBase": "asset repository root",
+  "summary": {
+    "category": "特殊插画",
+    "total": 97,
+    "primaryImageAll": 66,
+    "primaryVisualAll": 66,
+    "unresolvedMainRows": 31,
+    "thumbnailAll": 97,
+    "interactionAvailable": 31,
+    "nativePrefabDependencyMapped": 31
+  },
+  "rows": [
+    {
+      "id": 28,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000028,
+      "main": [
+        {
+          "officialName": "SpecialIllust28",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/28.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_28",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/28.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000030,
+      "main": [
+        {
+          "officialName": "SpecialIllust30",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/30.png",
+          "alternatePaths": []
+        },
+        {
+          "officialName": "SpecialIllust29",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/30-2.png",
+          "alternatePaths": []
+        },
+        {
+          "officialName": "SpecialIllust40",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/30-3.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_30",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/30.png",
+          "alternatePaths": []
+        },
+        {
+          "officialName": "thumb_specialIllust_29",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/30-2.png",
+          "alternatePaths": []
+        },
+        {
+          "officialName": "thumb_specialIllust_40",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/30-3.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000031,
+      "main": [
+        {
+          "officialName": "SpecialIllust31",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/31.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_31",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/31.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000032,
+      "main": [
+        {
+          "officialName": "SpecialIllust32",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating1",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust32.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_32",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/32.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating1",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating1.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.png",
+          "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/32.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust32.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating1",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.png",
+                "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 35,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1106,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000047,
+      "main": [
+        {
+          "officialName": "SpecialIllust54",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/35.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_54",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/35.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1106,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000048,
+      "main": [
+        {
+          "officialName": "SpecialIllust55",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating4",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust55.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_55",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/36.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating4",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating4.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating4/illust_dating4.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating4/illust_dating4.png",
+          "spine-4.2/illust/illust_dating/illust_dating4/illust_dating4.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/36.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust55.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating4",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating4/illust_dating4.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating4/illust_dating4.png",
+                "spine-4.2/illust/illust_dating/illust_dating4/illust_dating4.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 37,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1106,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000049,
+      "main": [
+        {
+          "officialName": "SpecialIllust56",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/37.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_56",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/37.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3402,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000037,
+      "main": [
+        {
+          "officialName": "SpecialIllust33",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/47.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_33",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/47.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3402,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000038,
+      "main": [
+        {
+          "officialName": "SpecialIllust34",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/48.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_34",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/48.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3402,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000039,
+      "main": [
+        {
+          "officialName": "SpecialIllust35",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/49.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_35",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/49.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3402,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000040,
+      "main": [
+        {
+          "officialName": "SpecialIllust37",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating2",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust37.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_37",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/50.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating2",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating2.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating2/illust_dating2.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating2/illust_dating2.png",
+          "spine-4.2/illust/illust_dating/illust_dating2/illust_dating2.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/50.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust37.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating2",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating2/illust_dating2.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating2/illust_dating2.png",
+                "spine-4.2/illust/illust_dating/illust_dating2/illust_dating2.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 51,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3203,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000041,
+      "main": [
+        {
+          "officialName": "SpecialIllust47",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/51.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_47",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/51.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3203,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000042,
+      "main": [
+        {
+          "officialName": "SpecialIllust48",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/52.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_48",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/52.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3203,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000043,
+      "main": [
+        {
+          "officialName": "SpecialIllust49",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating3",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust49.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_49",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/53.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating3",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating3.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating3/illust_dating3.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating3/illust_dating3.png",
+          "spine-4.2/illust/illust_dating/illust_dating3/illust_dating3.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/53.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust49.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating3",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating3/illust_dating3.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating3/illust_dating3.png",
+                "spine-4.2/illust/illust_dating/illust_dating3/illust_dating3.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 57,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 60802,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000057,
+      "main": [
+        {
+          "officialName": "SpecialIllust57",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/57.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_57",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/57.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 60802,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000058,
+      "main": [
+        {
+          "officialName": "SpecialIllust58",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/58.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_58",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/58.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 60802,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000059,
+      "main": [
+        {
+          "officialName": "SpecialIllust59",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating5",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust59.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_59",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/59.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating5",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating5.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating5/illust_dating5.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating5/illust_dating5.png",
+          "spine-4.2/illust/illust_dating/illust_dating5/illust_dating5.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/59.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust59.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating5",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating5/illust_dating5.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating5/illust_dating5.png",
+                "spine-4.2/illust/illust_dating/illust_dating5/illust_dating5.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 70,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67603,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000070,
+      "main": [
+        {
+          "officialName": "SpecialIllust70",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/70.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_70",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/70.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67603,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000071,
+      "main": [
+        {
+          "officialName": "SpecialIllust71",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/71.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_71",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/71.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67603,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000072,
+      "main": [
+        {
+          "officialName": "SpecialIllust72",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/72.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_72",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/72.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67603,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000073,
+      "main": [
+        {
+          "officialName": "SpecialIllust73",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating6",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust44.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust44.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust73.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_73",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/73.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating6",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating6.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating6/illust_dating6.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating6/illust_dating6.png",
+          "spine-4.2/illust/illust_dating/illust_dating6/illust_dating6.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/73.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust73.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating6",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating6/illust_dating6.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating6/illust_dating6.png",
+                "spine-4.2/illust/illust_dating/illust_dating6/illust_dating6.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 77,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 296,
+      "prestigeSkinId": 296,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000077,
+      "main": [
+        {
+          "officialName": "SpecialIllust77",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating7",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust26.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust26.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust77.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_77",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/77.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating7",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating7.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.png",
+          "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/77.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust77.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating7",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.png",
+                "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 91,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1006,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000091,
+      "main": [
+        {
+          "officialName": "SpecialIllust91",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/91.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_91",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/91.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1006,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000092,
+      "main": [
+        {
+          "officialName": "SpecialIllust92",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/92.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_92",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/92.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1006,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000093,
+      "main": [
+        {
+          "officialName": "SpecialIllust93",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/93.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_93",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/93.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1006,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000094,
+      "main": [
+        {
+          "officialName": "SpecialIllust94",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating8",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust94.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_94",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/94.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating8",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating8.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating8/illust_dating8.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating8/illust_dating8.png",
+          "spine-4.2/illust/illust_dating/illust_dating8/illust_dating8.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/94.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust94.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating8",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating8/illust_dating8.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating8/illust_dating8.png",
+                "spine-4.2/illust/illust_dating/illust_dating8/illust_dating8.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 99,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1197,
+      "prestigeSkinId": 1197,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000099,
+      "main": [
+        {
+          "officialName": "SpecialIllust99",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating9",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust26.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust26.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust99.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_99",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/99.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating9",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating9.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.png",
+          "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/99.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust99.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating9",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.png",
+                "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 104,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 66403,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000104,
+      "main": [
+        {
+          "officialName": "SpecialIllust104",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/104.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_104",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/104.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 66403,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000105,
+      "main": [
+        {
+          "officialName": "SpecialIllust105",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating10",
+            "common-specialillust_1-group3_assets_all_a8ce490775c8392f90aa184f98bea836",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust33.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust33.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/vp_specialillust107.asset",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_105",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/105.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating10",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating10.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating10/illust_dating10.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating10/illust_dating10.png",
+          "spine-4.2/illust/illust_dating/illust_dating10/illust_dating10.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/105.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust105.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating10",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating10/illust_dating10.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating10/illust_dating10.png",
+                "spine-4.2/illust/illust_dating/illust_dating10/illust_dating10.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 106,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 66403,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000106,
+      "main": [
+        {
+          "officialName": "SpecialIllust106",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/106.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_106",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/106.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 706,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000112,
+      "main": [
+        {
+          "officialName": "SpecialIllust112",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/112.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_112",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/112.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 706,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000113,
+      "main": [
+        {
+          "officialName": "SpecialIllust113",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/113.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_113",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/113.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 706,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000114,
+      "main": [
+        {
+          "officialName": "SpecialIllust114",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating11",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust114.prefab",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust54.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust54.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust58.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust58.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/vp_specialillust114.asset",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_114",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/114.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating11",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating11.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating11/illust_dating11.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating11/illust_dating11.png",
+          "spine-4.2/illust/illust_dating/illust_dating11/illust_dating11.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/114.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust114.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating11",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating11/illust_dating11.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating11/illust_dating11.png",
+                "spine-4.2/illust/illust_dating/illust_dating11/illust_dating11.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 121,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 61492,
+      "prestigeSkinId": 61492,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000121,
+      "main": [
+        {
+          "officialName": "SpecialIllust121",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating12",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust121.prefab",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust31.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust31.controller",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_121",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/121.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating12",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating12.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.png",
+          "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/121.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust121.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating12",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.png",
+                "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 124,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000124,
+      "main": [
+        {
+          "officialName": "SpecialIllust124",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/124.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_124",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/124.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 4102,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000125,
+      "main": [
+        {
+          "officialName": "SpecialIllust125",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/125.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_125",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/125.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 4102,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000126,
+      "main": [
+        {
+          "officialName": "SpecialIllust126",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/126.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_126",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/126.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 4102,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000127,
+      "main": [
+        {
+          "officialName": "SpecialIllust127",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-imgpiece-cinemagui_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating13",
+            "common-ui-atlas_assets_ui/atlas/avatargui.spriteatlasv2",
+            "common-ui-atlas_assets_ui/atlas/battlegui1.spriteatlasv2",
+            "common-ui-atlas_assets_ui/atlas/cinemagui.spriteatlasv2",
+            "common-ui-atlas_assets_ui/atlas/circlegui.spriteatlasv2",
+            "common-ui-atlas_assets_ui/atlas/fxgui.spriteatlasv2",
+            "common-ui-atlas_assets_ui/atlas/gachagui.spriteatlasv2",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-atlas_assets_ui/atlas/intgui1.spriteatlasv2",
+            "common-ui-meterial_assets_all",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust127.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust127.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust127.prefab",
+            "common-ui-shader_assets_all",
+            "common-ui-texture_assets_ui/texture/avatargui",
+            "common-ui-texture_assets_ui/texture/battlegui1",
+            "common-ui-texture_assets_ui/texture/cinemagui",
+            "common-ui-texture_assets_ui/texture/circlegui",
+            "common-ui-texture_assets_ui/texture/fxgui",
+            "common-ui-texture_assets_ui/texture/gachagui",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "common-ui-texture_assets_ui/texture/idcardgui",
+            "common-ui-texture_assets_ui/texture/intgui1",
+            "common-ui-texture_assets_ui/texture/particle",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_127",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/127.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating13",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating13.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating13/illust_dating13.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating13/illust_dating13.png",
+          "spine-4.2/illust/illust_dating/illust_dating13/illust_dating13.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/127.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust127.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating13",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating13/illust_dating13.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating13/illust_dating13.png",
+                "spine-4.2/illust/illust_dating/illust_dating13/illust_dating13.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 128,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3402,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000128,
+      "main": [
+        {
+          "officialName": "SpecialIllust128",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/128.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_128",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/128.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3203,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000129,
+      "main": [
+        {
+          "officialName": "SpecialIllust129",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/129.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_129",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/129.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3892,
+      "prestigeSkinId": 3892,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000135,
+      "main": [
+        {
+          "officialName": "SpecialIllust135",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/135.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_135",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/135.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating14",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating14.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating14/illust_dating14.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating14/illust_dating14.png",
+          "spine-4.2/illust/illust_dating/illust_dating14/illust_dating14.skel"
+        ]
+      }
+    },
+    {
+      "id": 136,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67004,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000136,
+      "main": [
+        {
+          "officialName": "SpecialIllust136",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/136.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_136",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/136.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 137,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67004,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000137,
+      "main": [
+        {
+          "officialName": "SpecialIllust137",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/137.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_137",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/137.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 138,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67004,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000138,
+      "main": [
+        {
+          "officialName": "SpecialIllust138",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating15",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust138.prefab",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust54.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust54.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/vp_specialillust138.asset",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_138",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/138.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating15",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating15.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating15/illust_dating15.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating15/illust_dating15.png",
+          "spine-4.2/illust/illust_dating/illust_dating15/illust_dating15.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/138.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust138.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating15",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating15/illust_dating15.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating15/illust_dating15.png",
+                "spine-4.2/illust/illust_dating/illust_dating15/illust_dating15.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 149,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1106,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000149,
+      "main": [
+        {
+          "officialName": "SpecialIllust149",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/149.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_149",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/149.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 151,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3604,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000151,
+      "main": [
+        {
+          "officialName": "SpecialIllust151",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/151.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_151",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/151.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 152,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3604,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000152,
+      "main": [
+        {
+          "officialName": "SpecialIllust152",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/152.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_152",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/152.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 153,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3604,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000153,
+      "main": [
+        {
+          "officialName": "SpecialIllust153",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating16",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust153.prefab",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/vp_specialillust153.asset",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_153",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/153.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating16",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating16.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating16/illust_dating16.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating16/illust_dating16.png",
+          "spine-4.2/illust/illust_dating/illust_dating16/illust_dating16.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/153.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust153.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating16",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating16/illust_dating16.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating16/illust_dating16.png",
+                "spine-4.2/illust/illust_dating/illust_dating16/illust_dating16.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 160,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 60802,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000160,
+      "main": [
+        {
+          "officialName": "SpecialIllust160",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/160.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_160",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/160.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 161,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 61492,
+      "prestigeSkinId": 61492,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000161,
+      "main": [
+        {
+          "officialName": "SpecialIllust161",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-char-datingillust-vp_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating12",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust161.prefab",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust31.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust31.controller",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_161",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/161.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating12",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating12.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.png",
+          "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/161.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust161.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating12",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.png",
+                "spine-4.2/illust/illust_dating/illust_dating12/illust_dating12.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 182,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 4202,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000182,
+      "main": [
+        {
+          "officialName": "SpecialIllust182",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/182.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_182",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/182.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 4202,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000183,
+      "main": [
+        {
+          "officialName": "SpecialIllust183",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/183.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_183",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/183.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 4202,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000184,
+      "main": [
+        {
+          "officialName": "SpecialIllust184",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating17",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust184.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_184",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/184.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating17",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating17.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating17/illust_dating17.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating17/illust_dating17.png",
+          "spine-4.2/illust/illust_dating/illust_dating17/illust_dating17.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/184.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust184.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating17",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating17/illust_dating17.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating17/illust_dating17.png",
+                "spine-4.2/illust/illust_dating/illust_dating17/illust_dating17.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 206,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67603,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000197,
+      "main": [
+        {
+          "officialName": "SpecialIllust206",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/206.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_206",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/206.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 396,
+      "prestigeSkinId": 396,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000207,
+      "main": [
+        {
+          "officialName": "SpecialIllust207",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating18",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust207.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_207",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/207.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating18",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating18.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.png",
+          "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/207.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust207.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating18",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.png",
+                "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 208,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 396,
+      "prestigeSkinId": 396,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000208,
+      "main": [
+        {
+          "officialName": "SpecialIllust208",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating18",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust208.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_208",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/208.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating18",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating18.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.png",
+          "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/208.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust208.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating18",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.png",
+                "spine-4.2/illust/illust_dating/illust_dating18/illust_dating18.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 217,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1197,
+      "prestigeSkinId": 1197,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000217,
+      "main": [
+        {
+          "officialName": "SpecialIllust217",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating9",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust217.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_217",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/217.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating9",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating9.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.png",
+          "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/217.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust217.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating9",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.png",
+                "spine-4.2/illust/illust_dating/illust_dating9/illust_dating9.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 218,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 296,
+      "prestigeSkinId": 296,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000218,
+      "main": [
+        {
+          "officialName": "SpecialIllust218",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating7",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust218.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_218",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/218.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating7",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating7.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.png",
+          "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/218.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust218.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating7",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.png",
+                "spine-4.2/illust/illust_dating/illust_dating7/illust_dating7.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 223,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67104,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000223,
+      "main": [
+        {
+          "officialName": "SpecialIllust223",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/223.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_223",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/223.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67104,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000224,
+      "main": [
+        {
+          "officialName": "SpecialIllust224",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/224.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_224",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/224.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67104,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000225,
+      "main": [
+        {
+          "officialName": "SpecialIllust225",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating19",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust225.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_225",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/225.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating19",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating19.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating19/illust_dating19.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating19/illust_dating19.png",
+          "spine-4.2/illust/illust_dating/illust_dating19/illust_dating19.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/225.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust225.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating19",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating19/illust_dating19.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating19/illust_dating19.png",
+                "spine-4.2/illust/illust_dating/illust_dating19/illust_dating19.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 259,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 61302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000259,
+      "main": [
+        {
+          "officialName": "SpecialIllust259",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/259.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_259",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/259.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 260,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 61302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000260,
+      "main": [
+        {
+          "officialName": "SpecialIllust260",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/260.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_260",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/260.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 261,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 61302,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000261,
+      "main": [
+        {
+          "officialName": "SpecialIllust261",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating20",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust261.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_261",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/261.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating20",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating20.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating20/illust_dating20.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating20/illust_dating20.png",
+          "spine-4.2/illust/illust_dating/illust_dating20/illust_dating20.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/261.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust261.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating20",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating20/illust_dating20.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating20/illust_dating20.png",
+                "spine-4.2/illust/illust_dating/illust_dating20/illust_dating20.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 274,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 65193,
+      "prestigeSkinId": 65193,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000274,
+      "main": [
+        {
+          "officialName": "SpecialIllust274",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating21",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust274.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_274",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/274.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating21",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating21.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.png",
+          "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/274.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust274.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating21",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.png",
+                "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 275,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 65193,
+      "prestigeSkinId": 65193,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000275,
+      "main": [
+        {
+          "officialName": "SpecialIllust275",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-char-datingillust-vp_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating21",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust275.prefab",
+            "shared-game-etc_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_275",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/275.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating21",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating21.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.png",
+          "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/275.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust275.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating21",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.png",
+                "spine-4.2/illust/illust_dating/illust_dating21/illust_dating21.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 285,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 1006,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000285,
+      "main": [
+        {
+          "officialName": "SpecialIllust285",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/285.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_285",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/285.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 326,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67902,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000326,
+      "main": [
+        {
+          "officialName": "SpecialIllust326",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating22_1",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust326.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_326",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/326.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating22",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating22.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.png",
+          "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.skel",
+          "spine-4.2/illust/illust_dating/illust_dating22_2/illust_dating22_2.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating22_2/illust_dating22_2.png",
+          "spine-4.2/illust/illust_dating/illust_dating22_2/illust_dating22_2.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/326.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust326.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating22_1",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.png",
+                "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 337,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67902,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000337,
+      "main": [
+        {
+          "officialName": "SpecialIllust337",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/337.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_337",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/337.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 338,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67902,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000338,
+      "main": [
+        {
+          "officialName": "SpecialIllust338",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/338.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_338",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/338.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 339,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67902,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000339,
+      "main": [
+        {
+          "officialName": "SpecialIllust339",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating22_1",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust31.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust31.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust339.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_339",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/339.png",
+          "alternatePaths": []
+        }
+      ],
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/339.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust339.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating22_1",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.png",
+                "spine-4.2/illust/illust_dating/illust_dating22_1/illust_dating22_1.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 349,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 66403,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000349,
+      "main": [
+        {
+          "officialName": "SpecialIllust349",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/349.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_349",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/349.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 357,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000357,
+      "main": [
+        {
+          "officialName": "SpecialIllust357",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/357.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_357",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/357.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "fd4f45b17e1646427f723fb02c8efb0a32fff2392bdae40bc2e1a013fd63e052"
+        }
+      ]
+    },
+    {
+      "id": 358,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000358,
+      "main": [
+        {
+          "officialName": "SpecialIllust358",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/358.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_358",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/358.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2eb5a777feb48da79f4cb9ec67c8d27a3ff882a9025640bb28a824a4382ceff7"
+        }
+      ]
+    },
+    {
+      "id": 359,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000359,
+      "main": [
+        {
+          "officialName": "SpecialIllust359",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/359.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_359",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/359.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "ab11f9b449440588599c04283ca66b6ebb591b5f53c97768dd1260857799c524"
+        }
+      ]
+    },
+    {
+      "id": 360,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000360,
+      "main": [
+        {
+          "officialName": "SpecialIllust360",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/360.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_360",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/360.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "1acbd2bb483912d3b0ade6688c6e9b31ddbb2e2abe177c7440e5efd31eda5446"
+        }
+      ]
+    },
+    {
+      "id": 361,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000361,
+      "main": [
+        {
+          "officialName": "SpecialIllust361",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/361.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_361",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/361.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "c1b7880e15ab46e2373f412404b531e923bb1520fef5c41faca0503fd83faa61"
+        }
+      ]
+    },
+    {
+      "id": 362,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000362,
+      "main": [
+        {
+          "officialName": "SpecialIllust362",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/362.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_362",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/362.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "c8512eacf487a468ad24ae395ee3f8431c3c034166a15d42ddeddbd9f33605ae"
+        }
+      ]
+    },
+    {
+      "id": 363,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000363,
+      "main": [
+        {
+          "officialName": "SpecialIllust363",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/363.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_363",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/363.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "50b40316177935c28d4f2af2ade2970787d20c9d3bf7516bf5fd0905c63b3581"
+        }
+      ]
+    },
+    {
+      "id": 364,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000364,
+      "main": [
+        {
+          "officialName": "SpecialIllust364",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/364.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_364",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/364.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "63723a0362325a3a11b553c90900f0e701d8c0e661578ba013bf86b6c9f8dee9"
+        }
+      ]
+    },
+    {
+      "id": 365,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000365,
+      "main": [
+        {
+          "officialName": "SpecialIllust365",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/365.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_365",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/365.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "e3664911bf88d2ce7992f03b1eaae14b48d37ee4fe5de9a6526b9dd88499ff4c"
+        }
+      ]
+    },
+    {
+      "id": 366,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000366,
+      "main": [
+        {
+          "officialName": "SpecialIllust366",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/366.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_366",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/366.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "d33d5c3337a062ab41831113c37060a7ec7abb0f350ad0c6f001754757956c90"
+        }
+      ]
+    },
+    {
+      "id": 367,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000367,
+      "main": [
+        {
+          "officialName": "SpecialIllust367",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/367.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_367",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/367.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f915f914ea5985066e73dc0a657c3de97be9f1d08886af627f3ca1a64d0b7d65"
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000368,
+      "main": [
+        {
+          "officialName": "SpecialIllust368",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/368.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_368",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/368.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "7c50869a62dabeb6cef1ad25ee5a0e5548016c152429a216ee9196c236f561e3"
+        }
+      ]
+    },
+    {
+      "id": 369,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000369,
+      "main": [
+        {
+          "officialName": "SpecialIllust369",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/369.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_369",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/369.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "ce043bc605f7ecc9be3e5b41c175d1a61f75bcde861ecc74e1cc07dc3f90fc7e"
+        }
+      ]
+    },
+    {
+      "id": 370,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000370,
+      "main": [
+        {
+          "officialName": "SpecialIllust370",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/370.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_370",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/370.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "13435b0eacbc5d5634f787ed78cbf49ad49b24a86ea58809ec73d7669838ea2d"
+        }
+      ]
+    },
+    {
+      "id": 371,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000371,
+      "main": [
+        {
+          "officialName": "SpecialIllust371",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/371.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_371",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/371.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "7a3757d753a7efccc0766e878c1d7685deb6471ae14f6dddfc051341b07455b8"
+        }
+      ]
+    },
+    {
+      "id": 372,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000372,
+      "main": [
+        {
+          "officialName": "SpecialIllust372",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/372.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_372",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/372.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "1256da8e61e57ea76bf1557aeeac487b7795597aa8acc2d2861e0d690968f3a8"
+        }
+      ]
+    },
+    {
+      "id": 373,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000373,
+      "main": [
+        {
+          "officialName": "SpecialIllust373",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/373.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_373",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/373.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "fb91b6dca01af949d2756babe77dc23647fcc6bebff80247c455c72a5caafc10"
+        }
+      ]
+    },
+    {
+      "id": 374,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000374,
+      "main": [
+        {
+          "officialName": "SpecialIllust374",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/374.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_374",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/374.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "e1182e02a8057a35ab33bceff86918122ea051813520ffc99e7d80d072c8a43b"
+        }
+      ]
+    },
+    {
+      "id": 375,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000375,
+      "main": [
+        {
+          "officialName": "SpecialIllust375",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/375.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_375",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/375.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "a6b28af277de25131814c6ec965ac3746b1dd7dc73eda1c44dae9f50c4a76a71"
+        }
+      ]
+    },
+    {
+      "id": 394,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 61103,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000394,
+      "main": [
+        {
+          "officialName": "SpecialIllust394",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/394.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_394",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/394.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 395,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 61103,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000395,
+      "main": [
+        {
+          "officialName": "SpecialIllust395",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/main/395.png",
+          "alternatePaths": []
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_395",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/395.png",
+          "alternatePaths": []
+        }
+      ]
+    },
+    {
+      "id": 396,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 61103,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000396,
+      "main": [
+        {
+          "officialName": "SpecialIllust396",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating24_1",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust396.prefab",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/vp_specialillust396.asset",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_396",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/396.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating24",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating24.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating24_1/illust_dating24_1.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating24_1/illust_dating24_1.png",
+          "spine-4.2/illust/illust_dating/illust_dating24_1/illust_dating24_1.skel",
+          "spine-4.2/illust/illust_dating/illust_dating24_2/illust_dating24_2.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating24_2/illust_dating24_2.png",
+          "spine-4.2/illust/illust_dating/illust_dating24_2/illust_dating24_2.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/396.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust396.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating24_1",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating24_1/illust_dating24_1.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating24_1/illust_dating24_1.png",
+                "spine-4.2/illust/illust_dating/illust_dating24_1/illust_dating24_1.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 398,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67592,
+      "prestigeSkinId": 67592,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000398,
+      "main": [
+        {
+          "officialName": "SpecialIllust398",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating23_1",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust398.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_398",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/398.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating23",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating23.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.png",
+          "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.skel",
+          "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.png",
+          "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/398.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust398.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating23_1",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.png",
+                "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 399,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 67592,
+      "prestigeSkinId": 67592,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000399,
+      "main": [
+        {
+          "officialName": "SpecialIllust399",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating23_2",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust26.anim",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust26.controller",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust399.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_399",
+          "kind": "image",
+          "status": "existing_exact_name",
+          "path": "lobby/dating/thumbnail/399.png",
+          "alternatePaths": []
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating23",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating23.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.png",
+          "spine-4.2/illust/illust_dating/illust_dating23_1/illust_dating23_1.skel",
+          "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.png",
+          "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/399.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust399.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating23_2",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.png",
+                "spine-4.2/illust/illust_dating/illust_dating23_2/illust_dating23_2.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    },
+    {
+      "id": 420,
+      "type": 2,
+      "category": "Illust",
+      "categoryZh": "特殊插画",
+      "costumeId": 3303,
+      "prestigeSkinId": 3393,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6000420,
+      "main": [
+        {
+          "officialName": "SpecialIllust420",
+          "kind": "unresolved",
+          "status": "native_prefab_or_no_png",
+          "nativePrefabBundleNames": [
+            "7b3151263eedf1a905516ba565244d00_monoscripts",
+            "7b3151263eedf1a905516ba565244d00_unitybuiltinshaders",
+            "common-bundlecommon-effect-meterial_assets_all",
+            "common-bundlecommon-effect-shader_assets_all",
+            "common-bundlecommon-effect-texture-group1_assets_all_bcc7a1f9ba92a7b9c81a666515cd79fe",
+            "common-bundlecommon-effect-texture-group2_assets_all_428829f50d13e76743e2b704bb05116b",
+            "common-bundlecommon-effect-texture-group3_assets_all_f380b8772ccd6d123050a081edb7de3e",
+            "common-bundlecommon-effect-texture_assets_effect/texture",
+            "common-bundlecommon-textureimporter_assets_all_0a3760721f568f27ba19b46e4f56f780",
+            "common-char-datingillust-vp_assets_all",
+            "common-char-texture_assets_all",
+            "common-foodicon_l_1_assets_all",
+            "common-imgpiece-gui_assets_all",
+            "common-skeleton-data_assets_skeletondata/illust_dating1_2",
+            "common-ui-atlas_assets_ui/atlas/gui1.spriteatlasv2",
+            "common-ui-prefabs_assets_ui/prefabs/spine/illustspecial/specialillust420.prefab",
+            "common-ui-texture_assets_ui/texture/gui1",
+            "shared-game-etc_assets_all",
+            "shared-game-shader_assets_all",
+            "shared-unitydefault-material_assets_all",
+            "shared-unitydefault-shader_assets_all"
+          ]
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "thumb_specialIllust_420",
+          "kind": "image",
+          "status": "official_extracted",
+          "path": "lobby/dating/thumbnail/420.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "c39d6566ce6545fd568843575114245d0b946a08f37414882db08ee5c0698a78"
+        }
+      ],
+      "interaction": {
+        "officialName": "Illust_dating1",
+        "status": "existing_scene_assets",
+        "paths": [
+          "spine-4.2/illust/illust_dating/illust_dating1.prefab.json",
+          "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.atlas",
+          "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.png",
+          "spine-4.2/illust/illust_dating/illust_dating1/illust_dating1.skel"
+        ]
+      },
+      "previewFallback": {
+        "kind": "thumbnail_only",
+        "path": "lobby/dating/thumbnail/420.png",
+        "isFullMainImage": false
+      },
+      "nativePrefab": {
+        "officialName": "SpecialIllust420.prefab",
+        "requiredSkeletonGroups": [
+          {
+            "name": "illust_dating1_2",
+            "availableBaseGroups": [
+              [
+                "spine-4.2/illust/illust_dating/illust_dating1_2/illust_dating1_2.atlas",
+                "spine-4.2/illust/illust_dating/illust_dating1_2/illust_dating1_2.png",
+                "spine-4.2/illust/illust_dating/illust_dating1_2/illust_dating1_2.skel"
+              ]
+            ]
+          }
+        ],
+        "status": "official_prefab_dependency_mapped",
+        "standaloneMainPngAvailable": false,
+        "actualPlaybackVerified": false,
+        "note": "The original visual is dynamic. Base skeleton/atlas/texture groups found locally; not a substitute for a rendered main image."
+      }
+    }
+  ]
+}

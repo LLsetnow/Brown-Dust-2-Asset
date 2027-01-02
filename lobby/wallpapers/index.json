@@ -1,0 +1,5543 @@
+{
+  "gameVersion": "2.42.10",
+  "category": "WallPaper",
+  "categoryZh": "壁纸",
+  "type": 3,
+  "pathBase": "asset repository root",
+  "summary": {
+    "category": "壁纸",
+    "total": 139,
+    "primaryImageAll": 139,
+    "primaryVisualAll": 139,
+    "unresolvedMainRows": 0,
+    "thumbnailAll": 139,
+    "interactionAvailable": 0
+  },
+  "rows": [
+    {
+      "id": 1000,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1,
+      "provideType": 1,
+      "itemNameTextId": 6100102,
+      "main": [
+        {
+          "officialName": "pack1_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1000.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "b1e142ab967924693b795a0aa5bf682195272ce391ea3ce8c95d9ade76a62089"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1000.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "3ecf0c5f0ff94fbbf2289bed8b4c674a596965ed959e7ae6e9a5b6773ece2d1f"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1000.png",
+          "pixelSha256": "b1e142ab967924693b795a0aa5bf682195272ce391ea3ce8c95d9ade76a62089"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1000.png",
+          "pixelSha256": "b1e142ab967924693b795a0aa5bf682195272ce391ea3ce8c95d9ade76a62089"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1000.png",
+          "pixelSha256": "b1e142ab967924693b795a0aa5bf682195272ce391ea3ce8c95d9ade76a62089"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1000.png",
+          "pixelSha256": "b1e142ab967924693b795a0aa5bf682195272ce391ea3ce8c95d9ade76a62089"
+        }
+      }
+    },
+    {
+      "id": 1001,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 2,
+      "provideType": 1,
+      "itemNameTextId": 6100103,
+      "main": [
+        {
+          "officialName": "pack2_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1001.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "85341885b935569adc39184bde133719f353af98a09968670653b64786f03060"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_2",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1001.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "0d290a42f96e1670dee3dcabfe5a8c53bcc39e22b542030573f4552a7316245b"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/locale/zh-CN/1001.png",
+          "pixelSha256": "0b9024d8eab4ff0a27238c2cfccc6c85e249ba38f685826da1029cbac34fce3d"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/locale/zh-CN/1001.png",
+          "pixelSha256": "0b9024d8eab4ff0a27238c2cfccc6c85e249ba38f685826da1029cbac34fce3d"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/locale/zh-CN/1001.png",
+          "pixelSha256": "0b9024d8eab4ff0a27238c2cfccc6c85e249ba38f685826da1029cbac34fce3d"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/locale/zh-CN/1001.png",
+          "pixelSha256": "0b9024d8eab4ff0a27238c2cfccc6c85e249ba38f685826da1029cbac34fce3d"
+        }
+      }
+    },
+    {
+      "id": 1002,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 3,
+      "provideType": 1,
+      "itemNameTextId": 6100104,
+      "main": [
+        {
+          "officialName": "pack3_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1002.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "74d9602f89a0ec95bb68570bba4a04ccfe38207b1f6be8a3cd6998ee39cb190e"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_3",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1002.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "3b2d5b948abac68e4ce93c941536e56145f3aa52ac15e9165cf2c7197ff46d90"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1002.png",
+          "pixelSha256": "74d9602f89a0ec95bb68570bba4a04ccfe38207b1f6be8a3cd6998ee39cb190e"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1002.png",
+          "pixelSha256": "74d9602f89a0ec95bb68570bba4a04ccfe38207b1f6be8a3cd6998ee39cb190e"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1002.png",
+          "pixelSha256": "74d9602f89a0ec95bb68570bba4a04ccfe38207b1f6be8a3cd6998ee39cb190e"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1002.png",
+          "pixelSha256": "74d9602f89a0ec95bb68570bba4a04ccfe38207b1f6be8a3cd6998ee39cb190e"
+        }
+      }
+    },
+    {
+      "id": 1003,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 4,
+      "provideType": 1,
+      "itemNameTextId": 6100105,
+      "main": [
+        {
+          "officialName": "pack4_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1003.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "05453c6390cc70cf1f5e2e2c55df50e3d6b355d20b1603e4b18255169952fd5f"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_4",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1003.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "8b19b66ceb6134f48f8b1443a7843ce9469e701127533244f02a10d55763273f"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1003.png",
+          "pixelSha256": "05453c6390cc70cf1f5e2e2c55df50e3d6b355d20b1603e4b18255169952fd5f"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1003.png",
+          "pixelSha256": "05453c6390cc70cf1f5e2e2c55df50e3d6b355d20b1603e4b18255169952fd5f"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1003.png",
+          "pixelSha256": "05453c6390cc70cf1f5e2e2c55df50e3d6b355d20b1603e4b18255169952fd5f"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1003.png",
+          "pixelSha256": "05453c6390cc70cf1f5e2e2c55df50e3d6b355d20b1603e4b18255169952fd5f"
+        }
+      }
+    },
+    {
+      "id": 1004,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 5,
+      "provideType": 1,
+      "itemNameTextId": 6100106,
+      "main": [
+        {
+          "officialName": "pack5_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1004.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "2dfd49dedbc31b0f8128f05f1ffa75c8d5d5863a2520d1ec2df2d7b54c97f54a"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_5",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1004.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "1e98de5fef151db1d8843637252c79f54c0f2c228c9288e0ae05e4e804443a1a"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1004.png",
+          "pixelSha256": "2dfd49dedbc31b0f8128f05f1ffa75c8d5d5863a2520d1ec2df2d7b54c97f54a"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1004.png",
+          "pixelSha256": "2dfd49dedbc31b0f8128f05f1ffa75c8d5d5863a2520d1ec2df2d7b54c97f54a"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1004.png",
+          "pixelSha256": "2dfd49dedbc31b0f8128f05f1ffa75c8d5d5863a2520d1ec2df2d7b54c97f54a"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1004.png",
+          "pixelSha256": "2dfd49dedbc31b0f8128f05f1ffa75c8d5d5863a2520d1ec2df2d7b54c97f54a"
+        }
+      }
+    },
+    {
+      "id": 1005,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 6,
+      "provideType": 1,
+      "itemNameTextId": 6100107,
+      "main": [
+        {
+          "officialName": "pack6_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1005.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "c4b2c1d7fa5ba04f53232600fac666675c47f9afeb96c61c394d05a679107a5d"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_6",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1005.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "e201b72aedc7e5e59dcc11a8040994989f41fc859ffbbcd7a9a94fb4b0809ee9"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1005.png",
+          "pixelSha256": "c4b2c1d7fa5ba04f53232600fac666675c47f9afeb96c61c394d05a679107a5d"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1005.png",
+          "pixelSha256": "c4b2c1d7fa5ba04f53232600fac666675c47f9afeb96c61c394d05a679107a5d"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1005.png",
+          "pixelSha256": "c4b2c1d7fa5ba04f53232600fac666675c47f9afeb96c61c394d05a679107a5d"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1005.png",
+          "pixelSha256": "c4b2c1d7fa5ba04f53232600fac666675c47f9afeb96c61c394d05a679107a5d"
+        }
+      }
+    },
+    {
+      "id": 1006,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 7,
+      "provideType": 1,
+      "itemNameTextId": 6100108,
+      "main": [
+        {
+          "officialName": "pack7_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1006.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "8b8fbd176200c9ce25c3e948e24c8a0196961771f997659fccd68dbe22e3572d"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_7",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1006.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "7d194881bb8fef2cff6d33cc0512a3cd8e0b998728af034f39ea1e177e17f563"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1006.png",
+          "pixelSha256": "8b8fbd176200c9ce25c3e948e24c8a0196961771f997659fccd68dbe22e3572d"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1006.png",
+          "pixelSha256": "8b8fbd176200c9ce25c3e948e24c8a0196961771f997659fccd68dbe22e3572d"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1006.png",
+          "pixelSha256": "8b8fbd176200c9ce25c3e948e24c8a0196961771f997659fccd68dbe22e3572d"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1006.png",
+          "pixelSha256": "8b8fbd176200c9ce25c3e948e24c8a0196961771f997659fccd68dbe22e3572d"
+        }
+      }
+    },
+    {
+      "id": 1007,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 8,
+      "provideType": 1,
+      "itemNameTextId": 6100109,
+      "main": [
+        {
+          "officialName": "pack8_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1007.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "69d0e4cadd89900a42f4f851472cd37eb5e3728a4663e85216d1b0c408283557"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_8",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1007.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "858b6f003ecb620d081efd52762069c5eebfc3b54f4a433caddbfe2d31b79c01"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1007.png",
+          "pixelSha256": "69d0e4cadd89900a42f4f851472cd37eb5e3728a4663e85216d1b0c408283557"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1007.png",
+          "pixelSha256": "69d0e4cadd89900a42f4f851472cd37eb5e3728a4663e85216d1b0c408283557"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1007.png",
+          "pixelSha256": "69d0e4cadd89900a42f4f851472cd37eb5e3728a4663e85216d1b0c408283557"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1007.png",
+          "pixelSha256": "69d0e4cadd89900a42f4f851472cd37eb5e3728a4663e85216d1b0c408283557"
+        }
+      }
+    },
+    {
+      "id": 1008,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 9,
+      "provideType": 1,
+      "itemNameTextId": 6100110,
+      "main": [
+        {
+          "officialName": "pack9_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1008.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "06416d6422ff1dd0c456345b82070e1c3524d46ee17f757ccf330350f5a0f267"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_9",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1008.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "d49f4f3b19fb25641484a70b61ac7a92cd2c8903187cfd22fbd0daf01926dd44"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1008.png",
+          "pixelSha256": "06416d6422ff1dd0c456345b82070e1c3524d46ee17f757ccf330350f5a0f267"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1008.png",
+          "pixelSha256": "06416d6422ff1dd0c456345b82070e1c3524d46ee17f757ccf330350f5a0f267"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1008.png",
+          "pixelSha256": "06416d6422ff1dd0c456345b82070e1c3524d46ee17f757ccf330350f5a0f267"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1008.png",
+          "pixelSha256": "06416d6422ff1dd0c456345b82070e1c3524d46ee17f757ccf330350f5a0f267"
+        }
+      }
+    },
+    {
+      "id": 1009,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 10,
+      "provideType": 1,
+      "itemNameTextId": 6100111,
+      "main": [
+        {
+          "officialName": "pack10_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1009.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "8c489b1d3a18a7cdfd68ac995b7bfb44af0d51626f32996dd6a292ca640a7854"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_10",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1009.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "7a256b47e88a760e8d2f6e1222b23227344e0e6021e8770e81a194c46db653ae"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1009.png",
+          "pixelSha256": "8c489b1d3a18a7cdfd68ac995b7bfb44af0d51626f32996dd6a292ca640a7854"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1009.png",
+          "pixelSha256": "8c489b1d3a18a7cdfd68ac995b7bfb44af0d51626f32996dd6a292ca640a7854"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1009.png",
+          "pixelSha256": "8c489b1d3a18a7cdfd68ac995b7bfb44af0d51626f32996dd6a292ca640a7854"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1009.png",
+          "pixelSha256": "8c489b1d3a18a7cdfd68ac995b7bfb44af0d51626f32996dd6a292ca640a7854"
+        }
+      }
+    },
+    {
+      "id": 1010,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 11,
+      "provideType": 1,
+      "itemNameTextId": 6100112,
+      "main": [
+        {
+          "officialName": "pack11_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1010.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "28d84409c5495663ffcb18817db85564adf261271d1e71e67fdfdedf7997b8c6"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_11",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1010.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "3ffc91285c62bb9b22d0881103eeaa3abec19f86f886d539f133f67dd44f3c74"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1010.png",
+          "pixelSha256": "28d84409c5495663ffcb18817db85564adf261271d1e71e67fdfdedf7997b8c6"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1010.png",
+          "pixelSha256": "28d84409c5495663ffcb18817db85564adf261271d1e71e67fdfdedf7997b8c6"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1010.png",
+          "pixelSha256": "28d84409c5495663ffcb18817db85564adf261271d1e71e67fdfdedf7997b8c6"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1010.png",
+          "pixelSha256": "28d84409c5495663ffcb18817db85564adf261271d1e71e67fdfdedf7997b8c6"
+        }
+      }
+    },
+    {
+      "id": 1011,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 12,
+      "provideType": 1,
+      "itemNameTextId": 6100113,
+      "main": [
+        {
+          "officialName": "pack12_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1011.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "40396e7057957b402d586fbe2a25324f59cc59987a667a0fc846b0a0e5e0c3b7"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_12",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1011.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "fca99b9f26b816d86771e5afa0ef59223b8778a5e27ba51204435a9b96ba172c"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1011.png",
+          "pixelSha256": "40396e7057957b402d586fbe2a25324f59cc59987a667a0fc846b0a0e5e0c3b7"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1011.png",
+          "pixelSha256": "40396e7057957b402d586fbe2a25324f59cc59987a667a0fc846b0a0e5e0c3b7"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1011.png",
+          "pixelSha256": "40396e7057957b402d586fbe2a25324f59cc59987a667a0fc846b0a0e5e0c3b7"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1011.png",
+          "pixelSha256": "40396e7057957b402d586fbe2a25324f59cc59987a667a0fc846b0a0e5e0c3b7"
+        }
+      }
+    },
+    {
+      "id": 1012,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 13,
+      "provideType": 1,
+      "itemNameTextId": 6100114,
+      "main": [
+        {
+          "officialName": "pack13_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1012.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "e76d67b78aeb1460091c3c42adab8a87ecfdc6a39b072107d948387615b2faba"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_13",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1012.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "9e4e2f7d6d3c700a2b1aa340ca63513314ce49f896a00ecafe8f7ba664631609"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/locale/zh-CN/1012.png",
+          "pixelSha256": "bf47756188c8988d61b15419a89591366be00c046eca482acc4ca741637ecaeb"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/locale/zh-CN/1012.png",
+          "pixelSha256": "bf47756188c8988d61b15419a89591366be00c046eca482acc4ca741637ecaeb"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/locale/zh-CN/1012.png",
+          "pixelSha256": "bf47756188c8988d61b15419a89591366be00c046eca482acc4ca741637ecaeb"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/locale/zh-CN/1012.png",
+          "pixelSha256": "bf47756188c8988d61b15419a89591366be00c046eca482acc4ca741637ecaeb"
+        }
+      }
+    },
+    {
+      "id": 1013,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 14,
+      "provideType": 1,
+      "itemNameTextId": 6100115,
+      "main": [
+        {
+          "officialName": "pack14_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1013.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "a268bb271ab23815f09ca1c702aec48fc4100f1e6f7ce2cb9fa40e2efe573f75"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_14",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1013.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f7c02445505d8e204ff37cbf17bd4f61847f2a0b91ad49e7bab49d777153f321"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1013.png",
+          "pixelSha256": "a268bb271ab23815f09ca1c702aec48fc4100f1e6f7ce2cb9fa40e2efe573f75"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1013.png",
+          "pixelSha256": "a268bb271ab23815f09ca1c702aec48fc4100f1e6f7ce2cb9fa40e2efe573f75"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1013.png",
+          "pixelSha256": "a268bb271ab23815f09ca1c702aec48fc4100f1e6f7ce2cb9fa40e2efe573f75"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1013.png",
+          "pixelSha256": "a268bb271ab23815f09ca1c702aec48fc4100f1e6f7ce2cb9fa40e2efe573f75"
+        }
+      }
+    },
+    {
+      "id": 1014,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 15,
+      "provideType": 1,
+      "itemNameTextId": 6100116,
+      "main": [
+        {
+          "officialName": "pack15_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1014.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "a11a6a390f20df4a8c93fff87ddbcaa55f6acb8c59314b9b79cec52e115d7335"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_15",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1014.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "257a0e520a7f00a698ef23005ba45f115cf7279b5781b8c518fcde9434c11621"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1014.png",
+          "pixelSha256": "a11a6a390f20df4a8c93fff87ddbcaa55f6acb8c59314b9b79cec52e115d7335"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1014.png",
+          "pixelSha256": "a11a6a390f20df4a8c93fff87ddbcaa55f6acb8c59314b9b79cec52e115d7335"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1014.png",
+          "pixelSha256": "a11a6a390f20df4a8c93fff87ddbcaa55f6acb8c59314b9b79cec52e115d7335"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1014.png",
+          "pixelSha256": "a11a6a390f20df4a8c93fff87ddbcaa55f6acb8c59314b9b79cec52e115d7335"
+        }
+      }
+    },
+    {
+      "id": 1015,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 16,
+      "provideType": 1,
+      "itemNameTextId": 6100117,
+      "main": [
+        {
+          "officialName": "pack16_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1015.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "7c361250a1f0e8b8ce4c3d70f3310df523d9c758c18a3b5f3b71b8a82d2e3382"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_16",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1015.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f69e7d6d3dd82aca1054ce1efdd82726cfba50e8085a4f5519b73bd4922c8dab"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1015.png",
+          "pixelSha256": "7c361250a1f0e8b8ce4c3d70f3310df523d9c758c18a3b5f3b71b8a82d2e3382"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1015.png",
+          "pixelSha256": "7c361250a1f0e8b8ce4c3d70f3310df523d9c758c18a3b5f3b71b8a82d2e3382"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1015.png",
+          "pixelSha256": "7c361250a1f0e8b8ce4c3d70f3310df523d9c758c18a3b5f3b71b8a82d2e3382"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1015.png",
+          "pixelSha256": "7c361250a1f0e8b8ce4c3d70f3310df523d9c758c18a3b5f3b71b8a82d2e3382"
+        }
+      }
+    },
+    {
+      "id": 1016,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 17,
+      "provideType": 1,
+      "itemNameTextId": 6100118,
+      "main": [
+        {
+          "officialName": "pack17_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1016.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "a45ea81f18e4c8d86c0ea36d6ed4c74b61575bbe7146c3ec3d15c2fb732bd867"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_17",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1016.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "44d274e27c636890320d933486958ca64f878631896e65d7810332e223b9ea7f"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1016.png",
+          "pixelSha256": "a45ea81f18e4c8d86c0ea36d6ed4c74b61575bbe7146c3ec3d15c2fb732bd867"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1016.png",
+          "pixelSha256": "a45ea81f18e4c8d86c0ea36d6ed4c74b61575bbe7146c3ec3d15c2fb732bd867"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1016.png",
+          "pixelSha256": "a45ea81f18e4c8d86c0ea36d6ed4c74b61575bbe7146c3ec3d15c2fb732bd867"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1016.png",
+          "pixelSha256": "a45ea81f18e4c8d86c0ea36d6ed4c74b61575bbe7146c3ec3d15c2fb732bd867"
+        }
+      }
+    },
+    {
+      "id": 1017,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 18,
+      "provideType": 1,
+      "itemNameTextId": 6100119,
+      "main": [
+        {
+          "officialName": "pack18_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1017.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "4a4208915313f0ed0606891625d5c29e382d5ead5179d094264c41d6d6aea65a"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_18",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1017.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "342e5a6da82217ca3c3cc957b3e2baf3fa7d1a03ec5482aeca871f639da89bad"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1017.png",
+          "pixelSha256": "4a4208915313f0ed0606891625d5c29e382d5ead5179d094264c41d6d6aea65a"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1017.png",
+          "pixelSha256": "4a4208915313f0ed0606891625d5c29e382d5ead5179d094264c41d6d6aea65a"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1017.png",
+          "pixelSha256": "4a4208915313f0ed0606891625d5c29e382d5ead5179d094264c41d6d6aea65a"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1017.png",
+          "pixelSha256": "4a4208915313f0ed0606891625d5c29e382d5ead5179d094264c41d6d6aea65a"
+        }
+      }
+    },
+    {
+      "id": 1018,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1001,
+      "provideType": 1,
+      "itemNameTextId": 6100120,
+      "main": [
+        {
+          "officialName": "pack1001_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1018.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "f7d32a5128d6588027e68e41fc18628459eec99685eaf90b6539adcd1b247f3e"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_19",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1018.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "ba489fb0f8336317708ebe36443009e3f8f8a8082e513e97daaa2ca4cb240ad7"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1018.png",
+          "pixelSha256": "f7d32a5128d6588027e68e41fc18628459eec99685eaf90b6539adcd1b247f3e"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1018.png",
+          "pixelSha256": "f7d32a5128d6588027e68e41fc18628459eec99685eaf90b6539adcd1b247f3e"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1018.png",
+          "pixelSha256": "f7d32a5128d6588027e68e41fc18628459eec99685eaf90b6539adcd1b247f3e"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1018.png",
+          "pixelSha256": "f7d32a5128d6588027e68e41fc18628459eec99685eaf90b6539adcd1b247f3e"
+        }
+      }
+    },
+    {
+      "id": 1019,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1002,
+      "provideType": 1,
+      "itemNameTextId": 6100121,
+      "main": [
+        {
+          "officialName": "pack1002_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1019.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "e61870b2654f492e93f578b5c2bb8433dff857c581848b87d1ac1e7dfa725b31"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_20",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1019.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "5b93ad4fc1522860b55f36fae5e2c5d10920cbd5665664298e92526525864270"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1019.png",
+          "pixelSha256": "e61870b2654f492e93f578b5c2bb8433dff857c581848b87d1ac1e7dfa725b31"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1019.png",
+          "pixelSha256": "e61870b2654f492e93f578b5c2bb8433dff857c581848b87d1ac1e7dfa725b31"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1019.png",
+          "pixelSha256": "e61870b2654f492e93f578b5c2bb8433dff857c581848b87d1ac1e7dfa725b31"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1019.png",
+          "pixelSha256": "e61870b2654f492e93f578b5c2bb8433dff857c581848b87d1ac1e7dfa725b31"
+        }
+      }
+    },
+    {
+      "id": 1020,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1003,
+      "provideType": 1,
+      "itemNameTextId": 6100122,
+      "main": [
+        {
+          "officialName": "pack1003_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1020.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "2550aec9ab0570f7dbbc2b0250a832eae12af11940faae768c9c722a0e98911c"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_21",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1020.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "ff4a9ce5792fc3b97cd41499089980387c840f9a6c3d29f9b162212b078236f1"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1020.png",
+          "pixelSha256": "2550aec9ab0570f7dbbc2b0250a832eae12af11940faae768c9c722a0e98911c"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1020.png",
+          "pixelSha256": "2550aec9ab0570f7dbbc2b0250a832eae12af11940faae768c9c722a0e98911c"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1020.png",
+          "pixelSha256": "2550aec9ab0570f7dbbc2b0250a832eae12af11940faae768c9c722a0e98911c"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1020.png",
+          "pixelSha256": "2550aec9ab0570f7dbbc2b0250a832eae12af11940faae768c9c722a0e98911c"
+        }
+      }
+    },
+    {
+      "id": 1021,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1004,
+      "provideType": 1,
+      "itemNameTextId": 6100123,
+      "main": [
+        {
+          "officialName": "pack1004_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1021.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "dba3c73a594c5db9bbe2fd9df5296aef27a8bd2d9e034bf5b8a881f159286fa4"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_22",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1021.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "1a8fda2a12bb4cda9c694d9ece269ed5dfc8d0bc390d971f6040ae92724daae1"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1021.png",
+          "pixelSha256": "dba3c73a594c5db9bbe2fd9df5296aef27a8bd2d9e034bf5b8a881f159286fa4"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1021.png",
+          "pixelSha256": "dba3c73a594c5db9bbe2fd9df5296aef27a8bd2d9e034bf5b8a881f159286fa4"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1021.png",
+          "pixelSha256": "dba3c73a594c5db9bbe2fd9df5296aef27a8bd2d9e034bf5b8a881f159286fa4"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1021.png",
+          "pixelSha256": "dba3c73a594c5db9bbe2fd9df5296aef27a8bd2d9e034bf5b8a881f159286fa4"
+        }
+      }
+    },
+    {
+      "id": 1022,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1005,
+      "provideType": 1,
+      "itemNameTextId": 6100124,
+      "main": [
+        {
+          "officialName": "pack1005_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1022.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "11d896d8f6e7ab55164741cc26db18956e7a971e2af4a44fe92b7a6baa17249a"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_23",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1022.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "d0910cc46af02add46a6eff60d9da0c0b820ab0983112c627f5e0023c4e1aa89"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1022.png",
+          "pixelSha256": "11d896d8f6e7ab55164741cc26db18956e7a971e2af4a44fe92b7a6baa17249a"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1022.png",
+          "pixelSha256": "11d896d8f6e7ab55164741cc26db18956e7a971e2af4a44fe92b7a6baa17249a"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1022.png",
+          "pixelSha256": "11d896d8f6e7ab55164741cc26db18956e7a971e2af4a44fe92b7a6baa17249a"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1022.png",
+          "pixelSha256": "11d896d8f6e7ab55164741cc26db18956e7a971e2af4a44fe92b7a6baa17249a"
+        }
+      }
+    },
+    {
+      "id": 1023,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1006,
+      "provideType": 1,
+      "itemNameTextId": 6100125,
+      "main": [
+        {
+          "officialName": "pack1006_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1023.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "a6fccafdaf55ac41c43ce9e5b9591bb8d88b48f8c8670d8c093fae39a0649da6"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_24",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1023.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "303f6141853c15677daed5fed7c58c8582d590d1a92e6d14e2696cce025b57dc"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1023.png",
+          "pixelSha256": "a6fccafdaf55ac41c43ce9e5b9591bb8d88b48f8c8670d8c093fae39a0649da6"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1023.png",
+          "pixelSha256": "a6fccafdaf55ac41c43ce9e5b9591bb8d88b48f8c8670d8c093fae39a0649da6"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1023.png",
+          "pixelSha256": "a6fccafdaf55ac41c43ce9e5b9591bb8d88b48f8c8670d8c093fae39a0649da6"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1023.png",
+          "pixelSha256": "a6fccafdaf55ac41c43ce9e5b9591bb8d88b48f8c8670d8c093fae39a0649da6"
+        }
+      }
+    },
+    {
+      "id": 1024,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1007,
+      "provideType": 1,
+      "itemNameTextId": 6100126,
+      "main": [
+        {
+          "officialName": "pack1007_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1024.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "7135e54d85f366256979d0b14541facadcc721ad6ef9dea99e6af89e88befd93"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_25",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1024.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "4043e65cbf72b361a4513889a2d805b6aaa72260cd37ba0b452d82225749642f"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1024.png",
+          "pixelSha256": "7135e54d85f366256979d0b14541facadcc721ad6ef9dea99e6af89e88befd93"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1024.png",
+          "pixelSha256": "7135e54d85f366256979d0b14541facadcc721ad6ef9dea99e6af89e88befd93"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1024.png",
+          "pixelSha256": "7135e54d85f366256979d0b14541facadcc721ad6ef9dea99e6af89e88befd93"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1024.png",
+          "pixelSha256": "7135e54d85f366256979d0b14541facadcc721ad6ef9dea99e6af89e88befd93"
+        }
+      }
+    },
+    {
+      "id": 1025,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 3001,
+      "provideType": 1,
+      "itemNameTextId": 6100127,
+      "main": [
+        {
+          "officialName": "pack3001_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1025.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "33f42d8825a2bcc5ed7e04ddaf9326bd6163a8f2915bd824fcb03e91cd15fbc3"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_26",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1025.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "61353f8aa63d3ae068430937cfed391e1b3a0141f799b9bac7f461eddb5b1773"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1025.png",
+          "pixelSha256": "33f42d8825a2bcc5ed7e04ddaf9326bd6163a8f2915bd824fcb03e91cd15fbc3"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1025.png",
+          "pixelSha256": "33f42d8825a2bcc5ed7e04ddaf9326bd6163a8f2915bd824fcb03e91cd15fbc3"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1025.png",
+          "pixelSha256": "33f42d8825a2bcc5ed7e04ddaf9326bd6163a8f2915bd824fcb03e91cd15fbc3"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1025.png",
+          "pixelSha256": "33f42d8825a2bcc5ed7e04ddaf9326bd6163a8f2915bd824fcb03e91cd15fbc3"
+        }
+      }
+    },
+    {
+      "id": 1026,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 3003,
+      "provideType": 1,
+      "itemNameTextId": 6100128,
+      "main": [
+        {
+          "officialName": "pack3003_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1026.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "3b4df0087285b6f7b5ca75e9816b15dc74a3ec0e2736f3e13f43f18c8686b94b"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_27",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1026.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "44380f71a57abd2bc90da4064f4821ae8148728e4c2598174358f0e0ee1b294b"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1026.png",
+          "pixelSha256": "3b4df0087285b6f7b5ca75e9816b15dc74a3ec0e2736f3e13f43f18c8686b94b"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1026.png",
+          "pixelSha256": "3b4df0087285b6f7b5ca75e9816b15dc74a3ec0e2736f3e13f43f18c8686b94b"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1026.png",
+          "pixelSha256": "3b4df0087285b6f7b5ca75e9816b15dc74a3ec0e2736f3e13f43f18c8686b94b"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1026.png",
+          "pixelSha256": "3b4df0087285b6f7b5ca75e9816b15dc74a3ec0e2736f3e13f43f18c8686b94b"
+        }
+      }
+    },
+    {
+      "id": 1027,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 3004,
+      "provideType": 1,
+      "itemNameTextId": 6100129,
+      "main": [
+        {
+          "officialName": "pack3004_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1027.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "9e4909e4eca561f9cca485beb74e5b9ebd1a3be9086b100c2c0601df5d64188a"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_28",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1027.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "73632481fb44c302ae2e4fbc96e384d6b9dc9f20e757c1b32ee9409f21d33b0e"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1027.png",
+          "pixelSha256": "9e4909e4eca561f9cca485beb74e5b9ebd1a3be9086b100c2c0601df5d64188a"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1027.png",
+          "pixelSha256": "9e4909e4eca561f9cca485beb74e5b9ebd1a3be9086b100c2c0601df5d64188a"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1027.png",
+          "pixelSha256": "9e4909e4eca561f9cca485beb74e5b9ebd1a3be9086b100c2c0601df5d64188a"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1027.png",
+          "pixelSha256": "9e4909e4eca561f9cca485beb74e5b9ebd1a3be9086b100c2c0601df5d64188a"
+        }
+      }
+    },
+    {
+      "id": 1028,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 3005,
+      "provideType": 1,
+      "itemNameTextId": 6100130,
+      "main": [
+        {
+          "officialName": "pack3005_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1028.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "2540008497446752e0e3080936873a70db2bf65f1169b655012e2ac3ad1708a8"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_29",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1028.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "bc1a484bf749ef690ba24e7412bd2a7a4723bcf4aef99b58977729e0aad56242"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1028.png",
+          "pixelSha256": "2540008497446752e0e3080936873a70db2bf65f1169b655012e2ac3ad1708a8"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1028.png",
+          "pixelSha256": "2540008497446752e0e3080936873a70db2bf65f1169b655012e2ac3ad1708a8"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1028.png",
+          "pixelSha256": "2540008497446752e0e3080936873a70db2bf65f1169b655012e2ac3ad1708a8"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1028.png",
+          "pixelSha256": "2540008497446752e0e3080936873a70db2bf65f1169b655012e2ac3ad1708a8"
+        }
+      }
+    },
+    {
+      "id": 1029,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 3007,
+      "provideType": 1,
+      "itemNameTextId": 6100131,
+      "main": [
+        {
+          "officialName": "pack3007_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1029.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "0609cf9dfff3c4882d3729968ad2926eea10ac432b61418175c539fbc9aa9e53"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_30",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1029.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "31fabef56522b9d6c6eee08f2f8bbe5324cc43dfa9ec90891e3b5f38046d9f9f"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1029.png",
+          "pixelSha256": "0609cf9dfff3c4882d3729968ad2926eea10ac432b61418175c539fbc9aa9e53"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1029.png",
+          "pixelSha256": "0609cf9dfff3c4882d3729968ad2926eea10ac432b61418175c539fbc9aa9e53"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1029.png",
+          "pixelSha256": "0609cf9dfff3c4882d3729968ad2926eea10ac432b61418175c539fbc9aa9e53"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1029.png",
+          "pixelSha256": "0609cf9dfff3c4882d3729968ad2926eea10ac432b61418175c539fbc9aa9e53"
+        }
+      }
+    },
+    {
+      "id": 1030,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100132,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1030.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "1bacc06249a37cb05aca9e9f2bc764b77638c145283ff59430edec0f7dca8bae"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_31",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1030.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2dcc5c80958d5d63f555cc4ab45be8c4c53dc123216ce3d7fa3825c2f006e465"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1031,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100133,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1031.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "ca4c136c88543625a9bc694c9fbc6d502f6c59f7ebcd374917c36581269c0db2"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_32",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1031.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "fae3377fa84edceae95bfc2d9f17fa2770fd85a0da4bda9c76313d664871a938"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1032,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100134,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1032.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "970126556c7c6f5059ce82c17046ce07b8496743b32d44eda524f8669178f7be"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_33",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1032.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "4d2af25e08868bd3362694b9c34a8da1f4fc0e6c2ead928127cfec9f37b7a26c"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1033,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100136,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1033.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "9b53f8a9d294b14c99d8f89deddc154c60993137c9570e709fbc9b7c4d19dc17"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_34",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1033.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "c106b92b270b4684c6a37e91ab5280a00631c7f7d161c8edec41d73b04d10d39"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1034,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100137,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1034.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "9818c2bd1e415a86c003c5bd78cedd9f90ff9665e1027e3a594e349987b8cd51"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_35",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1034.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "7bae07d5a54bd5677abbe8e8cd8948a0a9cd76732589c5cb2dad0f22f3f0d585"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1035,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100138,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1035.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "d2cb9fc518e9935a21208b844212e79e78c563fbf5e7c1d9384dbc5af1a55c66"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_36",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1035.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "d24b45d19a2e9fd57decb49449c9e2efc8dc6144fab59c8ce4cee63418ec4ea1"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1036,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100139,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1036.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "48749eb274fef0c2fbd337573268e835502ce14152baab5e318c4631f4eab389"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_37",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1036.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "40b307dcaec21475f712cec45791307a50fb43c1780873346be97ec628a4c3a0"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1038,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100141,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1038.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "9c4062dd33029d144db87c265071fa1209f2e0c88c1516736a15104812b6f3ea"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_39",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1038.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "aad29059bf91cf7dc57646722ba625f6a904c50297a69f9e88d62e5fda9453dc"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1039,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 2001,
+      "provideType": 1,
+      "itemNameTextId": 6100142,
+      "main": [
+        {
+          "officialName": "pack2001_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1039.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "a1bcba71e7cf1e69b3960830fd623ddd958e6fed195f541410ad37edd9dc1138"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_40",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1039.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "3b65b108acaaa0c888d53687663f4f1dc262bfb1665cac72f6e39bca79aba095"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1039.png",
+          "pixelSha256": "a1bcba71e7cf1e69b3960830fd623ddd958e6fed195f541410ad37edd9dc1138"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1039.png",
+          "pixelSha256": "a1bcba71e7cf1e69b3960830fd623ddd958e6fed195f541410ad37edd9dc1138"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1039.png",
+          "pixelSha256": "a1bcba71e7cf1e69b3960830fd623ddd958e6fed195f541410ad37edd9dc1138"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1039.png",
+          "pixelSha256": "a1bcba71e7cf1e69b3960830fd623ddd958e6fed195f541410ad37edd9dc1138"
+        }
+      }
+    },
+    {
+      "id": 1040,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 2003,
+      "provideType": 1,
+      "itemNameTextId": 6100135,
+      "main": [
+        {
+          "officialName": "pack2003_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1040.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "0811a49958e0a57605cbc19d670fd5d179e27a41d5bb47af8f16b243be52ca38"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_41",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1040.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "1acd821150fd1c65d1666b5b09dd667e755c5ba9ed106bd22df60e1c93d81c0d"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1040.png",
+          "pixelSha256": "0811a49958e0a57605cbc19d670fd5d179e27a41d5bb47af8f16b243be52ca38"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1040.png",
+          "pixelSha256": "0811a49958e0a57605cbc19d670fd5d179e27a41d5bb47af8f16b243be52ca38"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1040.png",
+          "pixelSha256": "0811a49958e0a57605cbc19d670fd5d179e27a41d5bb47af8f16b243be52ca38"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1040.png",
+          "pixelSha256": "0811a49958e0a57605cbc19d670fd5d179e27a41d5bb47af8f16b243be52ca38"
+        }
+      }
+    },
+    {
+      "id": 1041,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100143,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1041.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "8ddc7fb71d8ea9faeeaf71726b38d3a8e3c0c655e76fd85cb7765cbefa4f4acb"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_42",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1041.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "515b485e81c7290812e45f5d10ae241e1796427f37884c7bee453e78554a5abd"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1042,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100144,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1042.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "dd2a1c19617d6281f133aced824678571d9d6504a9717c555674e4ef180e9edf"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_43",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1042.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "1589f3193d37b7d660821d89acdde07c35422fd6a98b51c6596839779076e87f"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1043,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 19,
+      "provideType": 1,
+      "itemNameTextId": 6100145,
+      "main": [
+        {
+          "officialName": "pack19_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1043.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "ce6951da4922c84866719dd2c3f52139e0052995fa9bff99c97c9b88d7d84cec"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_44",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1043.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "027c86effd354156a81aac83ed99d02d0b1acd4e8ed65cb9ebca261d10c2966c"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1043.png",
+          "pixelSha256": "ce6951da4922c84866719dd2c3f52139e0052995fa9bff99c97c9b88d7d84cec"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1043.png",
+          "pixelSha256": "ce6951da4922c84866719dd2c3f52139e0052995fa9bff99c97c9b88d7d84cec"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1043.png",
+          "pixelSha256": "ce6951da4922c84866719dd2c3f52139e0052995fa9bff99c97c9b88d7d84cec"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1043.png",
+          "pixelSha256": "ce6951da4922c84866719dd2c3f52139e0052995fa9bff99c97c9b88d7d84cec"
+        }
+      }
+    },
+    {
+      "id": 1044,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100146,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1044.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "0b5c509247401bce4a1a01144d260d2a2a7d469ce744cd96b836ab94509e5282"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_46",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1044.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "6755002034fd4f6426cfcf0b5ff4ba9d4a9397ef84885c34848ddd73d69e8ad0"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1045,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 3008,
+      "provideType": 1,
+      "itemNameTextId": 6100147,
+      "main": [
+        {
+          "officialName": "pack3008_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1045.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "b40615c5befbebb1504bcba4da542ff62dfcb0013c3cc5e566f177e7ffe0c8db"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_47",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1045.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "5fab44d7fdb14c8ecfc14c55d7d6a69e3de85a422a4527ac468fde7070b7c0cd"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1045.png",
+          "pixelSha256": "b40615c5befbebb1504bcba4da542ff62dfcb0013c3cc5e566f177e7ffe0c8db"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1045.png",
+          "pixelSha256": "b40615c5befbebb1504bcba4da542ff62dfcb0013c3cc5e566f177e7ffe0c8db"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1045.png",
+          "pixelSha256": "b40615c5befbebb1504bcba4da542ff62dfcb0013c3cc5e566f177e7ffe0c8db"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1045.png",
+          "pixelSha256": "b40615c5befbebb1504bcba4da542ff62dfcb0013c3cc5e566f177e7ffe0c8db"
+        }
+      }
+    },
+    {
+      "id": 1046,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 3009,
+      "provideType": 1,
+      "itemNameTextId": 6100148,
+      "main": [
+        {
+          "officialName": "pack3009_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1046.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "88b40b93bc14e71f5de80dfa4c4a7eb4a4a96b2f2651bb21f8418a109158ce1e"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_48",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1046.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "fa264d18279aaecb8e154434d9f3918653dcaf0939db23e72daa21a59e92b3eb"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1046.png",
+          "pixelSha256": "88b40b93bc14e71f5de80dfa4c4a7eb4a4a96b2f2651bb21f8418a109158ce1e"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1046.png",
+          "pixelSha256": "88b40b93bc14e71f5de80dfa4c4a7eb4a4a96b2f2651bb21f8418a109158ce1e"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1046.png",
+          "pixelSha256": "88b40b93bc14e71f5de80dfa4c4a7eb4a4a96b2f2651bb21f8418a109158ce1e"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1046.png",
+          "pixelSha256": "88b40b93bc14e71f5de80dfa4c4a7eb4a4a96b2f2651bb21f8418a109158ce1e"
+        }
+      }
+    },
+    {
+      "id": 1047,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 2002,
+      "provideType": 1,
+      "itemNameTextId": 6100149,
+      "main": [
+        {
+          "officialName": "pack2002_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1047.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "af831fbd6341ae5ce643dbc34a05a0f8b4ab11951cc726917cb5d0a621e61edb"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_79",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1047.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "e81d52f02ee304605f329fa593f6e28dc866cf3f4d7084308a173653b2fe4fa1"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1047.png",
+          "pixelSha256": "af831fbd6341ae5ce643dbc34a05a0f8b4ab11951cc726917cb5d0a621e61edb"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1047.png",
+          "pixelSha256": "af831fbd6341ae5ce643dbc34a05a0f8b4ab11951cc726917cb5d0a621e61edb"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1047.png",
+          "pixelSha256": "af831fbd6341ae5ce643dbc34a05a0f8b4ab11951cc726917cb5d0a621e61edb"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1047.png",
+          "pixelSha256": "af831fbd6341ae5ce643dbc34a05a0f8b4ab11951cc726917cb5d0a621e61edb"
+        }
+      }
+    },
+    {
+      "id": 1048,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 2005,
+      "provideType": 1,
+      "itemNameTextId": 6100150,
+      "main": [
+        {
+          "officialName": "pack2005_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1048.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "e0eed834934eeed29d8cb82c8251d8097410ac5e03f3b5a1eb76d351019eebf2"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_80",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1048.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f592600cecaa06ffd8104eeae203e16cfc39cfa7189d590a9919d96db6dc5ff0"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1048.png",
+          "pixelSha256": "e0eed834934eeed29d8cb82c8251d8097410ac5e03f3b5a1eb76d351019eebf2"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1048.png",
+          "pixelSha256": "e0eed834934eeed29d8cb82c8251d8097410ac5e03f3b5a1eb76d351019eebf2"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1048.png",
+          "pixelSha256": "e0eed834934eeed29d8cb82c8251d8097410ac5e03f3b5a1eb76d351019eebf2"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1048.png",
+          "pixelSha256": "e0eed834934eeed29d8cb82c8251d8097410ac5e03f3b5a1eb76d351019eebf2"
+        }
+      }
+    },
+    {
+      "id": 1049,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1008,
+      "provideType": 1,
+      "itemNameTextId": 6100181,
+      "main": [
+        {
+          "officialName": "pack1008_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1049.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "b896c558848f8cef304851e13870740ffcf07f0ce1d6cda6039daf3baf042596"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_81",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1049.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "ccff799665bba7fe51fb384451e4fbc93c8968f2926840008c458a94608ef40e"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1049.png",
+          "pixelSha256": "b896c558848f8cef304851e13870740ffcf07f0ce1d6cda6039daf3baf042596"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1049.png",
+          "pixelSha256": "b896c558848f8cef304851e13870740ffcf07f0ce1d6cda6039daf3baf042596"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1049.png",
+          "pixelSha256": "b896c558848f8cef304851e13870740ffcf07f0ce1d6cda6039daf3baf042596"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1049.png",
+          "pixelSha256": "b896c558848f8cef304851e13870740ffcf07f0ce1d6cda6039daf3baf042596"
+        }
+      }
+    },
+    {
+      "id": 1050,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100182,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1050.png",
+          "width": 1714,
+          "height": 1714,
+          "pixelSha256": "446a358d4969c0d362ef2042065f1d6f5c07010a398d6bfddf342779e65bee8d"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_82",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1050.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2d501a0481cd1fff49098e52af58c26187a6d0cc3f9982254afff7a378d238cc"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1051,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100183,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1051.png",
+          "width": 1630,
+          "height": 1630,
+          "pixelSha256": "ca63f4b14902daf72b5db8d4f2683fbfc81e5d6f4bddadac4e9cfdfb0463d380"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_83",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1051.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "0d57d40c7a444ae90896d51e59d0742f2b248ca53d58a0a95a141a95113ae135"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1052,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100184,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1052.png",
+          "width": 1630,
+          "height": 1630,
+          "pixelSha256": "2368e4f9aacf76e7f7e2621291808c98642b5a6726dabafbe79a0c4821b3d2a6"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_84",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1052.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "9b28d2e5f2afe160f6805abbf42931d3c1af44b8517191eb70a1d79e64ab5ad6"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1053,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100185,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1053.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "a9eeaba74d19615336d1fc5400adc733a4c9dcae31b70e4b66e172f198a02c55"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_85",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1053.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f3b10659ba3c51d6b46696c6913686320188ba1c9e29616afaedc98b967a51f7"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1054,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100186,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1054.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "e26acd2d4f20b3b47615f1596d651fb1d53f78055bae172417177155f27f1d68"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_86",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1054.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2245a6d90c4ad14502c6c26bee679b7207e7e5985e6f6b96a1f36e0b14b9b5d8"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1055,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100187,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1055.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "ed4de6068c56a98a6f7d2fd5c72caf779be541515c36e515bf96b916a8bd7d9a"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_87",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1055.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "cc5b8350f0fa73d1bbd584f9c1585654495ff99515c9b1a73e6fd7429d57ce18"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1056,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100188,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1056.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "674626cef6d2f3c8cb9a643034f6a6fb67ab771f3d511c378ef7a3d912054c90"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_88",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1056.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "4206146f33614824c5eafd77d20fd45322f5fab2f77ffec0350dba6be4456980"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1057,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100189,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1057.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "f7e219f2dcbd83181afbdbdb0dec897ea64daab25de0e012ad891de097e81c2c"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_89",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1057.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "0a0cd02da1cf4972f0ca6dd6b2eb81656efd23a1c6d7a7611f4f66c41d9d1167"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1058,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100190,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1058.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "edb2ee44a7db42a4949d3d5e1a19c53075726d7a6f7a37a8bbd20d87af804c80"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_90",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1058.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f99fb32f758a6ded46902f559a9c4865b8a94963b7a35cdda630b8947dad939a"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1059,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100191,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1059.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "2fd15059f9223c88e13700524487dca073f65e3e1e1fb6dfc9d4175fa5c46106"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_91",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1059.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "0a5853d93bdda82a2c45d98c8031b26c110e460c99601c6f68b3ebb544acd33a"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1060,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100204,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1060.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "41bb2d8a0396f641af0e8760d88402d51e0c6cbf2577062d142913f2989f62c1"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_104",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1060.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "ac764acda28a3c208037caa57b57b7f6b996ab26d4ae4b7882f88f2b7a74471c"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1061,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100192,
+      "main": [
+        {
+          "officialName": "hopscotch_normal_image_1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1061.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "16f136cf98db9a14c24bbfbaa8dc35dc77009018e00f93e9b43a4120c749c5e4"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_92",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1061.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "d8f60d381cc38697f0633102a2e21713ada3dab3a148356582b02e6ece5f2459"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1062,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100193,
+      "main": [
+        {
+          "officialName": "hopscotch_normal_image_2",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1062.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "dc29765a39d2e457a68540f02f620e133e633a5107298caffd7229883c9d9240"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_93",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1062.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "bdae2904537ca69abb81c610a1037bac179fc6e95d822b430cc24208abc37bc6"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1063,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100194,
+      "main": [
+        {
+          "officialName": "hopscotch_normal_image_3",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1063.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "2e196b745c231c8ff932a8cd7da84de50e574d3fb018482600d363b84f7da146"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_94",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1063.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "c838829cc38ef1b87a461bde3c1d778daf878a91574ac51b2afcf7f6ee80efde"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1064,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100195,
+      "main": [
+        {
+          "officialName": "hopscotch_normal_image_4",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1064.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "1f1e37318eb464fb2f87e642fc06238608132e1f63b3daf26a2e3e3bf5f6d699"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_95",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1064.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f146bb8d01f0cf85111bf6e3a9ff4c2b73856ab542d62c73a9968f3f2842fc07"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1065,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100196,
+      "main": [
+        {
+          "officialName": "hopscotch_normal_image_5",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1065.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "32cf0a2d2f3b72d464fcaee6e20257265707000521c28b969d60fc08dd58c523"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_96",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1065.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "dde21970473d7e2ae1bdb1cf1f70e6541b17640d197b1abf7aa98ebbe6fba149"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1066,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100197,
+      "main": [
+        {
+          "officialName": "hopscotch_normal_image_6",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1066.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "870a840937641a99481456b1b70ca35dee8e0fdefdce8d3406e8bd1087ca3bac"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_97",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1066.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "83ff60039a0e02df57b78356eec7e08a8b8b1584dc16de03558fb86905d7d48c"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1067,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100198,
+      "main": [
+        {
+          "officialName": "hopscotch_hard_image_1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1067.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "61d69da75016d67278f0d91a89e856ce2723f85401f67fb21aae53c979670c41"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_98",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1067.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "fedb1cdfdddeda84c603e4ec511014ffa6e51595fb7685d677722cdc2b0472da"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1068,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100199,
+      "main": [
+        {
+          "officialName": "hopscotch_hard_image_2",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1068.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "f9bc1ac5a4b253bb78b580caebed57218adaed68d0aaca3ee0ad96d25c44a6e5"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_99",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1068.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "8429888cbb07cd133a871140acc6aec8f8a5a620b41ca76c544616c9b7435e2a"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1069,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100200,
+      "main": [
+        {
+          "officialName": "hopscotch_hard_image_3",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1069.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "6d9715db15a7cbe98c401bccb1e6505f9b62bea76b260d46536a5f4564f568a6"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_100",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1069.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "5f122528e8d68df5d3a7f71d180586348369e0834e950a3e1f20b2ca127ee07e"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1070,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100201,
+      "main": [
+        {
+          "officialName": "hopscotch_hard_image_4",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1070.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "12256dd837df73636678a60af7e4886753a9ab3d457c4a680eb3063befbc6a47"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_101",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1070.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "6e6d66d1cafd4c1c36325e17b38129f700b0bd278eeb097270156a17c297aed6"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1071,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100202,
+      "main": [
+        {
+          "officialName": "hopscotch_hard_image_5",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1071.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "819c9b4c557280efcea63be6e4033952dc98ec6d605d9653d1e0c8497244d7d4"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_102",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1071.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "7ccc60bdde4948cafd4b545332d5ab3fb30f9c6982ca0bee228691a57d546d0d"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1072,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100203,
+      "main": [
+        {
+          "officialName": "hopscotch_hard_image_6",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1072.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "853be7bdadb200270df0352bea787abbc83b9c4756c36e106da022e17a5111a1"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_103",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1072.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "aaafb63c9de986c0fc75464be3b3cbec0dd68cd20ae1b4c671ed467d1ac9df3a"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1073,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100151,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_49",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1073.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "9c3ddaed494ca6ad221371c797677e12b6ebf738111429068f85ee697b2f3307"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_49",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1073.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "e78035cb144a95d1489045544b3a195c9ea1164f799d230cf4fd6da14b25c1b5"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1074,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100152,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_50",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1074.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "8dfbc9a24a9dbd933bb6df5289b3be7f16df2f52a5179b9f11727c300724c120"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_50",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1074.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "1e93d5087ef2e681db6ebe371d209e06dd64e7148acd40378d22e8d8946232ba"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1075,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100153,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_51",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1075.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "88dfc59c11f102cca7bcdfc18ffd5e63ae2b8d42d699b51274f06c9105a9492c"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_51",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1075.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "c81c374d45617359e8a3ff7149a86782dcd5cd3e8d7ef26a265a9bc21af263f0"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1076,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100154,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_52",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1076.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "ef950b3e1b851e88f77ebe4f4e0f9a2d7969b7b3614019bb05bcf2c998bde563"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_52",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1076.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "7495079fdbab54baea8901a3682b0f0c0247e4a5eb4c0bc75f1bdf52584caf59"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1077,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100155,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_53",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1077.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "6892869dc77d5ffe9e0b4635428e8f321a68d07f93b230649feaed5a2b2193fb"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_53",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1077.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "eca500688cebb13499d360a1bf4a6dbd4f8d2480798e51eca14bad74358cb143"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1078,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100156,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_54",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1078.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "65ed44e6d2d0f5c23bde9d0e446ab38c8517e908f0f6ac294411904a9081c429"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_54",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1078.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "837a757c94fd8effdd7f05d32dbc809b158c23a913ddf64b4e051ae520d6bb79"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1079,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100157,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_55",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1079.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "8962e2dd8479d16198a8f9f65380672b6b85f9f48a4350094e9c16ce559419e2"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_55",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1079.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2d5b5db3f606a3244f9d821daa73781b2dfb7b8f059ba735f0d87975a52b806c"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1080,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100158,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_56",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1080.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "55f1b6e035c551cf1acad80a7dc9dad318fc0a07933d6c8a54cbff784a7e35d1"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_56",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1080.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2c858acda457ad4c92ea6393baccef25d4286fc428b67c1d996675db8da8b2bd"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1081,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100159,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_57",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1081.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "20b710df700c151fb36da6da8e13a41587ef1ea29578b0f1fcc9ec7c445d0a49"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_57",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1081.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "ae568a027e1f65ba6c85f67627fe900c4616acbae2d1127a269e40e10a76e514"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1082,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100161,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_59",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1082.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "8459251507159c0b778eec524ee75ed27eeb279265ec164633201ccabf591141"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_59",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1082.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "ece7fa82faec78d00b987444487abfbdb43457a3f516e495df935e6d10669ba1"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1083,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100162,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_60",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1083.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "eac96631d88a4e08e7aa5abe2dfe98e0facc7b4ca1c9ee3498f02b677781067e"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_60",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1083.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "81c8107ba6fe4ca2bb26299aa7b4b702de6bb011d4ecd89c9c47f52071e108e4"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1084,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100163,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_61",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1084.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "f65603c9e95c87a38cfb8526238a4c841b11b750225668665fa4383a501dd988"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_61",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1084.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "0c7a111202b483bd9ea2a2324380786f965d15508b81cc3dfdfc403a1d8755fe"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1085,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100164,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_62",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1085.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "eff91576b949752264be9e4c73b16426f251a679b8389ef15a03752f169217ba"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_62",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1085.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2abfa984d629b5b2bd1fd2255c856495f159db51dfe1914437dc52c56b583493"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1086,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100165,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_63",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1086.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "ff63463443ef8111fea1472015b3b50f94863e4b3e10b3f38c670c3c527ad037"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_63",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1086.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "b12fe256dc60121e7f47f55705adc8827670118aae896efc86ebdd1a47003971"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1087,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100166,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_64",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1087.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "ff2b53722b1ae3b530b4882fc18b82c42ea40c453c306c6023f53a08e065200d"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_64",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1087.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "cf9a767c450bdfcac3358e0336577ce2d46b74ccff3e54a578555ccdbea4d160"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1088,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100167,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_65",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1088.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "3c51f0fdff8bffc134fbf6a145006a386bdf4c9ee50d5fd83a6184c7c034841d"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_65",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1088.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2cca3b93028312c9197d291752dab09db8de8b2e7535750f7af7d8c363a4557b"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1089,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100168,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_66",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1089.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "dfee21d3997d4a65d3088d34cf43d29e03824000caeb1fd552abf5fef8d164d0"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_66",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1089.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "db60c9dc64d112f809a1e86afa1cda59ba1f3c6b9a991e025d3bab220226211e"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1090,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100169,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_67",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1090.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "ef3817be5d84495bf60efae73ed8ab693d2c360266ba668a0f333028f76ad496"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_67",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1090.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "55f858b31bc7ccf223afaf1e2945c8098f7eb754128054625823f6c4c0eed5ed"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1091,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100170,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_68",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1091.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "078cc0f661a607df71e4b97f4092f159f4719e66079f1391cc51b73b2dbe92af"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_68",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1091.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "a874b24104f2e04f45c40cbba90a701eb7ec2faac837a913a2abe159a19d8f86"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1092,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100171,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_69",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1092.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "57c550058564c158b9e37997288a093ef6f8e499490b452f63855a304b37908f"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_69",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1092.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "e322fcbeda738dc36425db89c38b9de8b32558b13bf7405fbdcf43a2985e929f"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1093,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100172,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_70",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1093.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "a809f0e9a440041989daba6570523d854c4f3d3aa48f35ab2b86547aaaa0b5fe"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_70",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1093.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "04a6cf2b9123185bddc9465953ddb12ed513b3354b1880e47285fe3cbdd08093"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1094,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100173,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_71",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1094.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "effaaabeed16654ddd9696261e52cea9a7521e9b61827e017364113faaaf0e9a"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_71",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1094.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "4c1e3398cc6950b167d86cde9d8a2434cd669722b922734152987153814671fe"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1095,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100174,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_72",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1095.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "2ff29566de9b9c5bef1f3ffec26a875780c60efc781c4a7c1de2a8ab87d15bc9"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_72",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1095.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "fdfed5eceff3fc481bd4bdf627303d5b63d213a6ba5db38c2249c4b21436c91f"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1096,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100175,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_73",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1096.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "647ba521974428ade26e6a740707a54113412b13cdf1bbd4d46e85d46593046e"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_73",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1096.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "075305830ec481cc646f3f95b5f80fd6748890a8682f909bebba4bb6adc306b5"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1097,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100176,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_74",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1097.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "44eef23aa68e8eb8ea628f3532597cc1a5f4c806bf54ff6218322fca1c0de349"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_74",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1097.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "718aa6196adb99599b48cb149a7a45806356dbe7ba9649075e183a792f2bdf88"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1098,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100177,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_75",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1098.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "48a1d6173b7517ae550ea8652b1ef8f9433c31e78701a1b651a0890e7ed33fdb"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_75",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1098.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "d1f47b1da66baa1b2fcde943ee53bc5bddc2e2b0188285691836c775b3aa85a9"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1099,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100179,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_77",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1099.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "e4253b5cdafe42e9d79612d30a9b3e42e9213947ba36af4ae34cb566246d4d47"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_77",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1099.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "633864ca34d853a6970b88edf570293b5dc5da4f54be5e163b43011609f7e6f6"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1100,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100180,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_78",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1100.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "723c00c9cadca17e570eae5cbfd10caa8917312196c1fd6cd287ad2765b6af53"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_78",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1100.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "4addb181094c533f559559731fc51d0abcf58c8be229e770ed7a2ca740a1d25d"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1101,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100241,
+      "main": [
+        {
+          "officialName": "pack1009_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1101.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "caaba649d4b60e4ab5cfb0158ac242312cb44065f642c9b6ede23401e3b14872"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_105",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1101.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f914d5265f071102caf42c82f5679cb1d8dbc19ed4f6e46ac2cae19b01c2cbc0"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1101.png",
+          "pixelSha256": "caaba649d4b60e4ab5cfb0158ac242312cb44065f642c9b6ede23401e3b14872"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1101.png",
+          "pixelSha256": "caaba649d4b60e4ab5cfb0158ac242312cb44065f642c9b6ede23401e3b14872"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1101.png",
+          "pixelSha256": "caaba649d4b60e4ab5cfb0158ac242312cb44065f642c9b6ede23401e3b14872"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1101.png",
+          "pixelSha256": "caaba649d4b60e4ab5cfb0158ac242312cb44065f642c9b6ede23401e3b14872"
+        }
+      }
+    },
+    {
+      "id": 1102,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100242,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1102.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "14e39842165b2b7b44248aa3721ad9003dbfa199dc598363588a97d6d11e1737"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_106",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1102.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "a5b62462508257b8e766402939cd2577cb9d1d585c7a72ace4b17ee0d98348d1"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1103,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100244,
+      "main": [
+        {
+          "officialName": "pack3012_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1103.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "510589a8a8136f876ccb7d0167c43f9218bffafab67240cf23be857c12d7ae9a"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_107",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1103.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f102b2c431014221091f53b74d1d6df4b14ab4db8811652d9ddbf8d9fe85acc4"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1103.png",
+          "pixelSha256": "510589a8a8136f876ccb7d0167c43f9218bffafab67240cf23be857c12d7ae9a"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1103.png",
+          "pixelSha256": "510589a8a8136f876ccb7d0167c43f9218bffafab67240cf23be857c12d7ae9a"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1103.png",
+          "pixelSha256": "510589a8a8136f876ccb7d0167c43f9218bffafab67240cf23be857c12d7ae9a"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1103.png",
+          "pixelSha256": "510589a8a8136f876ccb7d0167c43f9218bffafab67240cf23be857c12d7ae9a"
+        }
+      }
+    },
+    {
+      "id": 1104,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100245,
+      "main": [
+        {
+          "officialName": "pack21_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1104.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "c5e1a05b0df229dc279dd5d86bc3ef9a96bdd6b45b62ec90d963e5ecc1cd87c8"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_108",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1104.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "efe319af499d99183e6fb3ef15700bee4a43e302998a7234ff377e3f520796a0"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1104.png",
+          "pixelSha256": "c5e1a05b0df229dc279dd5d86bc3ef9a96bdd6b45b62ec90d963e5ecc1cd87c8"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1104.png",
+          "pixelSha256": "c5e1a05b0df229dc279dd5d86bc3ef9a96bdd6b45b62ec90d963e5ecc1cd87c8"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1104.png",
+          "pixelSha256": "c5e1a05b0df229dc279dd5d86bc3ef9a96bdd6b45b62ec90d963e5ecc1cd87c8"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1104.png",
+          "pixelSha256": "c5e1a05b0df229dc279dd5d86bc3ef9a96bdd6b45b62ec90d963e5ecc1cd87c8"
+        }
+      }
+    },
+    {
+      "id": 1105,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100246,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1105.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "d0ea59fc1a2ecbd5bb5f7cbe391a1d3cfc5b28421a2ba1a6c60e97cb0633b691"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_112",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1105.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "dcabada0661f7c2f8a4f57658c41eea1f3fc222bfb4e9a2a20656fb68be01c71"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1106,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100247,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1106.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "4c4e1b209f90b90116c4176cd37ba0115851276016f0f40592d070ed55747930"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_109",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1106.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "33adbde249bd76b5ca88fd12e38632f4827709912f28210c381ffcb3603263a7"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1107,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100248,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1107.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "7b440b4865e7bcce17c472f2174334ca21e8bca6ffc61e9cdfdc8823296713ef"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_110",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1107.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "f85108dcdfe7e614d0187604754f3f3647944830ab9af3b568d0b70fc98a593b"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1108,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100249,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1108.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "f5194160695022a6dffe129641233785b23a0ecd230688897b58c98f59ac88f5"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_111",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1108.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "5f6b881080e71f37bc43a394f346794a6c34fc65c82877276a2ec6806c07c46c"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1109,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100250,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1109.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "778483572873edcae85eca63c7b051586d6a031ea69f5106598a14401a9c23ba"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_114",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1109.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "da10971832a41f2eff6582bce07b143a1e57d641b6c2d8763a77c5eb1cbe773c"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1110,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100251,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1110.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "c5e257de79550ef59741ba58e198ed4ca7df0328357239c886863c5926a9c7eb"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_115",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1110.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "8451c31c822024b1f12ba06df53d01819023b620a756bb32074716c554cd48e8"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1111,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100252,
+      "main": [
+        {
+          "officialName": "pack22_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1111.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "8d4385c182689a6f192971f3db111c22eb05d5a772b6a45e0c64ca93eafb150c"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_113",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1111.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "a3d72bbc6be4cb4b7c0a2383c90ae7e3f0fa2f394ae97dcf064b119fbeed15f9"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1111.png",
+          "pixelSha256": "8d4385c182689a6f192971f3db111c22eb05d5a772b6a45e0c64ca93eafb150c"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1111.png",
+          "pixelSha256": "8d4385c182689a6f192971f3db111c22eb05d5a772b6a45e0c64ca93eafb150c"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1111.png",
+          "pixelSha256": "8d4385c182689a6f192971f3db111c22eb05d5a772b6a45e0c64ca93eafb150c"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1111.png",
+          "pixelSha256": "8d4385c182689a6f192971f3db111c22eb05d5a772b6a45e0c64ca93eafb150c"
+        }
+      }
+    },
+    {
+      "id": 1112,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 0,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1112.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "5b270ee5edfadd2271e7c1aa77d7c1a64c830ae247a372bc1fda6391d25186c3"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_116",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1112.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "2f8f3e2976967f005cc09044573356b5e414c3dffcedff33006d409f60c24b52"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1113,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100254,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1113.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "808f47e2f8fb504bc7918126382a2af250cafa329234fbee7bea019aec9462da"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_125",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1113.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "39a4960dc7ebebe85b32113e050aa999e0805570989007761f79cb372c02ca78"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1114,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100255,
+      "main": [
+        {
+          "officialName": "runaway_normal_image_1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1114.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "eca31701d485f58102ac215381570597013bce6b6b718f76db89f5af28a8f99b"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_117",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1114.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "490ef16fa5d942aa74a7b935b3fa5a315975f52a1bcb2c06227c80d8b24fd4f3"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1115,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100256,
+      "main": [
+        {
+          "officialName": "runaway_normal_image_2",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1115.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "805ab43e99e57f7e5087a93a9c5513712119d5bc9105b7d039eb958bf64fb19d"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_118",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1115.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "281a436e50405a2395675ba11795e5f705260015ace31920805f87ac42496386"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1116,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100257,
+      "main": [
+        {
+          "officialName": "runaway_normal_image_3",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1116.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "8729736e49ef9a4d6296ef7079702ffc00b95c93db43228c96656937d3be231d"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_119",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1116.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "cacfe6f9e7a25c70f212e4c71e6ca0312bf3a6d2bbec0fd5f09bd85494f1f033"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1117,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100258,
+      "main": [
+        {
+          "officialName": "runaway_challenge_image_1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1117.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "9d2ecccfdd7fb51c70317d511ffaab2513f09481fcbdb7c3d08177c79f5e72b6"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_121",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1117.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "43f1262a807660f9ec756264f90ee57cfb88a8bd2c9e60e9bd5565d2ba47b3d1"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1118,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100259,
+      "main": [
+        {
+          "officialName": "runaway_challenge_image_2",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1118.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "64bf01ed2586d7c42e09ade509c83e45319ad7421ec569350f921e2092c7e028"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_122",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1118.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "71fb6406b14ff0d4bdf84cfadc2508ff71804ee1ef78f8174d87811d9526ec7f"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1119,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100260,
+      "main": [
+        {
+          "officialName": "runaway_challenge_image_3",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1119.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "f833c89b6e8e30ededc9107bfa262e240bf85e3546c6fbcb7f3dca3eba7882a7"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_123",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1119.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "4a7f6f81e16e7259b2a5356071b628100c026694e118a72683b894eb1bcbd355"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1120,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100261,
+      "main": [
+        {
+          "officialName": "runaway_normal_image_4",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1120.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "c5e2c0965416ae6ba9747a201ec710586c22e37172575526c732153094c3fb7c"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_120",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1120.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "d61f16e613b9b72e831b3634268cdf23989b35a543df0d86594d48551c22131b"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1121,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 2,
+      "itemNameTextId": 6100262,
+      "main": [
+        {
+          "officialName": "runaway_challenge_image_4",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1121.png",
+          "width": 2048,
+          "height": 2048,
+          "pixelSha256": "0ee520e404311593d699c2c69563c9042a97f2217657903e699d7eb9e841652c"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_124",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1121.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "df5912edd840b82f56d1ea69884263feca8bd12284c145bfbe565f91d94114fa"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1122,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100271,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1122.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "202468ff4bccb51c00b50d9105a0e091d784149a13ab385258d7f59c8e62bf19"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_126",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1122.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "093634fb8f032da227724b4c02e09ceca1927094a23f6e03520485bfbd0063ff"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1123,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100272,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1123.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "6e917dd501d6386551e84a84a4d9ccc222f48ad11585c19ae360935c4fafb16d"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_127",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1123.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "47d32d106ecfe08bee80395d3d47f55c93bfabd839c15025cf0aa2a15a62526d"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1124,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100273,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1124.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "c4a0fb286dd446c5a74ec0fc4a53159efdd5650656948d9f43deee42b4a59f8c"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_128",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1124.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "81bac20f2d6de6dadb59f8b53c0ed49ea8f304b549b1bf200bc26aa0bda17c44"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1125,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100502,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1125.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "2f15942e510a16e9ebc60586da0b6a55755fc8b271affebe1e8b9645d970e330"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_130",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1125.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "fb6c4469a0a970bd68417d9996ab46ed3006318763e62b0bf422594514160c17"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1126,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1012,
+      "provideType": 1,
+      "itemNameTextId": 6100503,
+      "main": [
+        {
+          "officialName": "pack1012_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1126.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "f8dfc372e7d979eb88f7f44a781f51a0612bacb8c2b2a2322a660c5df1c493fd"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_129",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1126.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "df4f0a9ba320c728f945a443646e61f4e9a66173ac4be6d437609aa24bcee4ac"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1126.png",
+          "pixelSha256": "f8dfc372e7d979eb88f7f44a781f51a0612bacb8c2b2a2322a660c5df1c493fd"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1126.png",
+          "pixelSha256": "f8dfc372e7d979eb88f7f44a781f51a0612bacb8c2b2a2322a660c5df1c493fd"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1126.png",
+          "pixelSha256": "f8dfc372e7d979eb88f7f44a781f51a0612bacb8c2b2a2322a660c5df1c493fd"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1126.png",
+          "pixelSha256": "f8dfc372e7d979eb88f7f44a781f51a0612bacb8c2b2a2322a660c5df1c493fd"
+        }
+      }
+    },
+    {
+      "id": 1127,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100505,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_132",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1127.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "b872f8e953c33b4f5e39ecb8caaba236b52c4739d0cfab4bcacecf9a555187af"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_132",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1127.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "268d97681ec95ebef731cf9030285d4f3eb9488b6a7c23b226d14712e7f4f004"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1128,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100506,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_133",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1128.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "4889fa2608a0947e0d08aa2009764232a26dbaa74ef0fb2ab7095a4a89f11ce4"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_133",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1128.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "05fb92bf68a73924ec480170c8357aebe7b50a564eb3c51596b46eaefb15bb51"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1129,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100507,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_134",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1129.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "4e6c70f689d6f005c618b13c696654b8babd74773b0e019be8d8bdee480f6ef2"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_134",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1129.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "81807d086e85ae80eb8766693472c050c159f09e389e2b99e46d93caf5698ab6"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1130,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100508,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_135",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1130.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "e760f9f242ca3b74cabf73150054656c0cac52e69063f13c23a0431121e36ac6"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_135",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1130.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "9854b09881fd0f160fe2d73c39c3e7ce22920c9964b01a1d30dfd2f8e14d55ad"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1131,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100509,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_136",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1131.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "dbc9b49f015da94009d2f094a8ba44059cab8f30b646f9503c8af5a443e2c569"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_136",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1131.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "17699ef256447af6e8d7d66428d7219fec297f14c295b94fcfc5555938026545"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1132,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100510,
+      "main": [
+        {
+          "officialName": "bg_home_wallpaper_137",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1132.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "b4e93ea0ceaf0da3b71b7e3d117d41cc20a22b5e2ef0d97f0d989c6aa0daa354"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_137",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1132.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "249accd821e55ead2c9ad6d4ce49abd6eb116d091ed2474cc90bf8f2a1150820"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1133,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100504,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1133.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "326cbea7f11e161248d5a4f2503b29ff401945f841fb3ae03428be1d7dd14009"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_131",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1133.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "50b4366c23e98572bf285beb2913cc126c3053cbf18734b6b9834abf1ee64d11"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1134,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100511,
+      "main": [
+        {
+          "officialName": "pack1020_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1134.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "d858d4872936d8d521a72878e6a3ac2edf104e44804175742d8cd4e6ab62d409"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_138",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1134.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "8d62e4723507171a17b19230cbe9ac00182ef05b5051a5a991fd0671ea4cfefc"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1134.png",
+          "pixelSha256": "d858d4872936d8d521a72878e6a3ac2edf104e44804175742d8cd4e6ab62d409"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1134.png",
+          "pixelSha256": "d858d4872936d8d521a72878e6a3ac2edf104e44804175742d8cd4e6ab62d409"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1134.png",
+          "pixelSha256": "d858d4872936d8d521a72878e6a3ac2edf104e44804175742d8cd4e6ab62d409"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1134.png",
+          "pixelSha256": "d858d4872936d8d521a72878e6a3ac2edf104e44804175742d8cd4e6ab62d409"
+        }
+      }
+    },
+    {
+      "id": 1135,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100512,
+      "main": [
+        {
+          "officialName": "bg_minieventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1135.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "635fec82ce7a601e6e615b6e4c846a5321188e95fc254a9c31b482afe10fb787"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_139",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1135.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "34b85c07502c74d8f54f966364ce108cce6805d6cd85e512463c27f31bd169c8"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1136,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100513,
+      "main": [
+        {
+          "officialName": "pack23_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1136.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "3543445757f16d1394cf0e6792facf596d14f5d4352202dc920b628143d9aad6"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_140",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1136.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "77970094a2248c578f946f36db7780041b4c35a324dff12cce4fdf5dc9c335c2"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1136.png",
+          "pixelSha256": "3543445757f16d1394cf0e6792facf596d14f5d4352202dc920b628143d9aad6"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1136.png",
+          "pixelSha256": "3543445757f16d1394cf0e6792facf596d14f5d4352202dc920b628143d9aad6"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1136.png",
+          "pixelSha256": "3543445757f16d1394cf0e6792facf596d14f5d4352202dc920b628143d9aad6"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1136.png",
+          "pixelSha256": "3543445757f16d1394cf0e6792facf596d14f5d4352202dc920b628143d9aad6"
+        }
+      }
+    },
+    {
+      "id": 1137,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 0,
+      "provideType": 0,
+      "itemNameTextId": 6100514,
+      "main": [
+        {
+          "officialName": "bg_eventpack",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1137.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "f22112d65040c8526bde877289ce01957765d75034409057f2a9811c3bad528b"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_141",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1137.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "389e9cd2e0456b8a69fdc42431c7b20ad73e08ee295419c80f1a411c8968c372"
+        }
+      ],
+      "locales": {}
+    },
+    {
+      "id": 1138,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1010,
+      "provideType": 1,
+      "itemNameTextId": 6100515,
+      "main": [
+        {
+          "officialName": "pack1010_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1138.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "07c82a906b040461468ae4901831052a37ebbbe345119ab4bdadea6e45874976"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_142",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1138.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "5b25b6751262241a6ed804ddf511bcb5de624a3e5a0d8070d5fb3b80eae192ce"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1138.png",
+          "pixelSha256": "07c82a906b040461468ae4901831052a37ebbbe345119ab4bdadea6e45874976"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1138.png",
+          "pixelSha256": "07c82a906b040461468ae4901831052a37ebbbe345119ab4bdadea6e45874976"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1138.png",
+          "pixelSha256": "07c82a906b040461468ae4901831052a37ebbbe345119ab4bdadea6e45874976"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1138.png",
+          "pixelSha256": "07c82a906b040461468ae4901831052a37ebbbe345119ab4bdadea6e45874976"
+        }
+      }
+    },
+    {
+      "id": 1139,
+      "type": 3,
+      "category": "WallPaper",
+      "categoryZh": "壁纸",
+      "costumeId": 0,
+      "prestigeSkinId": 0,
+      "packId": 1011,
+      "provideType": 1,
+      "itemNameTextId": 6100516,
+      "main": [
+        {
+          "officialName": "pack1011_title1",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/main/1139.png",
+          "width": 1600,
+          "height": 1600,
+          "pixelSha256": "29c12306ca177b9b392c5336d63ab4b0fbf11667f76d0017a959c782ca02c234"
+        }
+      ],
+      "thumbnails": [
+        {
+          "officialName": "icon_bg_home_wallpaper_256_143",
+          "kind": "image",
+          "status": "official_verified_canonical",
+          "path": "lobby/wallpapers/thumbnail/1139.png",
+          "width": 256,
+          "height": 256,
+          "pixelSha256": "a54f06b908acc3101293ab93022b8ff459bd721541cd93235dff069301dfdad4"
+        }
+      ],
+      "locales": {
+        "zh-CN": {
+          "path": "lobby/wallpapers/main/1139.png",
+          "pixelSha256": "29c12306ca177b9b392c5336d63ab4b0fbf11667f76d0017a959c782ca02c234"
+        },
+        "en-US": {
+          "path": "lobby/wallpapers/main/1139.png",
+          "pixelSha256": "29c12306ca177b9b392c5336d63ab4b0fbf11667f76d0017a959c782ca02c234"
+        },
+        "ja-JP": {
+          "path": "lobby/wallpapers/main/1139.png",
+          "pixelSha256": "29c12306ca177b9b392c5336d63ab4b0fbf11667f76d0017a959c782ca02c234"
+        },
+        "zh-TW": {
+          "path": "lobby/wallpapers/main/1139.png",
+          "pixelSha256": "29c12306ca177b9b392c5336d63ab4b0fbf11667f76d0017a959c782ca02c234"
+        }
+      }
+    }
+  ]
+}

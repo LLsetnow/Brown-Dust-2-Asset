@@ -1,0 +1,66 @@
+{
+  "gameVersion": "2.42.10",
+  "pathBase": "asset repository root",
+  "sourceDesignIndex": "lobby/index.json",
+  "categories": [
+    {
+      "type": 1,
+      "category": "动画",
+      "index": "lobby/movie/index.json",
+      "total": 227,
+      "primaryImageAll": 210,
+      "primaryVisualAll": 211,
+      "unresolvedMainRows": 16,
+      "thumbnailAll": 227,
+      "interactionAvailable": 0
+    },
+    {
+      "type": 2,
+      "category": "特殊插画",
+      "index": "lobby/dating/index.json",
+      "total": 97,
+      "primaryImageAll": 66,
+      "primaryVisualAll": 66,
+      "unresolvedMainRows": 31,
+      "thumbnailAll": 97,
+      "interactionAvailable": 31,
+      "nativePrefabDependencyMapped": 31
+    },
+    {
+      "type": 3,
+      "category": "壁纸",
+      "index": "lobby/wallpapers/index.json",
+      "total": 139,
+      "primaryImageAll": 139,
+      "primaryVisualAll": 139,
+      "unresolvedMainRows": 0,
+      "thumbnailAll": 139,
+      "interactionAvailable": 0
+    },
+    {
+      "type": 4,
+      "category": "背景",
+      "index": "lobby/backgrounds/index.json",
+      "total": 107,
+      "primaryImageAll": 107,
+      "primaryVisualAll": 107,
+      "unresolvedMainRows": 0,
+      "thumbnailAll": 107,
+      "interactionAvailable": 0
+    },
+    {
+      "type": 5,
+      "category": "好感度展示",
+      "index": "lobby/illustrations/index.json",
+      "total": 68,
+      "primaryImageAll": 66,
+      "primaryVisualAll": 66,
+      "unresolvedMainRows": 2,
+      "thumbnailAll": 68,
+      "interactionAvailable": 0
+    }
+  ],
+  "total": 638,
+  "thumbnailsAll": 638,
+  "publicationPolicy": "Additive compatibility: retain legacy UI paths on published branches until consumers support lobby/; keep shared v1 catalog-manifest unchanged."
+}

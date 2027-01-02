@@ -1,0 +1,2 @@
+# Native wallpapers — 2.42.10
+139 main images, 139 official thumbnails and 188 logical language variants. Exact-pixel-identical language images share an official-ID PNG via the index. All paths are relative to the Asset repo root. Legacy standalone UI duplicates have been migrated to official-ID files; shared atlases stay in their original directories. Original bytes are recoverable from the migration backup.
