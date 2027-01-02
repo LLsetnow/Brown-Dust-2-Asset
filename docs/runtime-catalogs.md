@@ -21,4 +21,10 @@ BD2ModManager 读取已安装的游戏版本，在现有素材库根目录同步
 3. 使用 `scripts/build-cutscene-audio-timelines.mjs` 按视觉时间轴生成带匹配 `visualSignature` 的 `audio/cutscene/timelines/<服装 ID>.json`（同步写入 `audio/cutscene/timelines/spine-4.2/<服装 ID>.json`）并更新 `audio/cutscene/index.json`。
 4. 在仓库根目录运行 `node scripts/update-catalog-manifest.mjs`，再把清单和对应 JSON 随同当期素材一起发布。
 
+**GluLink（格鲁铃）属于每次游戏更新的必检项**：
+
+1. 核对 `GlulinkProfileTable`、剧情表与 Addressables 清单差异，若有新增角色或已有角色修订，按 [GluLink 解包指南](./glulink-unpack.md) 解包并用 `scripts/stage-glulink-profile.py` 增量合并到 `glulink/index.json`、`glulink/profiles/<profileId>/*` 与 `audio/glulink/index.json`。
+2. 确认 `modpreview.json` 的 `glulink` 入口与 `gameVersion`/`catalogVersion` 同步，运行 `node scripts/update-catalog-manifest.mjs` 后执行 `node scripts/verify-glulink-assets.mjs` 校验全库引用、OGG 文件头、零本机路径残留与 `catalog-manifest.json` 路径白名单兼容。
+3. 在独立播放器项目 `BD2GluRing` 中指向候选/已同步素材库运行 `pnpm test`、`pnpm build` 并实机验证多角色切换与独立进度隔离。
+
 Preview 打开对应技能时读取 `cutsceneRevisions` 指定的视觉时间轴、按需加载其 `textures` 对应的动态背景，并按 `visualSignature` 挂载技能音频。应用重新启动后读取已经同步的目录。旧游戏版本在远端没有匹配时会继续使用本地可用的配表。

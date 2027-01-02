@@ -20,8 +20,12 @@
    - 运行 `python scripts/export-cutscene-timelines.py <游戏目录> <临时输出目录> <服装ID>:<修订号>... --catalog <catalog_alpha.json> [--cache <只读旧缓存目录>]`，沿 Addressables 依赖导出 `spine/cutscenes/timelines/<服装ID>.r<修订号>.json`、`backgrounds/cutscene/<sha256>.webp` 与 `spine-4.2/cutscenes/cutscene_char<服装ID>/bg/*.png`，并逐条核验动画名是否存在于对应 `.skel` 文件中。
    - 把验证通过的视觉时间轴与背景复制到仓库后，运行 `node scripts/build-cutscene-audio-timelines.mjs <服装ID>:<修订号>...`，按视觉时间轴计算 `visualSignature`、核对 `sfx` 与 `ja-JP`/`ko-KR` WAV，生成 `audio/cutscene/timelines/<服装ID>.json`、`audio/cutscene/timelines/spine-4.2/<服装ID>.json` 并同步 `audio/cutscene/index.json`。
    - 在 `modpreview.json` 的 `cutsceneRevisions` 中登记 `<服装ID>: <修订号>`，同步更新 `modpreview.json` 与 `modmanager.json` 的 `gameVersion` / `catalogVersion`，并运行 `node scripts/update-catalog-manifest.mjs`。
-7. **只同步确认需要更新的文件。** 按下表的仓库目录归档，同时更新 `index.json`、分类索引、映射或缺失清单。新增内容不要覆盖同名但不同变体的资源；移除内容前先确认当前官方表和目录均不再引用它。
-8. **核对并留记录。** 对新增和替换文件检查名称、哈希、图片尺寸 / 透明通道、Spine 配套文件、动画名匹配、音频格式 / 时长、`visualSignature` 和索引引用。记录本次游戏版本、catalog、bundle hash、数据表 ID、输出路径和未找到项。
+7. **检查并更新 GluLink（格鲁铃）分支叙事与视频通话资源（必检）。** 每次游戏版本更新都必须主动核对 `common_v1` 中的 `GlulinkProfileTable` / `GlulinkNodeTable` / `GlulinkMessageTable` / `GlulinkSelectTable` 及当前 Addressables 清单（`glulink`、`videocall`、`local_video`、`pack21000` 及新增剧情包），对比 `glulink/index.json` 判断是否有新增角色或已有角色修订；本轮无变更时也须在更新记录中显式写明「已检查、无变更」。有新增或修订时按 [GluLink 解包指南](./glulink-unpack.md) 执行：
+   - 以 `CostumeDesignTable.IllustName` 权威映射视频通话与 VN 演出 Spine 4.2 骨骼（严禁凭编号猜测），核验全部请求动作 0 缺失；提取普通日/韩语音并转码为 Ogg Vorbis（`-q:a 4`，**严禁提取 `_r18` 语音库**）。
+   - 使用 `python scripts/stage-glulink-profile.py ...` 在独立暂存区归档并与既有 `glulink/index.json`、`audio/glulink/index.json` 合并（自动与 `HEAD` 去重并审计 0 本机路径残留）。
+   - 同步到分支工作树并运行 `node scripts/update-catalog-manifest.mjs` 后，运行 `node scripts/verify-glulink-assets.mjs` 验证所有 GluLink 索引、贴图、Spine、OGG 文件头及 `catalog-manifest.json` 兼容白名单，再在独立项目 `BD2GluRing` 中完成 `pnpm test`、`pnpm build` 与多角色独立进度回归。
+8. **只同步确认需要更新的文件。** 按下表的仓库目录归档，同时更新 `index.json`、分类索引、映射或缺失清单。新增内容不要覆盖同名但不同变体的资源；移除内容前先确认当前官方表和目录均不再引用它。
+9. **核对并留记录。** 对新增和替换文件检查名称、哈希、图片尺寸 / 透明通道、Spine 配套文件、动画名匹配、音频格式 / 时长、`visualSignature` 和索引引用。记录本次游戏版本、catalog、bundle hash、数据表 ID、输出路径和未找到项。
 
 ## 资源类别、游戏来源与仓库位置
 
@@ -69,7 +73,8 @@
 - [ ] 新增约会已登记 `dating_id`。使用非默认资源名的约会已更新 `modpreview.json` 的 `datingAssets`，并重建 `catalog-manifest.json`。
 - [ ] 所有新增或变动的技能演出已导出 `spine/cutscenes/timelines/<id>.r<修订号>.json`、动态背景 WebP/PNG 和带匹配 `visualSignature` 的 `audio/cutscene/timelines/<id>.json`，且所有动画名已在对应 `.skel` 二进制中核验通过。
 - [ ] `modpreview.json` 的 `cutsceneRevisions`、`modmanager.json` 的版本号与 `catalog-manifest.json`（经 `node scripts/update-catalog-manifest.mjs` 生成）已同步更新。
-- [ ] `index.json`、`audio/dating/index.json`、角色音频索引和相关缺失清单已同步。
+- [ ] 已主动检查本轮 `GlulinkProfileTable` / 剧情包 / `videocall` / `local_video` 差异（无新增或修订时已显式记录）；若有新增或修订，已按 [GluLink 解包指南](./glulink-unpack.md) 完成权威映射、五语文本、双语普通 OGG（不含 `_r18`）归档，且 `node scripts/verify-glulink-assets.mjs` 通过并在 `BD2GluRing` 完成 `pnpm test` 及多角色切换/进度隔离回归。
+- [ ] `index.json`、`audio/dating/index.json`、`audio/glulink/index.json`、角色音频索引和相关缺失清单已同步。
 - [ ] 资源引用均能落到文件；图片、Spine 文件组和音频可读取并通过基本格式核对。
 - [ ] 记录了未缓存、未解析或待运行时确认的资源，不把它们标成已完成。
 
@@ -96,3 +101,4 @@
 - [角色资源、技能音频与演出架构解包](./character-illustration-skill-audio-unpack.md)：Addressables catalog、立绘 / Spine 导出、FSB5、Timeline 和 FMOD。
 - [约会 prefab 解包与交互点数据](./dating-prefab-unpack.md)：dating prefab、交互点、场景资源引用和音频索引。
 - [约会数据解包与原生入口插件](./dating-native-entries-unpack-and-plugin.md)：官方设计数据库、Lobby / Interaction 记录及字段解析。
+- [GluLink（格鲁铃）分支叙事、VN 动画与视频通话解包指南](./glulink-unpack.md)：每次版本更新的格鲁铃必检差分、表与剧情包解包、权威骨骼映射、动画曲线与特效层、双语 OGG 转码、`stage-glulink-profile.py` / `verify-glulink-assets.mjs` 与 `BD2GluRing` 联动回归。
